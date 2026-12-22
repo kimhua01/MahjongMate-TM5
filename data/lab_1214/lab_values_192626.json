@@ -1,0 +1,87 @@
+{
+ "_comment": "Values measured at the robot (tools/pick_test.py set). Peter moves them into config/mahjongmate.json.",
+ "values": {
+  "robot.speed_pct": 20,
+  "robot.line_speed_mm_s": 40.0,
+  "robot.push_speed_mm_s": 20.0,
+  "robot.t_ptp_s": 4.0,
+  "robot.t_settle_s": 1.0,
+  "robot.t_grip_s": 1.0,
+  "pick.t_tilt_s": 4.0,
+  "robot.near_speed_mm_s": 20.0,
+  "robot.blend_mm": 0.0,
+  "robot.ptp_blend_pct": 0
+ },
+ "history": [
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.speed_pct",
+   "old": null,
+   "new": 20,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.line_speed_mm_s",
+   "old": null,
+   "new": 40.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.push_speed_mm_s",
+   "old": null,
+   "new": 20.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_ptp_s",
+   "old": null,
+   "new": 4.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_settle_s",
+   "old": null,
+   "new": 1.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_grip_s",
+   "old": null,
+   "new": 1.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "pick.t_tilt_s",
+   "old": null,
+   "new": 4.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.near_speed_mm_s",
+   "old": null,
+   "new": 20.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.blend_mm",
+   "old": null,
+   "new": 0.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.ptp_blend_pct",
+   "old": null,
+   "new": 0,
+   "note": "speed step S0"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "_comment": "Lab 07 scenario 1: chow at positions 3-4 (5m 6m + 4m from 上家), then discard. State of data/demo/lab06_game after turn 2. Check: python3 tools/demo_script.py --script data/demo/lab07/s1_chow_34.json. Robot: python3 -m app.main --start data/demo/lab07/s1_chow_34.json",
+ "name": "s1_chow_34",
+ "needs": {"center": "auto", "claims": true, "flowers": false, "reveal_level": "tested"},
+ "start": {
+  "row": "1m 1m 5m 6m 2p 3p 4p 3s 3s 4s 5s 5s - N C C 9s",
+  "seen": [
+   "S",
+   "9p"
+  ],
+  "draw_position": 13
+ },
+ "turns": [
+  {
+   "do": "discard",
+   "seat": "L",
+   "tile": "4m",
+   "expect": [
+    "chow",
+    "discard"
+   ],
+   "allow_pong": true
+  }
+ ],
+ "robot_discards": [
+  "N"
+ ],
+ "end": "waiting",
+ "person_s": {
+  "_comment": "estimates, not measured",
+  "discard": 8,
+  "replace": 8,
+  "clear": 8,
+  "draw": 8
+ }
+}

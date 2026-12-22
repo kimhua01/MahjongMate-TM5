@@ -1,0 +1,15 @@
+{
+ "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+ "date": "2026-12-03",
+ "tile1_xy": [
+  457.65,
+  678.37
+ ],
+ "tile17_xy": [
+  48.02,
+  278.2
+ ],
+ "taught_at": "15:48:38",
+ "checks": {},
+ "webcam": null
+}

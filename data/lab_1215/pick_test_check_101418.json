@@ -1,0 +1,13 @@
+{
+ "test": "check",
+ "dry_run": false,
+ "argv": [
+  "check"
+ ],
+ "exit_code": 1,
+ "error": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/session_layout.json not found: run python3 tools/session_setup.py columns first (or auto / teach)",
+ "events": [],
+ "screen": [
+  "STOP (nothing moved): /home/robot/workspace2/team14_ws/MahjongMate_lab07/config/session_layout.json not found: run python3 tools/session_setup.py columns first (or auto / teach)"
+ ]
+}

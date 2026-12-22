@@ -1,0 +1,161 @@
+{
+ "test": "pick",
+ "dry_run": true,
+ "argv": [
+  "--dry-run",
+  "--top-image",
+  "data/lab_1215/camera/game_top_130933.jpg",
+  "pick",
+  "--pos",
+  "17",
+  "--spot",
+  "1"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1215",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    17
+   ],
+   "row_deg": -135.86,
+   "pitch_mm": 24.915,
+   "row_length_mm": 423.6,
+   "n_seams": 7,
+   "n_seams_expected": 7,
+   "width_sd_mm": 0.169,
+   "line_resid_mm": 0.38,
+   "max_line_dev_mm": 0.64,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 52.0,
+    "p95": 168.0,
+    "p99": 170.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     370.76,
+     623.74
+    ],
+    [
+     352.43,
+     606.79
+    ],
+    [
+     334.0,
+     590.04
+    ],
+    [
+     315.72,
+     573.15
+    ],
+    [
+     298.0,
+     555.67
+    ],
+    [
+     280.07,
+     538.27
+    ],
+    [
+     261.95,
+     520.97
+    ],
+    [
+     244.31,
+     503.58
+    ],
+    [
+     226.88,
+     485.82
+    ],
+    [
+     208.99,
+     468.47
+    ],
+    [
+     190.8,
+     451.39
+    ],
+    [
+     172.93,
+     434.04
+    ],
+    [
+     155.31,
+     416.42
+    ],
+    [
+     137.62,
+     398.87
+    ],
+    [
+     119.96,
+     381.29
+    ],
+    [
+     102.34,
+     363.68
+    ],
+    [
+     84.64,
+     346.13
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.915,
+   "scale_unchecked": true,
+   "at": "16:30:03"
+  },
+  {
+   "source": "camera",
+   "event": "warning",
+   "kind": "scale_unchecked",
+   "calib_id": "1207_single_acc1215",
+   "n_seams": 7,
+   "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept",
+   "at": "16:30:03"
+  }
+ ],
+ "screen": [
+  "hand-row positions: TM camera look (1207_single_acc1215): accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm)",
+  "--- pick position 17 -> release spot 1 (385.3, 298.4)",
+  "row measured -0.2 deg from the guide-A row: grip RZ 133.33 (pick.grip_rz + turn)",
+  "grip shifted +3.0 mm along the row, toward the free side (+ = toward the base)",
+  "[gripper] OPEN",
+  "[script] PTP(\"CPP\",82.49, 344.04, 210.00, 180.00, 0.00, 133.33,40,200,0,false)",
+  "[script] Line(\"CAR\",82.49, 344.04, 140.20, 180.00, 0.00, 133.33,150,200,6,true)",
+  "[script] Line(\"CAR\",82.49, 344.04, 125.20, 180.00, 0.00, 133.33,60,200,0,false)",
+  "[wait] until the arm has arrived: expected 3.4 s",
+  "[gripper] CLOSE",
+  "[script] Line(\"CAR\",82.49, 344.04, 163.00, 180.00, 0.00, 133.33,60,200,17,true)",
+  "[script] Line(\"CAR\",82.49, 344.04, 210.00, 180.00, 0.00, 133.33,150,200,21,true)",
+  "[script] Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "[script] Line(\"CAR\",385.30, 298.40, 130.00, 178.49, 35.97, 132.87,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 3.7 s",
+  "[gripper] OPEN",
+  "[script] Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 3.0 s",
+  "tilt 36.0 deg, pick.tilt_flip false: release RX RY RZ 178.49 35.97 132.87; the tile top leans toward 135.4 deg = toward the hand row; the tile turns 0.0 deg about the vertical between grip and release",
+  "12 commands, about 12.3 s"
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "test": "pick",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "pick",
+  "--pos",
+  "17",
+  "--spot",
+  "1"
+ ],
+ "exit_code": 1,
+ "error": "stopped with Ctrl+C",
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.0,
+   "pitch_mm": 24.593,
+   "row_length_mm": 418.1,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.135,
+   "line_resid_mm": 1.12,
+   "max_line_dev_mm": 2.04,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 10.0,
+    "p95": 168.0,
+    "p99": 171.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     397.61,
+     613.88
+    ],
+    [
+     380.78,
+     598.49
+    ],
+    [
+     361.82,
+     582.76
+    ],
+    [
+     343.27,
+     566.58
+    ],
+    [
+     325.05,
+     549.9
+    ],
+    [
+     306.35,
+     533.59
+    ],
+    [
+     288.55,
+     516.47
+    ],
+    [
+     271.01,
+     499.06
+    ],
+    [
+     252.99,
+     482.01
+    ],
+    [
+     235.32,
+     464.75
+    ],
+    [
+     216.36,
+     449.01
+    ],
+    [
+     198.69,
+     431.74
+    ],
+    [
+     180.2,
+     415.36
+    ],
+    [
+     162.4,
+     398.52
+    ],
+    [
+     145.36,
+     381.02
+    ],
+    [
+     128.24,
+     363.44
+    ],
+    [
+     110.64,
+     346.24
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.593,
+   "scale_error_pct": -0.435,
+   "at": "16:29:34"
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:22"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:22"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:22"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 1.2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:23"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "observation",
+   "boxes": [
+    17
+   ],
+   "question": "Did the gripper lift the tile? (y / n)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:34"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:37"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 4.9,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:29:39"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row, then the pick of position 17 is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 30 %, Line 80 mm/s, slow 30 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.",
+  "  4. Nothing else is in the arm's path (hands, cables, phone).",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  0.000 s] checklist_confirmed {\"items\": [\"You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).\", \"The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).\", \"The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.\", \"Nothing else is in the arm's path (hands, cables, phone).\", \"One person has a hand on the emergency stop.\"]}",
+  "[  2.321 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.377 s] names {\"set_io\": \"/set_io\"}",
+  "[  2.491 s] project_speed {\"expected\": 60, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "[  2.543 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  5.551 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "hand-row positions: TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+  "[ 10.526 s] error {\"text\": \"ConfigError: geometry check failed:\\n  layout.touching: row pitch 22.80 (smallest neighbour distance) must equal the tile width 24.70 within 1.0 mm\"}",
+  "",
+  "STOPPED: ConfigError: geometry check failed:",
+  "  layout.touching: row pitch 22.80 (smallest neighbour distance) must equal the tile width 24.70 within 1.0 mm",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Did the gripper lift the tile? (y / n)                   \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[ 10.528 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}",
+  "[ 11.341 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, 1e-05, 0.78539]}}",
+  "[ 12.151 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.78539]}}",
+  "[ 12.960 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}",
+  "stopped with Ctrl+C"
+ ]
+}

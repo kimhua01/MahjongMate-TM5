@@ -1,0 +1,2701 @@
+{
+ "geometry": {
+  "1203": {
+   "centres": [
+    [
+     55.05,
+     890.72
+    ],
+    [
+     169.44,
+     887.48
+    ],
+    [
+     282.91,
+     884.26
+    ],
+    [
+     395.48,
+     881.07
+    ],
+    [
+     507.15,
+     877.9
+    ],
+    [
+     617.94,
+     874.76
+    ],
+    [
+     727.86,
+     871.64
+    ],
+    [
+     836.92,
+     868.55
+    ],
+    [
+     945.12,
+     865.48
+    ],
+    [
+     1052.48,
+     862.43
+    ],
+    [
+     1159.02,
+     859.41
+    ],
+    [
+     1264.72,
+     856.41
+    ],
+    [
+     1369.62,
+     853.44
+    ],
+    [
+     1473.71,
+     850.49
+    ],
+    [
+     1577.01,
+     847.56
+    ],
+    [
+     1679.52,
+     844.65
+    ],
+    [
+     1781.25,
+     841.76
+    ]
+   ],
+   "widths": [
+    79.05,
+    78.73,
+    78.1,
+    77.48,
+    76.87,
+    76.26,
+    75.66,
+    75.07,
+    74.49,
+    73.91,
+    73.33,
+    72.77,
+    72.21,
+    71.66,
+    71.11,
+    70.57,
+    70.3
+   ],
+   "top": [
+    840.0091,
+    -0.029807
+   ],
+   "bottom": [
+    948.401,
+    -0.033886
+   ],
+   "size_px": [
+    1920,
+    1080
+   ],
+   "info": {
+    "n_images": 3,
+    "tol_px": 3.0,
+    "top_measured": [
+     820.0,
+     832.0,
+     830.0,
+     828.0,
+     826.0,
+     823.0,
+     820.0,
+     816.0,
+     813.0,
+     809.0,
+     806.0,
+     803.0,
+     799.0,
+     795.0,
+     794.0,
+     790.0,
+     784.0
+    ],
+    "bottom_measured": [
+     938.0,
+     938.0,
+     937.0,
+     934.0,
+     931.0,
+     928.0,
+     925.0,
+     921.0,
+     917.0,
+     913.0,
+     910.0,
+     906.0,
+     902.0,
+     898.0,
+     896.0,
+     891.0,
+     886.0
+    ],
+    "top_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "bottom_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "click_residual_px": [
+     4.7,
+     4.6,
+     5.7,
+     1.2,
+     2.6,
+     2.5,
+     4.4,
+     3.3,
+     2.2,
+     4.7,
+     1.4,
+     0.4,
+     4.6,
+     2.5,
+     1.1,
+     3.0,
+     4.2
+    ]
+   }
+  },
+  "1202": {
+   "centres": [
+    [
+     51.96,
+     915.25
+    ],
+    [
+     170.66,
+     910.3
+    ],
+    [
+     287.69,
+     905.42
+    ],
+    [
+     403.08,
+     900.61
+    ],
+    [
+     516.87,
+     895.87
+    ],
+    [
+     629.09,
+     891.19
+    ],
+    [
+     739.77,
+     886.57
+    ],
+    [
+     848.94,
+     882.02
+    ],
+    [
+     956.64,
+     877.53
+    ],
+    [
+     1062.89,
+     873.1
+    ],
+    [
+     1167.72,
+     868.73
+    ],
+    [
+     1271.16,
+     864.42
+    ],
+    [
+     1373.24,
+     860.17
+    ],
+    [
+     1473.99,
+     855.97
+    ],
+    [
+     1573.43,
+     851.82
+    ],
+    [
+     1671.58,
+     847.73
+    ],
+    [
+     1768.48,
+     843.69
+    ]
+   ],
+   "widths": [
+    82.07,
+    81.49,
+    80.35,
+    79.22,
+    78.13,
+    77.05,
+    76.0,
+    74.97,
+    73.96,
+    72.97,
+    72.0,
+    71.05,
+    70.12,
+    69.2,
+    68.31,
+    67.43,
+    66.99
+   ],
+   "top": [
+    861.9263,
+    -0.042401
+   ],
+   "bottom": [
+    974.8825,
+    -0.051925
+   ],
+   "size_px": [
+    1920,
+    1080
+   ],
+   "info": {
+    "n_images": 3,
+    "tol_px": 3.0,
+    "top_measured": [
+     838.0,
+     852.0,
+     849.0,
+     845.0,
+     841.0,
+     836.0,
+     832.0,
+     826.0,
+     822.0,
+     818.0,
+     813.0,
+     809.0,
+     804.0,
+     797.0,
+     795.0,
+     791.0,
+     786.0
+    ],
+    "bottom_measured": [
+     963.0,
+     963.0,
+     976.0,
+     970.0,
+     964.0,
+     959.0,
+     953.0,
+     948.0,
+     942.0,
+     937.0,
+     932.0,
+     927.0,
+     904.0,
+     899.0,
+     895.0,
+     891.0,
+     886.0
+    ],
+    "top_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "bottom_used": "height line given",
+    "click_residual_px": [
+     4.9,
+     4.4,
+     5.4,
+     3.5,
+     3.3,
+     2.5,
+     0.7,
+     2.1,
+     2.2,
+     4.9,
+     5.2,
+     4.5,
+     5.4,
+     3.3,
+     5.1,
+     4.1,
+     6.8
+    ]
+   }
+  }
+ },
+ "row_17_retake": {
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "8p",
+    "read": "8p",
+    "ok": true,
+    "score": 0.974,
+    "margin": 0.293,
+    "runner_up": "6p",
+    "rotated": false,
+    "truth_score": 0.974,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 2,
+    "truth": "7p",
+    "read": "7p",
+    "ok": true,
+    "score": 0.994,
+    "margin": 0.387,
+    "runner_up": "6p",
+    "rotated": false,
+    "truth_score": 0.994,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 3,
+    "truth": "6p",
+    "read": "6p",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.386,
+    "runner_up": "5p",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 4,
+    "truth": "5p",
+    "read": "5p",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.286,
+    "runner_up": "4p",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 5,
+    "truth": "4p",
+    "read": "4p",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.282,
+    "runner_up": "5p",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 6,
+    "truth": "3p",
+    "read": "3p",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.516,
+    "runner_up": "5p",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 7,
+    "truth": "2p",
+    "read": "2p",
+    "ok": true,
+    "score": 0.999,
+    "margin": 0.406,
+    "runner_up": "5m",
+    "rotated": false,
+    "truth_score": 0.999,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 8,
+    "truth": "1p",
+    "read": "1p",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.385,
+    "runner_up": "F",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 9,
+    "truth": "9m",
+    "read": "9m",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.163,
+    "runner_up": "6m",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 10,
+    "truth": "8m",
+    "read": "8m",
+    "ok": true,
+    "score": 0.998,
+    "margin": 0.201,
+    "runner_up": "6m",
+    "rotated": false,
+    "truth_score": 0.998,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 11,
+    "truth": "7m",
+    "read": "7m",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.234,
+    "runner_up": "6m",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 12,
+    "truth": "6m",
+    "read": "6m",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.163,
+    "runner_up": "9m",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 13,
+    "truth": "5m",
+    "read": "5m",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.175,
+    "runner_up": "3m",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 14,
+    "truth": "4m",
+    "read": "4m",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.203,
+    "runner_up": "2m",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 15,
+    "truth": "3m",
+    "read": "3m",
+    "ok": true,
+    "score": 0.997,
+    "margin": 0.129,
+    "runner_up": "2m",
+    "rotated": false,
+    "truth_score": 0.997,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 16,
+    "truth": "2m",
+    "read": "2m",
+    "ok": true,
+    "score": 0.996,
+    "margin": 0.16,
+    "runner_up": "1m",
+    "rotated": false,
+    "truth_score": 0.996,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 17,
+    "truth": "1m",
+    "read": "1m",
+    "ok": true,
+    "score": 0.996,
+    "margin": 0.256,
+    "runner_up": "7m",
+    "rotated": false,
+    "truth_score": 0.996,
+    "truth_gap": 0.0
+   }
+  ],
+  "seconds": 0.572
+ },
+ "labels_A_flip": {
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "8p",
+    "read": "8p",
+    "ok": true,
+    "score": 0.94,
+    "margin": 0.241,
+    "runner_up": "6p",
+    "rotated": false,
+    "truth_score": 0.94,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 2,
+    "truth": "7p",
+    "read": "7p",
+    "ok": true,
+    "score": 0.888,
+    "margin": 0.333,
+    "runner_up": "6p",
+    "rotated": true,
+    "truth_score": 0.888,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 3,
+    "truth": "6p",
+    "read": "6p",
+    "ok": true,
+    "score": 0.93,
+    "margin": 0.345,
+    "runner_up": "5p",
+    "rotated": true,
+    "truth_score": 0.93,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 4,
+    "truth": "5p",
+    "read": "5p",
+    "ok": true,
+    "score": 0.968,
+    "margin": 0.215,
+    "runner_up": "4p",
+    "rotated": false,
+    "truth_score": 0.968,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 5,
+    "truth": "4p",
+    "read": "4p",
+    "ok": true,
+    "score": 0.973,
+    "margin": 0.245,
+    "runner_up": "5p",
+    "rotated": false,
+    "truth_score": 0.973,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 6,
+    "truth": "3p",
+    "read": "3p",
+    "ok": true,
+    "score": 0.976,
+    "margin": 0.492,
+    "runner_up": "5p",
+    "rotated": false,
+    "truth_score": 0.976,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 7,
+    "truth": "2p",
+    "read": "2p",
+    "ok": true,
+    "score": 0.987,
+    "margin": 0.395,
+    "runner_up": "5m",
+    "rotated": false,
+    "truth_score": 0.987,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 8,
+    "truth": "1p",
+    "read": "1p",
+    "ok": true,
+    "score": 0.996,
+    "margin": 0.384,
+    "runner_up": "F",
+    "rotated": false,
+    "truth_score": 0.996,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 9,
+    "truth": "9m",
+    "read": "9m",
+    "ok": true,
+    "score": 0.948,
+    "margin": 0.152,
+    "runner_up": "6m",
+    "rotated": true,
+    "truth_score": 0.948,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 10,
+    "truth": "8m",
+    "read": "8m",
+    "ok": true,
+    "score": 0.961,
+    "margin": 0.173,
+    "runner_up": "6m",
+    "rotated": true,
+    "truth_score": 0.961,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 11,
+    "truth": "7m",
+    "read": "7m",
+    "ok": true,
+    "score": 0.96,
+    "margin": 0.223,
+    "runner_up": "6m",
+    "rotated": true,
+    "truth_score": 0.96,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 12,
+    "truth": "6m",
+    "read": "6m",
+    "ok": true,
+    "score": 0.943,
+    "margin": 0.144,
+    "runner_up": "9m",
+    "rotated": true,
+    "truth_score": 0.943,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 13,
+    "truth": "5m",
+    "read": "5m",
+    "ok": true,
+    "score": 0.953,
+    "margin": 0.147,
+    "runner_up": "3m",
+    "rotated": true,
+    "truth_score": 0.953,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 14,
+    "truth": "4m",
+    "read": "4m",
+    "ok": true,
+    "score": 0.977,
+    "margin": 0.195,
+    "runner_up": "2m",
+    "rotated": true,
+    "truth_score": 0.977,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 15,
+    "truth": "3m",
+    "read": "3m",
+    "ok": true,
+    "score": 0.893,
+    "margin": 0.009,
+    "runner_up": "2m",
+    "rotated": true,
+    "truth_score": 0.893,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 16,
+    "truth": "2m",
+    "read": "2m",
+    "ok": true,
+    "score": 0.947,
+    "margin": 0.112,
+    "runner_up": "1m",
+    "rotated": true,
+    "truth_score": 0.947,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 17,
+    "truth": "1m",
+    "read": "1m",
+    "ok": true,
+    "score": 0.94,
+    "margin": 0.193,
+    "runner_up": "2m",
+    "rotated": true,
+    "truth_score": 0.94,
+    "truth_gap": 0.0
+   }
+  ],
+  "seconds": 0.584
+ },
+ "labels_B_flip": {
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "9p",
+    "read": "9p",
+    "ok": true,
+    "score": 0.913,
+    "margin": 0.395,
+    "runner_up": "6p",
+    "rotated": false,
+    "truth_score": 0.913,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 2,
+    "truth": "1s",
+    "read": "1s",
+    "ok": true,
+    "score": 0.775,
+    "margin": 0.216,
+    "runner_up": "E",
+    "rotated": true,
+    "truth_score": 0.775,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 3,
+    "truth": "2s",
+    "read": "2s",
+    "ok": true,
+    "score": 0.984,
+    "margin": 0.454,
+    "runner_up": "1s",
+    "rotated": false,
+    "truth_score": 0.984,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 4,
+    "truth": "3s",
+    "read": "3s",
+    "ok": true,
+    "score": 0.867,
+    "margin": 0.32,
+    "runner_up": "5s",
+    "rotated": true,
+    "truth_score": 0.867,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 5,
+    "truth": "4s",
+    "read": "4s",
+    "ok": true,
+    "score": 0.976,
+    "margin": 0.125,
+    "runner_up": "5s",
+    "rotated": false,
+    "truth_score": 0.976,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 6,
+    "truth": "5s",
+    "read": "5s",
+    "ok": true,
+    "score": 0.987,
+    "margin": 0.136,
+    "runner_up": "4s",
+    "rotated": false,
+    "truth_score": 0.987,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 7,
+    "truth": "6s",
+    "read": "6s",
+    "ok": true,
+    "score": 0.972,
+    "margin": 0.284,
+    "runner_up": "9s",
+    "rotated": false,
+    "truth_score": 0.972,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 8,
+    "truth": "7s",
+    "read": "7s",
+    "ok": true,
+    "score": 0.962,
+    "margin": 0.218,
+    "runner_up": "9s",
+    "rotated": true,
+    "truth_score": 0.962,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 9,
+    "truth": "8s",
+    "read": "8s",
+    "ok": true,
+    "score": 0.969,
+    "margin": 0.372,
+    "runner_up": "6s",
+    "rotated": false,
+    "truth_score": 0.969,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 10,
+    "truth": "9s",
+    "read": "9s",
+    "ok": true,
+    "score": 0.986,
+    "margin": 0.224,
+    "runner_up": "7s",
+    "rotated": false,
+    "truth_score": 0.986,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 11,
+    "truth": "E",
+    "read": "E",
+    "ok": true,
+    "score": 0.961,
+    "margin": 0.322,
+    "runner_up": "C",
+    "rotated": true,
+    "truth_score": 0.961,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 12,
+    "truth": "S",
+    "read": "S",
+    "ok": true,
+    "score": 0.957,
+    "margin": 0.29,
+    "runner_up": "W",
+    "rotated": true,
+    "truth_score": 0.957,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 13,
+    "truth": "W",
+    "read": "W",
+    "ok": true,
+    "score": 0.918,
+    "margin": 0.23,
+    "runner_up": "S",
+    "rotated": true,
+    "truth_score": 0.918,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 14,
+    "truth": "N",
+    "read": "N",
+    "ok": true,
+    "score": 0.978,
+    "margin": 0.372,
+    "runner_up": "S",
+    "rotated": true,
+    "truth_score": 0.978,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 15,
+    "truth": "C",
+    "read": "C",
+    "ok": true,
+    "score": 0.927,
+    "margin": 0.295,
+    "runner_up": "E",
+    "rotated": true,
+    "truth_score": 0.927,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 16,
+    "truth": "F",
+    "read": "F",
+    "ok": true,
+    "score": 0.911,
+    "margin": 0.306,
+    "runner_up": "1p",
+    "rotated": true,
+    "truth_score": 0.911,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 17,
+    "truth": "P",
+    "read": "P",
+    "ok": true,
+    "score": 0.97,
+    "margin": 0.414,
+    "runner_up": "8s",
+    "rotated": false,
+    "truth_score": 0.97,
+    "truth_gap": 0.0
+   }
+  ],
+  "seconds": 0.585
+ },
+ "row_17_armpose": {
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "9p",
+    "read": "9p",
+    "ok": true,
+    "score": 0.921,
+    "margin": 0.426,
+    "runner_up": "6p",
+    "rotated": false,
+    "truth_score": 0.921,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 2,
+    "truth": "1s",
+    "read": "1s",
+    "ok": true,
+    "score": 0.768,
+    "margin": 0.2,
+    "runner_up": "E",
+    "rotated": true,
+    "truth_score": 0.768,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 3,
+    "truth": "2s",
+    "read": "2s",
+    "ok": true,
+    "score": 0.99,
+    "margin": 0.459,
+    "runner_up": "1s",
+    "rotated": false,
+    "truth_score": 0.99,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 4,
+    "truth": "3s",
+    "read": "3s",
+    "ok": true,
+    "score": 0.878,
+    "margin": 0.349,
+    "runner_up": "5s",
+    "rotated": true,
+    "truth_score": 0.878,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 5,
+    "truth": "4s",
+    "read": "4s",
+    "ok": true,
+    "score": 0.975,
+    "margin": 0.124,
+    "runner_up": "5s",
+    "rotated": false,
+    "truth_score": 0.975,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 6,
+    "truth": "5s",
+    "read": "5s",
+    "ok": true,
+    "score": 0.962,
+    "margin": 0.096,
+    "runner_up": "4s",
+    "rotated": false,
+    "truth_score": 0.962,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 7,
+    "truth": "6s",
+    "read": "6s",
+    "ok": true,
+    "score": 0.975,
+    "margin": 0.275,
+    "runner_up": "9s",
+    "rotated": false,
+    "truth_score": 0.975,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 8,
+    "truth": "7s",
+    "read": "7s",
+    "ok": true,
+    "score": 0.939,
+    "margin": 0.174,
+    "runner_up": "9s",
+    "rotated": true,
+    "truth_score": 0.939,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 9,
+    "truth": "8s",
+    "read": "8s",
+    "ok": true,
+    "score": 0.988,
+    "margin": 0.401,
+    "runner_up": "4p",
+    "rotated": false,
+    "truth_score": 0.988,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 10,
+    "truth": "9s",
+    "read": "9s",
+    "ok": true,
+    "score": 0.961,
+    "margin": 0.208,
+    "runner_up": "7s",
+    "rotated": false,
+    "truth_score": 0.961,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 11,
+    "truth": "E",
+    "read": "E",
+    "ok": true,
+    "score": 0.971,
+    "margin": 0.336,
+    "runner_up": "C",
+    "rotated": true,
+    "truth_score": 0.971,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 12,
+    "truth": "S",
+    "read": "S",
+    "ok": true,
+    "score": 0.965,
+    "margin": 0.293,
+    "runner_up": "W",
+    "rotated": true,
+    "truth_score": 0.965,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 13,
+    "truth": "W",
+    "read": "W",
+    "ok": true,
+    "score": 0.902,
+    "margin": 0.225,
+    "runner_up": "S",
+    "rotated": true,
+    "truth_score": 0.902,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 14,
+    "truth": "N",
+    "read": "N",
+    "ok": true,
+    "score": 0.959,
+    "margin": 0.373,
+    "runner_up": "S",
+    "rotated": true,
+    "truth_score": 0.959,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 15,
+    "truth": "C",
+    "read": "C",
+    "ok": true,
+    "score": 0.917,
+    "margin": 0.31,
+    "runner_up": "E",
+    "rotated": true,
+    "truth_score": 0.917,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 16,
+    "truth": "F",
+    "read": "F",
+    "ok": true,
+    "score": 0.898,
+    "margin": 0.318,
+    "runner_up": "W",
+    "rotated": true,
+    "truth_score": 0.898,
+    "truth_gap": 0.0
+   },
+   {
+    "pos": 17,
+    "truth": "P",
+    "read": "P",
+    "ok": true,
+    "score": 0.974,
+    "margin": 0.422,
+    "runner_up": "8s",
+    "rotated": false,
+    "truth_score": 0.974,
+    "truth_gap": 0.0
+   }
+  ],
+  "seconds": 0.585
+ },
+ "cross": {
+  "1203->1202_row_17": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "8p",
+     "read": "8p",
+     "ok": true,
+     "score": 0.918,
+     "margin": 0.219,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.918,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 2,
+     "truth": "7p",
+     "read": "7p",
+     "ok": true,
+     "score": 0.953,
+     "margin": 0.377,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.953,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "6p",
+     "read": "6p",
+     "ok": true,
+     "score": 0.987,
+     "margin": 0.29,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.987,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "5p",
+     "read": "5p",
+     "ok": true,
+     "score": 0.952,
+     "margin": 0.184,
+     "runner_up": "4p",
+     "rotated": false,
+     "truth_score": 0.952,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4p",
+     "read": "4p",
+     "ok": true,
+     "score": 0.967,
+     "margin": 0.261,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.967,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "3p",
+     "read": "3p",
+     "ok": true,
+     "score": 0.982,
+     "margin": 0.448,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.982,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "2p",
+     "read": "2p",
+     "ok": true,
+     "score": 0.989,
+     "margin": 0.35,
+     "runner_up": "C",
+     "rotated": false,
+     "truth_score": 0.989,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "1p",
+     "read": "1p",
+     "ok": true,
+     "score": 0.989,
+     "margin": 0.385,
+     "runner_up": "F",
+     "rotated": false,
+     "truth_score": 0.989,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "9m",
+     "read": "9m",
+     "ok": true,
+     "score": 0.99,
+     "margin": 0.176,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.99,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "8m",
+     "read": "8m",
+     "ok": true,
+     "score": 0.982,
+     "margin": 0.207,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.982,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "7m",
+     "read": "7m",
+     "ok": true,
+     "score": 0.98,
+     "margin": 0.234,
+     "runner_up": "1m",
+     "rotated": false,
+     "truth_score": 0.98,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "6m",
+     "read": "6m",
+     "ok": true,
+     "score": 0.987,
+     "margin": 0.183,
+     "runner_up": "9m",
+     "rotated": false,
+     "truth_score": 0.987,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "5m",
+     "read": "5m",
+     "ok": true,
+     "score": 0.971,
+     "margin": 0.165,
+     "runner_up": "3m",
+     "rotated": false,
+     "truth_score": 0.971,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "4m",
+     "read": "4m",
+     "ok": true,
+     "score": 0.972,
+     "margin": 0.197,
+     "runner_up": "2m",
+     "rotated": false,
+     "truth_score": 0.972,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "3m",
+     "read": "3m",
+     "ok": true,
+     "score": 0.98,
+     "margin": 0.123,
+     "runner_up": "2m",
+     "rotated": false,
+     "truth_score": 0.98,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "2m",
+     "read": "2m",
+     "ok": true,
+     "score": 0.967,
+     "margin": 0.12,
+     "runner_up": "1m",
+     "rotated": false,
+     "truth_score": 0.967,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "1m",
+     "read": "1m",
+     "ok": true,
+     "score": 0.967,
+     "margin": 0.243,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.967,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.567
+  },
+  "1203->1202_labels_A": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "1m",
+     "read": "1m",
+     "ok": true,
+     "score": 0.789,
+     "margin": 0.114,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.789,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 2,
+     "truth": "2m",
+     "read": "2m",
+     "ok": true,
+     "score": 0.862,
+     "margin": 0.121,
+     "runner_up": "1m",
+     "rotated": false,
+     "truth_score": 0.862,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "3m",
+     "read": "3m",
+     "ok": true,
+     "score": 0.917,
+     "margin": 0.11,
+     "runner_up": "2m",
+     "rotated": false,
+     "truth_score": 0.917,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "4m",
+     "read": "4m",
+     "ok": true,
+     "score": 0.908,
+     "margin": 0.138,
+     "runner_up": "2m",
+     "rotated": false,
+     "truth_score": 0.908,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "5m",
+     "read": "5m",
+     "ok": true,
+     "score": 0.934,
+     "margin": 0.155,
+     "runner_up": "3m",
+     "rotated": false,
+     "truth_score": 0.934,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "6m",
+     "read": "6m",
+     "ok": true,
+     "score": 0.94,
+     "margin": 0.162,
+     "runner_up": "9m",
+     "rotated": false,
+     "truth_score": 0.94,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "7m",
+     "read": "7m",
+     "ok": true,
+     "score": 0.964,
+     "margin": 0.219,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.964,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "8m",
+     "read": "8m",
+     "ok": true,
+     "score": 0.972,
+     "margin": 0.184,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.972,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "9m",
+     "read": "9m",
+     "ok": true,
+     "score": 0.989,
+     "margin": 0.18,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.989,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "1p",
+     "read": "1p",
+     "ok": true,
+     "score": 0.949,
+     "margin": 0.357,
+     "runner_up": "F",
+     "rotated": false,
+     "truth_score": 0.949,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "2p",
+     "read": "2p",
+     "ok": true,
+     "score": 0.924,
+     "margin": 0.277,
+     "runner_up": "C",
+     "rotated": false,
+     "truth_score": 0.924,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "3p",
+     "read": "3p",
+     "ok": true,
+     "score": 0.898,
+     "margin": 0.388,
+     "runner_up": "2p",
+     "rotated": false,
+     "truth_score": 0.898,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "4p",
+     "read": "4p",
+     "ok": true,
+     "score": 0.804,
+     "margin": 0.221,
+     "runner_up": "8s",
+     "rotated": false,
+     "truth_score": 0.804,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "5p",
+     "read": "5p",
+     "ok": true,
+     "score": 0.76,
+     "margin": 0.027,
+     "runner_up": "4p",
+     "rotated": true,
+     "truth_score": 0.76,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "6p",
+     "read": "6p",
+     "ok": true,
+     "score": 0.742,
+     "margin": 0.1,
+     "runner_up": "4p",
+     "rotated": false,
+     "truth_score": 0.742,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "7p",
+     "read": "7p",
+     "ok": true,
+     "score": 0.75,
+     "margin": 0.174,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.75,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "8p",
+     "read": "P",
+     "ok": false,
+     "score": 0.612,
+     "margin": 0.009,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.49,
+     "truth_gap": 0.122
+    }
+   ],
+   "seconds": 0.567
+  },
+  "1203->1202_labels_B": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "9p",
+     "read": "9p",
+     "ok": true,
+     "score": 0.944,
+     "margin": 0.192,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.944,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 2,
+     "truth": "1s",
+     "read": "1s",
+     "ok": true,
+     "score": 0.828,
+     "margin": 0.255,
+     "runner_up": "E",
+     "rotated": false,
+     "truth_score": 0.828,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "2s",
+     "read": "2s",
+     "ok": true,
+     "score": 0.986,
+     "margin": 0.35,
+     "runner_up": "4s",
+     "rotated": false,
+     "truth_score": 0.986,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "3s",
+     "read": "3s",
+     "ok": true,
+     "score": 0.97,
+     "margin": 0.381,
+     "runner_up": "5s",
+     "rotated": false,
+     "truth_score": 0.97,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4s",
+     "read": "4s",
+     "ok": true,
+     "score": 0.979,
+     "margin": 0.136,
+     "runner_up": "5s",
+     "rotated": false,
+     "truth_score": 0.979,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "5s",
+     "read": "5s",
+     "ok": true,
+     "score": 0.956,
+     "margin": 0.103,
+     "runner_up": "4s",
+     "rotated": false,
+     "truth_score": 0.956,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "6s",
+     "read": "6s",
+     "ok": true,
+     "score": 0.963,
+     "margin": 0.209,
+     "runner_up": "9s",
+     "rotated": false,
+     "truth_score": 0.963,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "7s",
+     "read": "7s",
+     "ok": true,
+     "score": 0.984,
+     "margin": 0.215,
+     "runner_up": "9s",
+     "rotated": false,
+     "truth_score": 0.984,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "8s",
+     "read": "8s",
+     "ok": true,
+     "score": 0.988,
+     "margin": 0.379,
+     "runner_up": "4p",
+     "rotated": false,
+     "truth_score": 0.988,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "9s",
+     "read": "9s",
+     "ok": true,
+     "score": 0.978,
+     "margin": 0.248,
+     "runner_up": "6s",
+     "rotated": false,
+     "truth_score": 0.978,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "E",
+     "read": "E",
+     "ok": true,
+     "score": 0.991,
+     "margin": 0.341,
+     "runner_up": "C",
+     "rotated": false,
+     "truth_score": 0.991,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "S",
+     "read": "S",
+     "ok": true,
+     "score": 0.99,
+     "margin": 0.29,
+     "runner_up": "W",
+     "rotated": false,
+     "truth_score": 0.99,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "W",
+     "read": "W",
+     "ok": true,
+     "score": 0.973,
+     "margin": 0.288,
+     "runner_up": "S",
+     "rotated": false,
+     "truth_score": 0.973,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "N",
+     "read": "N",
+     "ok": true,
+     "score": 0.982,
+     "margin": 0.361,
+     "runner_up": "S",
+     "rotated": false,
+     "truth_score": 0.982,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "C",
+     "read": "C",
+     "ok": true,
+     "score": 0.988,
+     "margin": 0.31,
+     "runner_up": "W",
+     "rotated": false,
+     "truth_score": 0.988,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "F",
+     "read": "F",
+     "ok": true,
+     "score": 0.964,
+     "margin": 0.314,
+     "runner_up": "W",
+     "rotated": false,
+     "truth_score": 0.964,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "P",
+     "read": "P",
+     "ok": true,
+     "score": 0.946,
+     "margin": 0.364,
+     "runner_up": "8s",
+     "rotated": false,
+     "truth_score": 0.946,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.565
+  },
+  "1202->1203_row_17_retake": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "8p",
+     "read": "6p",
+     "ok": false,
+     "score": 0.637,
+     "margin": 0.001,
+     "runner_up": "1p",
+     "rotated": true,
+     "truth_score": 0.622,
+     "truth_gap": 0.014
+    },
+    {
+     "pos": 2,
+     "truth": "7p",
+     "read": "7p",
+     "ok": true,
+     "score": 0.77,
+     "margin": 0.211,
+     "runner_up": "6p",
+     "rotated": false,
+     "truth_score": 0.77,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "6p",
+     "read": "6p",
+     "ok": true,
+     "score": 0.781,
+     "margin": 0.16,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.781,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "5p",
+     "read": "5p",
+     "ok": true,
+     "score": 0.754,
+     "margin": 0.168,
+     "runner_up": "4p",
+     "rotated": true,
+     "truth_score": 0.754,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4p",
+     "read": "4p",
+     "ok": true,
+     "score": 0.792,
+     "margin": 0.05,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.792,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "3p",
+     "read": "3p",
+     "ok": true,
+     "score": 0.908,
+     "margin": 0.423,
+     "runner_up": "2p",
+     "rotated": false,
+     "truth_score": 0.908,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "2p",
+     "read": "2p",
+     "ok": true,
+     "score": 0.923,
+     "margin": 0.268,
+     "runner_up": "5m",
+     "rotated": false,
+     "truth_score": 0.923,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "1p",
+     "read": "1p",
+     "ok": true,
+     "score": 0.961,
+     "margin": 0.363,
+     "runner_up": "F",
+     "rotated": false,
+     "truth_score": 0.961,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "9m",
+     "read": "9m",
+     "ok": true,
+     "score": 0.991,
+     "margin": 0.207,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.991,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "8m",
+     "read": "8m",
+     "ok": true,
+     "score": 0.983,
+     "margin": 0.25,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.983,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "7m",
+     "read": "7m",
+     "ok": true,
+     "score": 0.937,
+     "margin": 0.227,
+     "runner_up": "8m",
+     "rotated": false,
+     "truth_score": 0.937,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "6m",
+     "read": "6m",
+     "ok": true,
+     "score": 0.94,
+     "margin": 0.147,
+     "runner_up": "9m",
+     "rotated": false,
+     "truth_score": 0.94,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "5m",
+     "read": "5m",
+     "ok": true,
+     "score": 0.877,
+     "margin": 0.15,
+     "runner_up": "8m",
+     "rotated": false,
+     "truth_score": 0.877,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "4m",
+     "read": "4m",
+     "ok": true,
+     "score": 0.838,
+     "margin": 0.104,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.838,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "3m",
+     "read": "3m",
+     "ok": true,
+     "score": 0.772,
+     "margin": 0.007,
+     "runner_up": "1m",
+     "rotated": false,
+     "truth_score": 0.772,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "2m",
+     "read": "1m",
+     "ok": false,
+     "score": 0.817,
+     "margin": 0.041,
+     "runner_up": "2m",
+     "rotated": false,
+     "truth_score": 0.775,
+     "truth_gap": 0.041
+    },
+    {
+     "pos": 17,
+     "truth": "1m",
+     "read": "1m",
+     "ok": true,
+     "score": 0.753,
+     "margin": 0.04,
+     "runner_up": "6m",
+     "rotated": false,
+     "truth_score": 0.753,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.591
+  },
+  "1202->1203_labels_A_flip": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "8p",
+     "read": "6p",
+     "ok": false,
+     "score": 0.651,
+     "margin": 0.008,
+     "runner_up": "8p",
+     "rotated": true,
+     "truth_score": 0.643,
+     "truth_gap": 0.008
+    },
+    {
+     "pos": 2,
+     "truth": "7p",
+     "read": "7p",
+     "ok": true,
+     "score": 0.721,
+     "margin": 0.2,
+     "runner_up": "8p",
+     "rotated": true,
+     "truth_score": 0.721,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "6p",
+     "read": "6p",
+     "ok": true,
+     "score": 0.734,
+     "margin": 0.126,
+     "runner_up": "4p",
+     "rotated": true,
+     "truth_score": 0.734,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "5p",
+     "read": "5p",
+     "ok": true,
+     "score": 0.796,
+     "margin": 0.179,
+     "runner_up": "4p",
+     "rotated": false,
+     "truth_score": 0.796,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4p",
+     "read": "4p",
+     "ok": true,
+     "score": 0.79,
+     "margin": 0.047,
+     "runner_up": "5p",
+     "rotated": false,
+     "truth_score": 0.79,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "3p",
+     "read": "3p",
+     "ok": true,
+     "score": 0.915,
+     "margin": 0.433,
+     "runner_up": "2p",
+     "rotated": false,
+     "truth_score": 0.915,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "2p",
+     "read": "2p",
+     "ok": true,
+     "score": 0.932,
+     "margin": 0.295,
+     "runner_up": "5m",
+     "rotated": false,
+     "truth_score": 0.932,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "1p",
+     "read": "1p",
+     "ok": true,
+     "score": 0.963,
+     "margin": 0.363,
+     "runner_up": "F",
+     "rotated": false,
+     "truth_score": 0.963,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "9m",
+     "read": "9m",
+     "ok": true,
+     "score": 0.92,
+     "margin": 0.192,
+     "runner_up": "8m",
+     "rotated": true,
+     "truth_score": 0.92,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "8m",
+     "read": "8m",
+     "ok": true,
+     "score": 0.93,
+     "margin": 0.229,
+     "runner_up": "1m",
+     "rotated": true,
+     "truth_score": 0.93,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "7m",
+     "read": "7m",
+     "ok": true,
+     "score": 0.911,
+     "margin": 0.205,
+     "runner_up": "4m",
+     "rotated": true,
+     "truth_score": 0.911,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "6m",
+     "read": "6m",
+     "ok": true,
+     "score": 0.902,
+     "margin": 0.148,
+     "runner_up": "8m",
+     "rotated": true,
+     "truth_score": 0.902,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "5m",
+     "read": "5m",
+     "ok": true,
+     "score": 0.906,
+     "margin": 0.123,
+     "runner_up": "3m",
+     "rotated": true,
+     "truth_score": 0.906,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "4m",
+     "read": "4m",
+     "ok": true,
+     "score": 0.895,
+     "margin": 0.146,
+     "runner_up": "5m",
+     "rotated": true,
+     "truth_score": 0.895,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "3m",
+     "read": "3m",
+     "ok": true,
+     "score": 0.891,
+     "margin": 0.07,
+     "runner_up": "2m",
+     "rotated": true,
+     "truth_score": 0.891,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "2m",
+     "read": "2m",
+     "ok": true,
+     "score": 0.861,
+     "margin": 0.045,
+     "runner_up": "1m",
+     "rotated": true,
+     "truth_score": 0.861,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "1m",
+     "read": "1m",
+     "ok": true,
+     "score": 0.813,
+     "margin": 0.115,
+     "runner_up": "2m",
+     "rotated": true,
+     "truth_score": 0.813,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.58
+  },
+  "1202->1203_labels_B_flip": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "9p",
+     "read": "9p",
+     "ok": true,
+     "score": 0.943,
+     "margin": 0.388,
+     "runner_up": "1p",
+     "rotated": false,
+     "truth_score": 0.943,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 2,
+     "truth": "1s",
+     "read": "1s",
+     "ok": true,
+     "score": 0.687,
+     "margin": 0.121,
+     "runner_up": "E",
+     "rotated": true,
+     "truth_score": 0.687,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "2s",
+     "read": "2s",
+     "ok": true,
+     "score": 0.988,
+     "margin": 0.43,
+     "runner_up": "7m",
+     "rotated": false,
+     "truth_score": 0.988,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "3s",
+     "read": "3s",
+     "ok": true,
+     "score": 0.921,
+     "margin": 0.307,
+     "runner_up": "5s",
+     "rotated": true,
+     "truth_score": 0.921,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4s",
+     "read": "4s",
+     "ok": true,
+     "score": 0.971,
+     "margin": 0.131,
+     "runner_up": "5s",
+     "rotated": false,
+     "truth_score": 0.971,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "5s",
+     "read": "5s",
+     "ok": true,
+     "score": 0.956,
+     "margin": 0.119,
+     "runner_up": "4s",
+     "rotated": false,
+     "truth_score": 0.956,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "6s",
+     "read": "6s",
+     "ok": true,
+     "score": 0.955,
+     "margin": 0.265,
+     "runner_up": "9s",
+     "rotated": false,
+     "truth_score": 0.955,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "7s",
+     "read": "7s",
+     "ok": true,
+     "score": 0.943,
+     "margin": 0.145,
+     "runner_up": "9s",
+     "rotated": true,
+     "truth_score": 0.943,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "8s",
+     "read": "8s",
+     "ok": true,
+     "score": 0.967,
+     "margin": 0.367,
+     "runner_up": "4p",
+     "rotated": false,
+     "truth_score": 0.967,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "9s",
+     "read": "9s",
+     "ok": true,
+     "score": 0.982,
+     "margin": 0.224,
+     "runner_up": "6s",
+     "rotated": false,
+     "truth_score": 0.982,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "E",
+     "read": "E",
+     "ok": true,
+     "score": 0.944,
+     "margin": 0.314,
+     "runner_up": "C",
+     "rotated": true,
+     "truth_score": 0.944,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "S",
+     "read": "S",
+     "ok": true,
+     "score": 0.949,
+     "margin": 0.284,
+     "runner_up": "W",
+     "rotated": true,
+     "truth_score": 0.949,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "W",
+     "read": "W",
+     "ok": true,
+     "score": 0.924,
+     "margin": 0.25,
+     "runner_up": "S",
+     "rotated": true,
+     "truth_score": 0.924,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "N",
+     "read": "N",
+     "ok": true,
+     "score": 0.966,
+     "margin": 0.377,
+     "runner_up": "S",
+     "rotated": true,
+     "truth_score": 0.966,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "C",
+     "read": "C",
+     "ok": true,
+     "score": 0.952,
+     "margin": 0.289,
+     "runner_up": "W",
+     "rotated": true,
+     "truth_score": 0.952,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "F",
+     "read": "F",
+     "ok": true,
+     "score": 0.93,
+     "margin": 0.333,
+     "runner_up": "W",
+     "rotated": true,
+     "truth_score": 0.93,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "P",
+     "read": "P",
+     "ok": true,
+     "score": 0.944,
+     "margin": 0.34,
+     "runner_up": "8s",
+     "rotated": false,
+     "truth_score": 0.944,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.584
+  },
+  "1202->1203_row_17_armpose": {
+   "rows": [
+    {
+     "pos": 1,
+     "truth": "9p",
+     "read": "9p",
+     "ok": true,
+     "score": 0.868,
+     "margin": 0.32,
+     "runner_up": "1p",
+     "rotated": false,
+     "truth_score": 0.868,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 2,
+     "truth": "1s",
+     "read": "1s",
+     "ok": true,
+     "score": 0.704,
+     "margin": 0.134,
+     "runner_up": "E",
+     "rotated": true,
+     "truth_score": 0.704,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 3,
+     "truth": "2s",
+     "read": "2s",
+     "ok": true,
+     "score": 0.974,
+     "margin": 0.425,
+     "runner_up": "7m",
+     "rotated": false,
+     "truth_score": 0.974,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 4,
+     "truth": "3s",
+     "read": "3s",
+     "ok": true,
+     "score": 0.905,
+     "margin": 0.277,
+     "runner_up": "5s",
+     "rotated": true,
+     "truth_score": 0.905,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 5,
+     "truth": "4s",
+     "read": "4s",
+     "ok": true,
+     "score": 0.977,
+     "margin": 0.144,
+     "runner_up": "5s",
+     "rotated": false,
+     "truth_score": 0.977,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 6,
+     "truth": "5s",
+     "read": "5s",
+     "ok": true,
+     "score": 0.984,
+     "margin": 0.131,
+     "runner_up": "4s",
+     "rotated": false,
+     "truth_score": 0.984,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 7,
+     "truth": "6s",
+     "read": "6s",
+     "ok": true,
+     "score": 0.985,
+     "margin": 0.292,
+     "runner_up": "9s",
+     "rotated": false,
+     "truth_score": 0.985,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 8,
+     "truth": "7s",
+     "read": "7s",
+     "ok": true,
+     "score": 0.927,
+     "margin": 0.109,
+     "runner_up": "9s",
+     "rotated": true,
+     "truth_score": 0.927,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 9,
+     "truth": "8s",
+     "read": "8s",
+     "ok": true,
+     "score": 0.984,
+     "margin": 0.381,
+     "runner_up": "4s",
+     "rotated": false,
+     "truth_score": 0.984,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 10,
+     "truth": "9s",
+     "read": "9s",
+     "ok": true,
+     "score": 0.963,
+     "margin": 0.197,
+     "runner_up": "7s",
+     "rotated": false,
+     "truth_score": 0.963,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 11,
+     "truth": "E",
+     "read": "E",
+     "ok": true,
+     "score": 0.943,
+     "margin": 0.312,
+     "runner_up": "C",
+     "rotated": true,
+     "truth_score": 0.943,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 12,
+     "truth": "S",
+     "read": "S",
+     "ok": true,
+     "score": 0.948,
+     "margin": 0.291,
+     "runner_up": "W",
+     "rotated": true,
+     "truth_score": 0.948,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 13,
+     "truth": "W",
+     "read": "W",
+     "ok": true,
+     "score": 0.899,
+     "margin": 0.241,
+     "runner_up": "S",
+     "rotated": true,
+     "truth_score": 0.899,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 14,
+     "truth": "N",
+     "read": "N",
+     "ok": true,
+     "score": 0.958,
+     "margin": 0.391,
+     "runner_up": "C",
+     "rotated": true,
+     "truth_score": 0.958,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 15,
+     "truth": "C",
+     "read": "C",
+     "ok": true,
+     "score": 0.917,
+     "margin": 0.274,
+     "runner_up": "E",
+     "rotated": true,
+     "truth_score": 0.917,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 16,
+     "truth": "F",
+     "read": "F",
+     "ok": true,
+     "score": 0.898,
+     "margin": 0.309,
+     "runner_up": "W",
+     "rotated": true,
+     "truth_score": 0.898,
+     "truth_gap": 0.0
+    },
+    {
+     "pos": 17,
+     "truth": "P",
+     "read": "P",
+     "ok": true,
+     "score": 0.936,
+     "margin": 0.322,
+     "runner_up": "8s",
+     "rotated": false,
+     "truth_score": 0.936,
+     "truth_gap": 0.0
+    }
+   ],
+   "seconds": 0.59
+  }
+ },
+ "params": {
+  "face": [
+   60,
+   80
+  ],
+  "margin": 0.06,
+  "border": 10,
+  "scales": [
+   0.9,
+   1.0,
+   1.1
+  ],
+  "d_keep": 0.85
+ }
+}

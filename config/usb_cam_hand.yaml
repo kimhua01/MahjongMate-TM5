@@ -1,0 +1,37 @@
+# usb_cam parameters for the hand webcam (provided by the TA; the unit can differ
+# between sessions, expected 11/30): Logitech 4K Pro Magnetic Webcam (UVC,
+# USB-C; 1080p at 30 or 60 fps per Logitech; RGB only), used at 1920 x 1080 (11/30).
+# framerate 10.0: if the usb_cam log refuses or warns about it, the lab procedure adds
+# -p framerate:=30.0 on the command line and records it.
+# Parameter names from reference/usb_cam/params.yaml (= params_1.yaml of the
+# ros-drivers/usb_cam ros2 branch, the one-camera example). Changed from the
+# example: video_device, image_width, image_height, framerate, camera_info_url,
+# autofocus; everything else as in the example. The lab PC's installed
+# params.yaml (copied to data/lab_MMDD/lab_version/ in the lab procedure) is the final
+# reference for the names.
+# video_device is TBD: found at the lab with ls /dev/video*, given on the command
+# line in the lab procedure:
+#   ros2 run usb_cam usb_cam_node_exe --ros-args --params-file config/usb_cam_hand.yaml -p video_device:=/dev/videoN
+/**:
+    ros__parameters:
+      video_device: "TBD"
+      framerate: 10.0
+      io_method: "mmap"
+      frame_id: "camera"
+      pixel_format: "mjpeg2rgb"  # see usb_cam/supported_formats for list of supported formats
+      av_device_format: "YUV422P"
+      image_width: 1920
+      image_height: 1080
+      camera_name: "test_camera"
+      camera_info_url: ""
+      brightness: -1
+      contrast: -1
+      saturation: -1
+      sharpness: -1
+      gain: -1
+      auto_white_balance: true
+      white_balance: 4000
+      autoexposure: true
+      exposure: 100
+      autofocus: true
+      focus: -1

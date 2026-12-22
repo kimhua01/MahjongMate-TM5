@@ -1,0 +1,89 @@
+{
+  "result": "7m",
+  "description": "七萬",
+  "frames": [
+    {
+      "status": "7m",
+      "regions": 1,
+      "lost_px": 130,
+      "tile": "7m",
+      "score": 0.902,
+      "margin": 0.209,
+      "runner_up": "6m",
+      "accepted": true,
+      "center": [
+        1012.5,
+        324.1
+      ],
+      "quad": [
+        [
+          1053.0,
+          253.0
+        ],
+        [
+          1069.0,
+          385.0
+        ],
+        [
+          971.0,
+          396.0
+        ],
+        [
+          956.0,
+          265.0
+        ]
+      ],
+      "zh": "七萬",
+      "runner_zh": "六萬",
+      "numeral": "7m",
+      "numeral_margin": 0.324,
+      "reason": "best 7m score 0.902 margin 0.209"
+    },
+    {
+      "status": "7m",
+      "regions": 1,
+      "lost_px": 107,
+      "tile": "7m",
+      "score": 0.886,
+      "margin": 0.183,
+      "runner_up": "6m",
+      "accepted": true,
+      "center": [
+        1012.4,
+        324.3
+      ],
+      "quad": [
+        [
+          1053.0,
+          253.0
+        ],
+        [
+          1070.0,
+          384.0
+        ],
+        [
+          971.0,
+          397.0
+        ],
+        [
+          955.0,
+          267.0
+        ]
+      ],
+      "zh": "七萬",
+      "runner_zh": "六萬",
+      "numeral": "7m",
+      "numeral_margin": 0.275,
+      "reason": "best 7m score 0.886 margin 0.183"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_01a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_01b.png"
+  ],
+  "seat": "A",
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmseat.1"
+}

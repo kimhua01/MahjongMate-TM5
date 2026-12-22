@@ -1,0 +1,20 @@
+01a 7m 7m ok 7m True
+01b 7m 7m ok 7m True
+02a None CHECK on a seat boundary CHECK True
+02b None CHECK on a seat boundary CHECK True
+03a None 5s ok 5s True
+03b None 5s ok 5s True
+04a None CHECK None CHECK True
+04b None CHECK None CHECK True
+05a None CHECK None CHECK True
+05b None CHECK None CHECK True
+06a None CHECK None CHECK True
+06b None CHECK None CHECK True
+07a None CHECK None CHECK True
+07b None CHECK None CHECK True
+08a None CHECK None CHECK True
+08b None CHECK None CHECK True
+09a None CHECK None CHECK True
+09b None CHECK None CHECK True
+10a None E ok E True
+10b None E ok E True

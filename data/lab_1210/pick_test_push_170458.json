@@ -1,0 +1,76 @@
+{
+ "test": "push",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "--lab-values",
+  "/dev/fd/62",
+  "push",
+  "--pos",
+  "9"
+ ],
+ "exit_code": 1,
+ "error": null,
+ "events": [],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:04:55"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:04:55"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:04:55"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 2.8,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:04:58"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row once, then the push of [9] is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 30 %, Line 80 mm/s, push 30 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE push ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The tiles stand touching where row_cam.py place said OK, faces toward the webcam.",
+  "  4. Nothing lies on the table between the arm and the row.",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "Not started."
+ ]
+}

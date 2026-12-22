@@ -1,0 +1,172 @@
+{
+ "test": "reveal",
+ "dry_run": true,
+ "argv": [
+  "--dry-run",
+  "--top-image",
+  "data/lab_1215/camera/game_top_130933.jpg",
+  "reveal",
+  "--positions",
+  "1",
+  "2"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1215",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    17
+   ],
+   "row_deg": -135.86,
+   "pitch_mm": 24.915,
+   "row_length_mm": 423.6,
+   "n_seams": 7,
+   "n_seams_expected": 7,
+   "width_sd_mm": 0.169,
+   "line_resid_mm": 0.38,
+   "max_line_dev_mm": 0.64,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 52.0,
+    "p95": 168.0,
+    "p99": 170.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     370.76,
+     623.74
+    ],
+    [
+     352.43,
+     606.79
+    ],
+    [
+     334.0,
+     590.04
+    ],
+    [
+     315.72,
+     573.15
+    ],
+    [
+     298.0,
+     555.67
+    ],
+    [
+     280.07,
+     538.27
+    ],
+    [
+     261.95,
+     520.97
+    ],
+    [
+     244.31,
+     503.58
+    ],
+    [
+     226.88,
+     485.82
+    ],
+    [
+     208.99,
+     468.47
+    ],
+    [
+     190.8,
+     451.39
+    ],
+    [
+     172.93,
+     434.04
+    ],
+    [
+     155.31,
+     416.42
+    ],
+    [
+     137.62,
+     398.87
+    ],
+    [
+     119.96,
+     381.29
+    ],
+    [
+     102.34,
+     363.68
+    ],
+    [
+     84.64,
+     346.13
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.915,
+   "scale_unchecked": true,
+   "at": "17:03:10"
+  },
+  {
+   "source": "camera",
+   "event": "warning",
+   "kind": "scale_unchecked",
+   "calib_id": "1207_single_acc1215",
+   "n_seams": 7,
+   "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept",
+   "at": "17:03:10"
+  }
+ ],
+ "screen": [
+  "hand-row positions: TM camera look (1207_single_acc1215): accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm)",
+  "row measured -0.2 deg from the guide-A row: push direction and push RZ turned with it",
+  "--- reveal positions [1, 2]",
+  "push direction 314.1 deg (row -135.9 deg, angle 90.0 deg), push_rz 43.33, push Z 135.0, approach 50.0 mm, through 12.0 mm, low_path True",
+  "fingertips at push_rz 43.33 (90.0 deg from pick.grip_rz): 18.0 mm along the row, 18.0 mm along the push (tile 24.7 mm wide)",
+  "  position  1: centre (370.8, 623.7), fingertip down at (335.9, 659.6), push to (379.1, 615.1)",
+  "  position  2: centre (352.4, 606.8), fingertip down at (317.6, 642.7), push to (360.8, 598.2)",
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.5 s",
+  "[gripper] CLOSE",
+  "[script] PTP(\"CPP\",335.94, 659.62, 210.00, 180.00, 0.00, 43.33,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.5 s",
+  "[script] Line(\"CAR\",335.94, 659.62, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.7 s",
+  "[script] Line(\"CAR\",354.29, 640.71, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.4 s",
+  "[script] Line(\"CAR\",379.11, 615.12, 135.00, 180.00, 0.00, 43.33,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 1.1 s",
+  "[script] Line(\"CAR\",335.94, 659.62, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.6 s",
+  "[script] Line(\"CAR\",317.61, 642.68, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.4 s",
+  "[script] Line(\"CAR\",335.96, 623.77, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.4 s",
+  "[script] Line(\"CAR\",360.78, 598.18, 135.00, 180.00, 0.00, 43.33,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 1.1 s",
+  "[script] Line(\"CAR\",317.61, 642.68, 135.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.6 s",
+  "[script] Line(\"CAR\",317.61, 642.68, 210.00, 180.00, 0.00, 43.33,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 0.7 s",
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.5 s",
+  "12 commands, about 13.6 s (from the photo pose back to it)"
+ ]
+}

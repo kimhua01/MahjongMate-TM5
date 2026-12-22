@@ -1,0 +1,35 @@
+{
+ "test": "check",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "check"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "screen": [
+  "session 2026-12-10, lab values: pick.grip_rz, pick.t_tilt_s, push.approach_mm, push.direction_deg, push.hover_clearance_mm, push.through_mm, robot.finger_length_mm, robot.finger_thickness_mm, robot.line_speed_mm_s, robot.photo_pose, robot.push_rz, robot.push_speed_mm_s, robot.speed_pct, robot.t_grip_s, robot.t_ptp_s, robot.t_settle_s",
+  "  grip_axis          faces",
+  "  grip_rz            133.53",
+  "  grip_height_mm     18.0",
+  "  grip_z             125.2",
+  "  hover_z            145.0",
+  "  lift_z             163.0",
+  "  carry_z            210.0",
+  "  min_carry_z        179.7",
+  "  release_z          130.0",
+  "  min_release_z      129.0",
+  "  body_gap_mm        17.2",
+  "  body_clearance_mm  5.0",
+  "  tilt_deg           36.0",
+  "  tilt_limit_deg     35.5",
+  "  release_spots_xy   [(385.3, 298.4), (413.6, 326.7), (441.9, 355.0)]",
+  "  safe_z             210.0",
+  "  photo_pose         [419.39, 179.79, 682.27, -179.99, 0.0, 135.0]",
+  "  pitch_mm           24.7",
+  "  tilt               {'tilt_flip': False, 'release_orientation': [178.49, 35.972596318189936, 132.87], 'lean_deg': 135.4, 'side': 'toward the hand row', 'turn_deg': -0.2}",
+  "OK: every pick and release point of positions 1..17 and spots 1..3 passes the workspace check"
+ ]
+}

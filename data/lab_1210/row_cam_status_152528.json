@@ -1,0 +1,11 @@
+{
+ "test": "status",
+ "dry_run": false,
+ "exit_code": 0,
+ "error": null,
+ "screen": [
+  "mode (layout.source): camera",
+  "calibration: 1207_single (made 2026-12-07 20:25:50), estimated: zc_mm, nadir_xy",
+  "camera picks / pushes: NOT YET (the accuracy test has not been done (python3 tools/row_cam.py accuracy))"
+ ]
+}

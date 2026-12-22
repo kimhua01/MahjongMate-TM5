@@ -1,0 +1,13 @@
+Sensitivity (12/04): cross-session (d) and same-session (a)-(c), per margin / shift border. Tuned on the test images: indicative only.
+margin border | same-session a+b+c /68, min margin | cross 03->02 /51 | cross 02->03 /68 | wrong (cross)
+0.06   10    | 68/68, 0.009 | 50/51 | 65/68 | labels_A:8p->P, row_17_retake:8p->6p, row_17_retake:2m->1m, labels_A_flip:8p->6p
+0.06   14    | 68/68, 0.009 | 50/51 | 65/68 | labels_A:8p->P, row_17_retake:8p->1p, row_17_retake:2m->1m, labels_A_flip:8p->1p
+0.10   10    | 68/68, 0.044 | 51/51 | 66/68 | row_17_retake:3m->2m, row_17_retake:2m->1m
+0.10   14    | 68/68, 0.044 | 51/51 | 64/68 | row_17_retake:8p->1p, row_17_retake:3m->2m, row_17_retake:2m->1m, labels_A_flip:8p->1p
+0.14   10    | 68/68, 0.057 | 51/51 | 68/68 | none
+0.14   14    | 68/68, 0.056 | 51/51 | 67/68 | labels_A_flip:8p->4s
+
+Same-session tests with the saved geometry (labels_A + labels_B), border 10, per face_margin:
+  margin 0.06: row_17_retake 17/17 (min 0.129); labels_A_flip 16/17 (min 0.121, wrong 3m->2m); labels_B_flip 17/17 (min 0.123); row_17_armpose 17/17 (min 0.098)
+  margin 0.10: row_17_retake 17/17 (min 0.083); labels_A_flip 17/17 (min 0.026); labels_B_flip 17/17 (min 0.143); row_17_armpose 17/17 (min 0.119)
+  margin 0.14: row_17_retake 17/17 (min 0.080); labels_A_flip 17/17 (min 0.052); labels_B_flip 17/17 (min 0.150); row_17_armpose 17/17 (min 0.141)

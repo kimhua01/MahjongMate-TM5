@@ -1,0 +1,31 @@
+{
+ "_comment": "Lab 07 scenario 4: chow cancelled by pong. 上家 discards 4m, the robot wants to chow; within 10 s 對家 pongs it (the TM camera sees that the tile is gone; typed x = backup); the robot does nothing. Same start as scenario 1. Check: python3 tools/demo_script.py --script data/demo/lab07/s4_chow_cancel.json. Robot: python3 -m app.main --start data/demo/lab07/s4_chow_cancel.json",
+ "name": "s4_chow_cancel",
+ "needs": {"center": "auto", "claims": true, "flowers": false, "reveal_level": "tested"},
+ "start": {
+  "row": "1m 1m 5m 6m 2p 3p 4p 3s 3s 4s 5s 5s - N C C 9s",
+  "seen": [
+   "S",
+   "9p"
+  ],
+  "draw_position": 13
+ },
+ "turns": [
+  {
+   "do": "discard",
+   "seat": "L",
+   "tile": "4m",
+   "cancel": true,
+   "expect": []
+  }
+ ],
+ "robot_discards": [],
+ "end": "waiting",
+ "person_s": {
+  "_comment": "estimates, not measured",
+  "discard": 8,
+  "replace": 8,
+  "clear": 8,
+  "draw": 8
+ }
+}

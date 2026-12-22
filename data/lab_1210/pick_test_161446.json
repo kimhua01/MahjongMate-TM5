@@ -1,0 +1,1826 @@
+{
+ "test": "pick_test",
+ "pos": 9,
+ "spot": 1,
+ "session": {
+  "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+  "date": "2026-12-10",
+  "tile1_xy": [
+   394.18,
+   616.37
+  ],
+  "tile17_xy": [
+   111.49,
+   340.2
+  ],
+  "pitch_mm": 24.7,
+  "taught_at": "15:25:16",
+  "checks": {},
+  "webcam": {
+   "image": "data/lab_1210/webcam/webcam_place_raw_160042.jpg",
+   "date": "2026-12-10",
+   "size_px": [
+    1920,
+    1080
+   ],
+   "pos1_side": "left",
+   "method": "auto_faces",
+   "points_px": [
+    [
+     395.9,
+     759.2
+    ],
+    [
+     471.8,
+     757.8
+    ],
+    [
+     547.5,
+     756.3
+    ],
+    [
+     623.2,
+     754.9
+    ],
+    [
+     698.8,
+     753.5
+    ],
+    [
+     774.2,
+     752.1
+    ],
+    [
+     849.5,
+     750.6
+    ],
+    [
+     924.8,
+     749.2
+    ],
+    [
+     999.9,
+     747.8
+    ],
+    [
+     1074.9,
+     746.4
+    ],
+    [
+     1149.9,
+     744.9
+    ],
+    [
+     1224.7,
+     743.5
+    ],
+    [
+     1299.4,
+     742.1
+    ],
+    [
+     1374.0,
+     740.7
+    ],
+    [
+     1448.5,
+     739.3
+    ],
+    [
+     1522.9,
+     737.9
+    ],
+    [
+     1597.2,
+     736.5
+    ]
+   ],
+   "face_geometry": {
+    "centres": [
+     [
+      395.9,
+      759.21
+     ],
+     [
+      471.77,
+      757.77
+     ],
+     [
+      547.54,
+      756.34
+     ],
+     [
+      623.2,
+      754.91
+     ],
+     [
+      698.75,
+      753.48
+     ],
+     [
+      774.2,
+      752.05
+     ],
+     [
+      849.54,
+      750.63
+     ],
+     [
+      924.78,
+      749.2
+     ],
+     [
+      999.91,
+      747.78
+     ],
+     [
+      1074.94,
+      746.36
+     ],
+     [
+      1149.86,
+      744.95
+     ],
+     [
+      1224.68,
+      743.53
+     ],
+     [
+      1299.39,
+      742.12
+     ],
+     [
+      1374.0,
+      740.71
+     ],
+     [
+      1448.51,
+      739.3
+     ],
+     [
+      1522.91,
+      737.89
+     ],
+     [
+      1597.2,
+      736.48
+     ]
+    ],
+    "widths": [
+     75.89,
+     75.83,
+     75.73,
+     75.62,
+     75.51,
+     75.41,
+     75.3,
+     75.2,
+     75.09,
+     74.99,
+     74.88,
+     74.78,
+     74.67,
+     74.57,
+     74.47,
+     74.36,
+     74.31
+    ],
+    "top": [
+     714.3643,
+     -0.01757
+    ],
+    "bottom": [
+     814.8738,
+     -0.01892
+    ],
+    "size_px": [
+     1920,
+     1080
+    ],
+    "info": {
+     "n_images": 1,
+     "tol_px": 3.0,
+     "top_measured": [
+      706.0,
+      706.0,
+      705.0,
+      703.0,
+      702.0,
+      701.0,
+      699.0,
+      699.0,
+      699.0,
+      696.0,
+      695.0,
+      693.0,
+      691.0,
+      690.0,
+      687.0,
+      680.0,
+      696.0
+     ],
+     "bottom_measured": [
+      806.0,
+      805.0,
+      804.0,
+      803.0,
+      802.0,
+      800.0,
+      800.0,
+      799.0,
+      797.0,
+      795.0,
+      794.0,
+      792.0,
+      791.0,
+      789.0,
+      786.0,
+      784.0,
+      779.0
+     ],
+     "top_used": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "bottom_used": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "click_residual_px": [
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.1,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "find_report": {
+    "seams_found": 16,
+    "resid_px": 0.62,
+    "found_by": "edge"
+   }
+  },
+  "taught_by": "method B: fixed row from config layout.method_b_tile1_xy / layout.method_b_tile17_xy"
+ },
+ "positions_source": "TM camera 16:12:16, calibration 1207_single_acc1210, scale x1.0000",
+ "positions_why": "TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+ "lab_values": {
+  "pick.grip_rz": 133.53,
+  "robot.finger_length_mm": 32.0,
+  "robot.finger_thickness_mm": 9.0,
+  "robot.photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "robot.speed_pct": 30,
+  "robot.line_speed_mm_s": 80.0,
+  "robot.push_speed_mm_s": 30.0,
+  "robot.t_ptp_s": 3.0,
+  "robot.t_settle_s": 0.5,
+  "robot.t_grip_s": 0.7,
+  "pick.t_tilt_s": 3.0,
+  "push.direction_deg": 314.33,
+  "robot.push_rz": 43.53,
+  "push.approach_mm": 30.0,
+  "push.through_mm": 12.0,
+  "push.hover_clearance_mm": 30.0
+ },
+ "config": "/dev/fd/63 + lab_values + session 2026-12-10",
+ "values": {
+  "grip_axis": "faces",
+  "grip_rz": 132.17770924571414,
+  "grip_height_mm": 18.0,
+  "grip_z": 125.2,
+  "hover_z": 145.0,
+  "lift_z": 163.0,
+  "carry_z": 210.0,
+  "min_carry_z": 179.7,
+  "release_z": 129.0,
+  "min_release_z": 128.7,
+  "body_gap_mm": 17.2,
+  "body_clearance_mm": 5.0,
+  "tilt_deg": 45.0,
+  "tilt_limit_deg": 35.5,
+  "release_spots_xy": [
+   [
+    385.3,
+    298.4
+   ],
+   [
+    413.6,
+    326.7
+   ],
+   [
+    441.9,
+    355.0
+   ]
+  ],
+  "safe_z": 210.0,
+  "photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "pitch_mm": 24.5,
+  "tilt": {
+   "tilt_flip": false,
+   "release_orientation": [
+    178.49,
+    44.98,
+    132.87
+   ],
+   "lean_deg": 135.0,
+   "side": "toward the hand row",
+   "turn_deg": 1.3
+  }
+ },
+ "plan": [
+  "set_io(0.0)",
+  "PTP(\"CPP\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+  "Line(\"CAR\",252.34, 482.78, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+  "Line(\"CAR\",252.34, 482.78, 125.20, 180.00, 0.00, 132.18,30,200,0,false)",
+  "set_io(1.0)",
+  "Line(\"CAR\",252.34, 482.78, 163.00, 180.00, 0.00, 132.18,30,200,0,false)",
+  "Line(\"CAR\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 129.00, 178.49, 44.98, 132.87,30,200,0,false)",
+  "set_io(0.0)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+  "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)"
+ ],
+ "seconds": 157.2,
+ "error": null,
+ "answers": {
+  "picked": "y",
+  "face_up": "y",
+  "in_zone": "y",
+  "neighbours": "move away",
+  "notes": ""
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "event": "checklist_confirmed",
+   "items": [
+    "You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).",
+    "The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+    "The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.",
+    "Nothing else is in the arm's path (hands, cables, phone).",
+    "One person has a hand on the emergency stop."
+   ]
+  },
+  {
+   "t": 2.313,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.352,
+   "event": "names",
+   "set_io": "/set_io"
+  },
+  {
+   "t": 2.464,
+   "event": "project_speed",
+   "expected": 60,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.78539
+    ]
+   }
+  },
+  {
+   "t": 2.515,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 5.525,
+   "event": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 10.285,
+   "event": "camera_positions",
+   "why": "TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+   "xy": [
+    [
+     399.0180278387364,
+     615.3582230754095
+    ],
+    [
+     379.8640459753237,
+     599.6967710745229
+    ],
+    [
+     361.7935224953581,
+     582.857941508308
+    ],
+    [
+     343.2507718370535,
+     566.672565453858
+    ],
+    [
+     325.0439015589809,
+     549.9800559158211
+    ],
+    [
+     306.4279908865874,
+     533.7265064623177
+    ],
+    [
+     288.49381420472884,
+     516.741356867925
+    ],
+    [
+     269.39570312392533,
+     500.85859409990167
+    ],
+    [
+     252.34279401472688,
+     482.78103090921053
+    ],
+    [
+     234.33545731877942,
+     465.72770791576437
+    ],
+    [
+     216.12858704070686,
+     449.0351983777274
+    ],
+    [
+     198.4671039550623,
+     431.75740872697895
+    ],
+    [
+     180.19704689297168,
+     415.2793926161733
+    ],
+    [
+     162.27284344118394,
+     398.5769098480655
+    ],
+    [
+     145.16672077803827,
+     380.9965069108905
+    ],
+    [
+     127.37886412435759,
+     364.1477041146049
+    ],
+    [
+     110.16034421141647,
+     346.18919159247014
+    ]
+   ]
+  },
+  {
+   "t": 10.287,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "t": 10.999,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 14.013,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.34, 482.78, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 15.53,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.34, 482.78, 125.20, 180.00, 0.00, 132.18,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 16.894,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25233,
+     0.48277,
+     0.12522,
+     -3.14155,
+     1e-05,
+     2.30698
+    ]
+   }
+  },
+  {
+   "t": 17.599,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.34, 482.78, 163.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 19.565,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 20.856,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 24.408,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 27.919,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 129.00, 178.49, 44.98, 132.87,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 31.323,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.38531,
+     0.29841,
+     0.18001,
+     3.11505,
+     0.78507,
+     2.31889
+    ]
+   }
+  },
+  {
+   "t": 32.029,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 33.755,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 36.769,
+   "event": "motion_done",
+   "seconds": 34.3
+  },
+  {
+   "t": 40.683,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.35619
+    ]
+   }
+  },
+  {
+   "t": 41.495,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.35619
+    ]
+   }
+  },
+  {
+   "t": 42.304,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41938,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.35619
+    ]
+   }
+  },
+  {
+   "t": 43.114,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.35619
+    ]
+   }
+  },
+  {
+   "t": 63.925,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 64.73,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 65.538,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 66.348,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 85.927,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 86.735,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 87.544,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 88.356,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 94.465,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 95.27,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 96.079,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 96.889,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 100.328,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 101.134,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 101.945,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 102.755,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 123.564,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 124.37,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 125.178,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 125.989,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 146.8,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14142,
+     1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 147.605,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14142,
+     1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 148.414,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 149.226,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 154.036,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 154.85,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 155.66,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68228,
+     -3.14142,
+     1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 156.468,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  }
+ ],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.02,
+   "pitch_mm": 24.686,
+   "row_length_mm": 419.7,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.145,
+   "line_resid_mm": 1.14,
+   "max_line_dev_mm": 2.38,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 13.0,
+    "p95": 172.0,
+    "p99": 175.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     399.02,
+     615.36
+    ],
+    [
+     379.86,
+     599.7
+    ],
+    [
+     361.79,
+     582.86
+    ],
+    [
+     343.25,
+     566.67
+    ],
+    [
+     325.04,
+     549.98
+    ],
+    [
+     306.43,
+     533.73
+    ],
+    [
+     288.49,
+     516.74
+    ],
+    [
+     269.4,
+     500.86
+    ],
+    [
+     252.34,
+     482.78
+    ],
+    [
+     234.34,
+     465.73
+    ],
+    [
+     216.13,
+     449.04
+    ],
+    [
+     198.47,
+     431.76
+    ],
+    [
+     180.2,
+     415.28
+    ],
+    [
+     162.27,
+     398.58
+    ],
+    [
+     145.17,
+     381.0
+    ],
+    [
+     127.38,
+     364.15
+    ],
+    [
+     110.16,
+     346.19
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.686,
+   "scale_error_pct": -0.057,
+   "at": "16:12:16"
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:11:57"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:11:57"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:11:57"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 9.3,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:12:06"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Did the gripper lift the tile? (y / n)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:12:43"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "no clap",
+   "reason": "the arm may still be moving (project speed 60 %)",
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:12:43"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:12:50"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:13"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 49.2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:32"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 3,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Did the tile land face-up? (y / n / none = not released)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:32"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:35"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 3,
+   "seconds": 8.5,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:41"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 4,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Inside the robot's zone? (y / n / none)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:41"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 4,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:44"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 4,
+   "seconds": 5.9,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:46"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 5,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Did a neighbour tile move? (none / which positions)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:46"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 5,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:13:50"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 5,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:13"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 5,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:36"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 5,
+   "seconds": 53.7,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:40"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 6,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Anything else (Enter = nothing):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:40"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 6,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:43"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 6,
+   "seconds": 5.6,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "16:14:46"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row, then the pick of position 9 is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 30 %, Line 80 mm/s, slow 30 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.",
+  "  4. Nothing else is in the arm's path (hands, cables, phone).",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  0.000 s] checklist_confirmed {\"items\": [\"You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).\", \"The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).\", \"The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.\", \"Nothing else is in the arm's path (hands, cables, phone).\", \"One person has a hand on the emergency stop.\"]}",
+  "[  2.313 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.352 s] names {\"set_io\": \"/set_io\"}",
+  "[  2.464 s] project_speed {\"expected\": 60, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.78539]}}",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "[  2.515 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  5.525 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "hand-row positions: TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+  "--- pick position 9 -> release spot 1 (385.3, 298.4)",
+  "row measured -1.4 deg from the guide-A row: grip RZ 132.18 (pick.grip_rz + turn)",
+  "tilt 45.0 deg, pick.tilt_flip false: release RX RY RZ 178.49 44.98 132.87; the tile top leans toward 135.0 deg = toward the hand row; the tile turns 1.3 deg about the vertical between grip and release",
+  "13 commands, about 26.4 s",
+  "[ 10.285 s] camera_positions {\"why\": \"TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)\", \"xy\": [[399.0180278387364, 615.3582230754095], [379.8640459753237, 599.6967710745229], [361.7935224953581, 582.857941508308], [343.2507718370535, 566.672565453858], [325.0439015589809, 549.9800559158211], [306.4279908865874, 533.7265064623177], [288.49381420472884, 516.741356867925], [269.39570312392533, 500.85859409990167], [252.34279401472688, 482.78103090921053], [234.33545731877942, 465.72770791576437], [216.12858704070686, 449.0351983777274], [198.4671039550623, 431.75740872697895], [180.19704689297168, 415.2793926161733], [162.27284344118394, 398.5769098480655], [145.16672077803827, 380.9965069108905], [127.37886412435759, 364.1477041146049], [110.16034421141647, 346.18919159247014]]}",
+  "[ 10.287 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}",
+  "[ 10.999 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 14.013 s] send_script {\"script\": \"Line(\\\"CAR\\\",252.34, 482.78, 145.00, 180.00, 0.00, 132.18,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 15.530 s] send_script {\"script\": \"Line(\\\"CAR\\\",252.34, 482.78, 125.20, 180.00, 0.00, 132.18,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 16.894 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25233, 0.48277, 0.12522, -3.14155, 1e-05, 2.30698]}}",
+  "[ 17.599 s] send_script {\"script\": \"Line(\\\"CAR\\\",252.34, 482.78, 163.00, 180.00, 0.00, 132.18,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 19.565 s] send_script {\"script\": \"Line(\\\"CAR\\\",252.34, 482.78, 210.00, 180.00, 0.00, 132.18,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 20.856 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 210.00, 180.00, 0.00, 132.18,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 24.408 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 27.919 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 129.00, 178.49, 44.98, 132.87,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 31.323 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.38531, 0.29841, 0.18001, 3.11505, 0.78507, 2.31889]}}",
+  "[ 32.029 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 33.755 s] send_script {\"script\": \"PTP(\\\"CPP\\\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 36.769 s] motion_done {\"seconds\": 34.3}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Did the gripper lift the tile? (y / n)                   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[ 40.683 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.35619]}}",
+  "[ 41.495 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.35619]}}",
+  "[ 42.304 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41938, 0.17979, 0.68227, -3.14142, 0.0, 2.35619]}}",
+  "[ 43.114 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.35619]}}",
+  "[ 63.925 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[ 64.730 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "[ 65.538 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[ 66.348 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14141, -0.0, 2.3562]}}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Did the tile land face-up? (y / n / none = not released) \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[ 85.927 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "[ 86.735 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[ 87.544 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14143, -0.0, 2.3562]}}",
+  "[ 88.356 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Inside the robot's zone? (y / n / none)                  \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[ 94.465 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14141, -0.0, 2.3562]}}",
+  "[ 95.270 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[ 96.079 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[ 96.889 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Did a neighbour tile move? (none / which positions)      \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[100.328 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.3562]}}",
+  "[101.134 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14143, -0.0, 2.3562]}}",
+  "[101.945 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "[102.755 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14141, -0.0, 2.3562]}}",
+  "[123.564 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.3562]}}",
+  "[124.370 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.3562]}}",
+  "[125.178 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[125.989 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14143, -0.0, 2.3562]}}",
+  "[146.800 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14142, 1e-05, 2.3562]}}",
+  "[147.605 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14142, 1e-05, 2.3562]}}",
+  "[148.414 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[149.226 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.3562]}}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Anything else (Enter = nothing):                         \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[154.036 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}",
+  "[154.850 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "[155.660 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68228, -3.14142, 1e-05, 2.3562]}}",
+  "[156.468 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}"
+ ]
+}

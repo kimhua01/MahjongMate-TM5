@@ -1,0 +1,54 @@
+12/08: tile tops in the TM top view data/lab_1207/camera/top_touch_45.png
+
+MEASURED bar1: line y 1686, 11 ticks, 4.2464 px/mm along x, tick residual max 2.05 px
+MEASURED bar2: line y 1693, 11 ticks, 4.1806 px/mm along x, tick residual max 0.38 px
+MEASURED bar3: line y 1699, 11 ticks, 4.2748 px/mm along x, tick residual max 1.78 px
+MEASURED crosses (px): {1: (69.5, 1387.6), 2: (223.8, 1388.0), 16: (2313.0, 1402.8), 17: (2466.2, 1404.6)}
+  plain scale: box 1-2 4.312 px/mm, box 16-17 4.279, box 2-16 4.168 (edges vs middle: the lens is not uniform)
+FIT image -> table: k1 0.0040 (radial, r normalised by 1296 px), scale 0.2398 mm/px, rotation -0.370 deg; bar offsets s [np.float64(5.26), np.float64(273.43), np.float64(488.34)] mm (generator 5.6 / 272.7 / 487.5)
+  residuals: crosses max 1.14 mm (s, t: [np.float64(0.12), np.float64(-1.08), np.float64(0.97), np.float64(-1.14), np.float64(-0.84), np.float64(-0.79), np.float64(-0.25), np.float64(-0.67)]), bar ticks rms 0.36 mm, max 1.12 mm
+  leave-one-cross-out (s, t error of the left-out cross, mm): [(1, np.float64(0.13), np.float64(-1.2)), (2, np.float64(1.64), np.float64(-1.15)), (16, np.float64(-1.45), np.float64(-0.77)), (17, np.float64(-0.41), np.float64(-0.71))]
+  without the distortion term (similarity on the 4 crosses): bars read as 100 mm  -> errors [1.74, 0.04, 2.28] mm
+
+MEASURED tile-top edges: back top edge y = 1358.57 + 0.00742 x (220 of 468 columns within 2.5 px, sd 1.35 px); front top edge y = 1436.85 + 0.00842 x (264 of 468, sd 1.45 px)
+MEASURED boundaries: 18 regular minima, x = [np.float64(349.0), np.float64(457.9), np.float64(567.0), np.float64(675.9), np.float64(785.1), np.float64(893.4), np.float64(1002.2), np.float64(1110.5), np.float64(1218.7), np.float64(1326.7), np.float64(1434.5), np.float64(1542.5), np.float64(1650.8), np.float64(1758.1), np.float64(1866.5), np.float64(1973.9), np.float64(2083.5), np.float64(2199.2)]
+  spacing px: [np.float64(108.9), np.float64(109.1), np.float64(108.9), np.float64(109.2), np.float64(108.4), np.float64(108.8), np.float64(108.3), np.float64(108.2), np.float64(108.0), np.float64(107.8), np.float64(108.0), np.float64(108.2), np.float64(107.4), np.float64(108.4), np.float64(107.4), np.float64(109.6), np.float64(115.7)]
+  = the 2 row ends + 16 seams. Ends not used (the right end includes the end face / shadow: last spacing 115.7 px vs 108.4 mean)
+
+ESTIMATED: apparent tile pitch at the top 25.915 mm (table-plane mm) -> k = Zc / (Zc - h) = 1.0489 with the 420 mm row -> Zc = 702 mm above the table (TCP Z 682.27 - table 107.2 = 575 mm at the fingertips; the camera sits higher on the flange)
+  if the row were 418 mm: Zc = 640 mm
+  if the row were 422 mm: Zc = 778 mm
+  check: apparent top depth (front - back edge) [np.float64(18.92), np.float64(19.05), np.float64(19.16)] mm vs tile thickness 19.12 x k = 20.06 mm
+  nadir ASSUMED at the image centre (1296, 972) -> guide frame s 292.4, t -102.2 mm
+
+TILE CENTRES (guide frame, after the height correction with Zc 702; tiles 1 and 17 from the outer seams + one mean pitch, so they are ESTIMATED):
+  tile  s_cam   s_nominal  along_err   t_cam (across, + face side)
+     1    89.53    88.75    +0.78      -3.09
+     2   114.26   113.46    +0.80      -3.01
+     3   139.06   138.16    +0.90      -2.94
+     4   163.90   162.87    +1.03      -2.87
+     5   188.71   187.58    +1.13      -2.80
+     6   213.48   212.28    +1.20      -2.75
+     7   238.26   236.99    +1.28      -2.70
+     8   262.99   261.69    +1.29      -2.65
+     9   287.69   286.40    +1.29      -2.61
+    10   312.34   311.11    +1.24      -2.58
+    11   336.99   335.81    +1.18      -2.55
+    12   361.68   360.52    +1.16      -2.53
+    13   386.29   385.22    +1.07      -2.51
+    14   410.90   409.93    +0.97      -2.50
+    15   435.49   434.64    +0.86      -2.49
+    16   460.20   459.34    +0.86      -2.49
+    17   484.98   484.05    +0.94      -2.49
+  individual tile widths between seams (mm): [np.float64(24.83), np.float64(24.79), np.float64(24.88), np.float64(24.72), np.float64(24.83), np.float64(24.74), np.float64(24.71), np.float64(24.69), np.float64(24.63), np.float64(24.67), np.float64(24.72), np.float64(24.51), np.float64(24.71), np.float64(24.48), np.float64(24.94)]
+  width mean 24.721, sd 0.125 mm (one seam position: sd / sqrt 2 = 0.09 mm)
+  tile 9 (9m, placed on box 9 by eye; 3/3 picks there): along +1.29 mm, across -2.61 mm from box 9
+
+SENSITIVITY of the tile-9 / tile-1 / tile-17 position (mm):
+  Zc - 100               tile 1 (+1.65, -0.81)  tile 9 (+0.04, -0.81)  tile 17 (-1.57, -0.81)
+  Zc + 100               tile 1 (-1.24, +0.60)  tile 9 (-0.03, +0.61)  tile 17 (+1.18, +0.61)
+  nadir +50 mm along     tile 1 (+2.33, +0.00)  tile 9 (+2.33, +0.00)  tile 17 (+2.33, +0.00)
+  nadir +50 mm across    tile 1 (+0.00, +2.33)  tile 9 (+0.00, +2.33)  tile 17 (+0.00, +2.33)
+  no height correction at all: tile 1 (-9.93, +4.85)  tile 9 (-0.23, +4.87)  tile 17 (+9.43, +4.88)
+
+ROBOT XY of the camera tile centres (method-B guide frame; + across = 134.33 deg = face side): [[np.float64(395.8), np.float64(613.6)], [np.float64(378.0), np.float64(596.4)], [np.float64(360.2), np.float64(579.1)], [np.float64(342.4), np.float64(561.8)], [np.float64(324.6), np.float64(544.5)], [np.float64(306.9), np.float64(527.2)], [np.float64(289.1), np.float64(509.9)], [np.float64(271.4), np.float64(492.7)], [np.float64(253.7), np.float64(475.5)], [np.float64(236.0), np.float64(458.3)], [np.float64(218.4), np.float64(441.1)], [np.float64(200.7), np.float64(423.8)], [np.float64(183.1), np.float64(406.6)], [np.float64(165.5), np.float64(389.4)], [np.float64(147.9), np.float64(372.3)], [np.float64(130.2), np.float64(355.0)], [np.float64(112.5), np.float64(337.7)]]

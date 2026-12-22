@@ -1,0 +1,41 @@
+{
+ "_comment": "Lab 07 scenario 3: pong at positions 15-16 (C C + C from 對家), then discard 9s. State of data/demo/lab06_game after turn 5 (one chow already on the meld area). Check: python3 tools/demo_script.py --script data/demo/lab07/s3_pong.json. Robot: python3 -m app.main --start data/demo/lab07/s3_pong.json",
+ "name": "s3_pong",
+ "needs": {"center": "auto", "claims": true, "flowers": false, "reveal_level": "tested"},
+ "start": {
+  "row": "1m 1m 5m 6m 2p 3p 4p - 3s 4s - 5s - - C C 9s",
+  "melds": [
+   "chow 3s 4s 5s"
+  ],
+  "seen": [
+   "S",
+   "9p",
+   "4m",
+   "E",
+   "N"
+  ],
+  "draw_position": 14
+ },
+ "turns": [
+  {
+   "do": "discard",
+   "seat": "A",
+   "tile": "C",
+   "expect": [
+    "pong",
+    "discard"
+   ]
+  }
+ ],
+ "robot_discards": [
+  "9s"
+ ],
+ "end": "waiting",
+ "person_s": {
+  "_comment": "estimates, not measured",
+  "discard": 8,
+  "replace": 8,
+  "clear": 8,
+  "draw": 8
+ }
+}

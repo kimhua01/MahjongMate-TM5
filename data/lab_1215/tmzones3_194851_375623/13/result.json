@@ -1,0 +1,46 @@
+{
+  "result": null,
+  "description": "檢查畫面或辨識分數",
+  "frames": [
+    {
+      "status": "CHECK",
+      "regions": 2,
+      "lost_px": 476,
+      "reason": "multiple changes"
+    },
+    {
+      "status": "CHECK",
+      "regions": 2,
+      "lost_px": 491,
+      "reason": "multiple changes"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_12b.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_13a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_13b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmzones3.2",
+  "calib_id": "1207_single_acc1215",
+  "wall_mm": 25.0,
+  "bias_px": [
+    -9.3,
+    -16.3
+  ],
+  "photo_pose": [
+    419.39,
+    179.79,
+    682.27,
+    -179.99,
+    0.0,
+    135.0
+  ],
+  "seats": {
+    "L": "上家",
+    "A": "對家",
+    "R": "下家"
+  }
+}

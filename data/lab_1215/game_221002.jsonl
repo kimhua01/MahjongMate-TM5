@@ -1,0 +1,243 @@
+{"t": 0.005, "event": "attention_sound", "result": "test sound played", "way": "spd-say", "note": null, "source": "attention", "program": "app.main"}
+{"t": 0.006, "event": "attention_wait", "seq": 1, "kind": "question", "boxes": [], "question": "Type YES to start:", "stop": false, "crops": {}, "quads": {}, "source": "attention", "program": "app.main"}
+{"t": 0.006, "event": "attention_clap", "seq": 1, "result": "no clap", "reason": "no arm yet", "source": "attention", "program": "app.main"}
+{"t": 3.832, "event": "attention_answered", "seq": 1, "seconds": 3.8, "source": "attention", "program": "app.main"}
+{"t": 6.078, "source": "driver", "event": "driver_names", "send_script": "/send_script", "set_io": "/set_io", "ask_sta": "/ask_sta", "sta_response": "/sta_response", "sct_response": "/sct_response"}
+{"t": 6.14, "source": "driver", "event": "feedback_topic", "name": "/feedback_states"}
+{"t": 6.248, "source": "driver", "event": "project_speed", "expected": 100, "topic": "/feedback_states", "state": {"project_speed": 100, "ma_mode": 0, "project_run": true, "robot_error": false, "tool_pose": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562], "tool0_pose": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.3562]}}
+{"t": 6.323, "source": "driver", "event": "send_script", "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)", "ok": true}
+{"t": 6.326, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 8.016, "source": "driver", "event": "arrived", "seconds": 1.69, "expected_s": 2.5, "project_speed": 100, "messages": 113, "lines": 1, "err_mm": 0.081, "err_deg": 0.008, "max_gap_s": 0.033}
+{"t": 8.017, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 8.799, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 12.603, "source": "camera", "event": "look", "calib_id": "1207_single_acc1215", "problems": [], "scale_factor": 1.0, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "row_deg": -134.37, "pitch_mm": 24.849, "row_length_mm": 422.4, "n_seams": 7, "n_seams_expected": 7, "width_sd_mm": 0.169, "line_resid_mm": 0.44, "max_line_dev_mm": 0.74, "exposure": {"saturated": 0.0, "p5": 54.0, "p95": 180.0, "p99": 182.0}, "exposure_state": "ok", "stretched": false, "centres_xy": [[383.07, 634.45], [365.46, 617.1], [347.23, 600.26], [329.36, 582.93], [311.99, 565.25], [294.98, 547.07], [277.52, 529.29], [259.59, 512.12], [241.82, 494.67], [224.7, 476.66], [207.75, 458.55], [190.77, 440.4], [173.52, 422.51], [156.42, 404.48], [139.32, 386.44], [122.22, 368.4], [105.13, 350.36]], "scale_mode": "fixed", "raw_pitch_mm": 24.849, "scale_unchecked": true, "raw_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/game_top_221015.jpg"}
+{"t": 12.603, "source": "camera", "event": "warning", "kind": "scale_unchecked", "calib_id": "1207_single_acc1215", "n_seams": 7, "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept"}
+{"t": 12.613, "source": "loop", "event": "start", "dry_run": false, "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/mahjongmate.json + lab_values", "positions": "TM camera 22:10:15, calibration 1207_single_acc1215, scale x1.0000", "positions_why": "TM camera look (1207_single_acc1215): accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm)", "claims": true, "push_in_use": true}
+{"t": 12.637, "source": "driver", "event": "send_script", "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)", "ok": true}
+{"t": 12.662, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 14.376, "source": "driver", "event": "arrived", "seconds": 1.74, "expected_s": 2.5, "project_speed": 100, "messages": 116, "lines": 1, "err_mm": 0.03, "err_deg": 0.006, "max_gap_s": 0.034}
+{"t": 14.377, "source": "loop", "event": "start_state", "file": "data/demo/lab07/s5_win_reveal.json", "melds": [["chow", ["3s", "4s", "5s"]], ["pong", ["C", "C", "C"]]], "draw_position": 17, "after_claim": false, "phase": "waiting"}
+{"t": 14.377, "source": "loop", "event": "row", "row": "1m 1m 5m 6m 2p 3p 4p - 3s 4s - 5s - - - - -"}
+{"t": 14.389, "source": "loop", "event": "auto_center", "calib_id": "1207_single_acc1215"}
+{"t": 14.394, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 15.172, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 19.087, "source": "auto_center", "event": "baseline", "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/auto_221021_001_base.jpg", "first": true, "phase": "waiting"}
+{"t": 19.916, "source": "vision", "event": "observation", "n": 1, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 20.582, "source": "vision", "event": "observation", "n": 2, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 20.582, "source": "loop", "event": "snapshot", "images": 2, "phase": "waiting", "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 20.583, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 21.373, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 23.092, "source": "auto_center", "event": "check", "reason": "no new tile", "lost_px": 14, "regions": 0, "label": null, "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/auto_221025_002_check.jpg"}
+{"t": 23.818, "source": "vision", "event": "observation", "n": 1, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 24.522, "source": "vision", "event": "observation", "n": 2, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 24.522, "source": "loop", "event": "snapshot", "images": 2, "phase": "waiting", "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 24.523, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 25.31, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 27.789, "source": "vision", "event": "observation", "n": 1, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 28.528, "source": "vision", "event": "observation", "n": 2, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 28.528, "source": "loop", "event": "snapshot", "images": 2, "phase": "waiting", "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [0, null], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [], "outside_blobs": 0, "read_detail": {}}
+{"t": 28.53, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 29.324, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 31.165, "source": "auto_center", "event": "discard_seen", "line": "7m R", "score": 0.904, "margin": 0.225, "robot_xy": [450.5, 204.5], "images": ["/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/auto_221033_004_a.jpg", "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/auto_221033_004_b.jpg"]}
+{"t": 31.165, "source": "auto_center", "event": "auto_confirm", "line": "7m R"}
+{"t": 31.165, "source": "teammate", "event": "typed_discard", "result": "queued", "tile": "7m", "seat": "right", "why": "", "exchanges": [{"prompt": "(typed discard)", "reply": "7m R"}, {"prompt": "7m from R 下家 = 七萬. Correct? y/n", "reply": "y"}]}
+{"t": 31.165, "source": "loop", "event": "typed_applied", "kind": "add", "seat": "right", "tile": "7m", "counts": {"left": 0, "across": 0, "right": 1, "robot": 0}}
+{"t": 31.929, "source": "vision", "event": "observation", "n": 1, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [1, "7m"], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [{"seat": "right", "xy": [0.0, 0.0], "tile": "7m", "score": 1.0, "margin": 1.0, "runner_up": null, "accepted": true}], "outside_blobs": 0, "read_detail": {}}
+{"t": 32.587, "source": "vision", "event": "observation", "n": 2, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [1, "7m"], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [{"seat": "right", "xy": [0.0, 0.0], "tile": "7m", "score": 1.0, "margin": 1.0, "runner_up": null, "accepted": true}], "outside_blobs": 0, "read_detail": {}}
+{"t": 32.587, "source": "loop", "event": "snapshot", "images": 2, "phase": "waiting", "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "offsets": {"1": 0.01, "2": 0.01, "3": -0.06, "4": -0.03, "5": -0.06, "6": 0.12, "7": 0.1, "9": -0.01, "10": 0.09, "12": 0.02}, "reads": {}, "zones": {"left": [0, null], "across": [0, null], "right": [1, "7m"], "robot": [0, null]}, "free_spots": [true, false, false], "problems": [], "doubts": [], "new_center_tiles": [{"seat": "right", "xy": [0.0, 0.0], "tile": "7m", "score": 1.0, "margin": 1.0, "runner_up": null, "accepted": true}], "outside_blobs": 0, "read_detail": {}}
+{"t": 32.588, "source": "game", "event": "discard_seen", "phase": "waiting", "seat": "right", "tile": "7m", "decision": "win", "reason": "win on 7m from right"}
+{"t": 32.588, "source": "game", "event": "win", "phase": "game_over", "reason": "win on 7m from right", "hand": "1156m 234p 345s"}
+{"t": 32.617, "source": "driver", "event": "send_script", "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)", "ok": true}
+{"t": 32.62, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 34.326, "source": "driver", "event": "arrived", "seconds": 1.71, "expected_s": 2.5, "project_speed": 100, "messages": 114, "lines": 1, "err_mm": 0.051, "err_deg": 0.003, "max_gap_s": 0.033}
+{"t": 34.327, "source": "driver", "event": "send_script", "script": "Vision_DoJob(job1)", "ok": true}
+{"t": 35.109, "source": "driver", "event": "sct_response", "text": "mahjongmate OK;1"}
+{"t": 39.019, "source": "camera", "event": "look", "calib_id": "1207_single_acc1215", "problems": [], "scale_factor": 1.0, "standing": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "row_deg": -134.35, "pitch_mm": 24.842, "row_length_mm": 422.3, "n_seams": 7, "n_seams_expected": 7, "width_sd_mm": 0.09, "line_resid_mm": 0.46, "max_line_dev_mm": 0.84, "exposure": {"saturated": 0.0, "p5": 51.0, "p95": 180.0, "p99": 183.0}, "exposure_state": "ok", "stretched": false, "centres_xy": [[383.05, 634.51], [365.39, 617.07], [347.18, 600.22], [329.25, 583.08], [311.98, 565.17], [294.84, 547.11], [277.62, 529.25], [259.59, 512.12], [241.88, 494.66], [224.71, 476.7], [207.78, 458.55], [190.81, 440.39], [173.58, 422.5], [156.49, 404.47], [139.41, 386.43], [122.32, 368.39], [105.24, 350.35]], "scale_mode": "fixed", "raw_pitch_mm": 24.842, "scale_unchecked": true, "raw_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/game_top_221041.jpg"}
+{"t": 39.019, "source": "camera", "event": "warning", "kind": "scale_unchecked", "calib_id": "1207_single_acc1215", "n_seams": 7, "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept"}
+{"t": 39.02, "source": "loop", "event": "positions", "why": "TM camera look (1207_single_acc1215): accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm)", "xy": [[383.0512452365836, 634.5121897991991], [365.39397506600125, 617.0728784426157], [347.180293526787, 600.2174471356296], [329.2544458339288, 583.0798990806736], [311.97765356996825, 565.165100694204], [294.84477822918564, 547.1092439337496], [277.61925882813733, 529.2467574552115], [259.59034496493643, 512.1220491924461], [241.8808931013634, 494.65544996845927], [224.7080758378239, 476.7027877492712], [207.78451256008782, 458.5457350530467], [190.81414441607288, 440.394644858995], [173.57760464103762, 422.50443946322525], [156.4925014417448, 404.4658053999689], [139.40739824245202, 386.42717133671243], [122.32229504315933, 368.3885372734561], [105.23719184386653, 350.34990321019967]]}
+{"t": 39.026, "source": "driver", "event": "set_io", "state": 1.0, "ok": true, "feedback": {"project_speed": 100, "ma_mode": 0, "project_run": true, "robot_error": false, "tool_pose": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854], "tool0_pose": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}
+{"t": 39.045, "source": "driver", "event": "sct_response", "text": "io OK;1"}
+{"t": 39.532, "source": "driver", "event": "push_waypoint", "position": 1, "stage": "approach", "target": [347.3, 669.467, 210.0, 180.0, 0.0, 44.846]}
+{"t": 39.563, "source": "driver", "event": "send_script", "script": "PTP(\"CPP\",347.30, 669.47, 210.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 39.578, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 40.537, "source": "driver", "event": "arrived", "seconds": 0.97, "expected_s": 2.5, "project_speed": 100, "messages": 64, "lines": 1, "err_mm": 0.117, "err_deg": 0.007, "max_gap_s": 0.032}
+{"t": 40.537, "source": "driver", "event": "push_waypoint", "position": 1, "stage": "down", "target": [347.3, 669.467, 135.0, 180.0, 0.0, 44.846]}
+{"t": 40.567, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",347.30, 669.47, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 40.582, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 41.347, "source": "driver", "event": "arrived", "seconds": 0.78, "expected_s": 0.7, "project_speed": 100, "messages": 51, "lines": 1, "err_mm": 0.032, "err_deg": 0.008, "max_gap_s": 0.031}
+{"t": 41.347, "source": "driver", "event": "push_waypoint", "position": 1, "stage": "before_contact", "target": [366.141, 651.046, 135.0, 180.0, 0.0, 44.846]}
+{"t": 41.377, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",366.14, 651.05, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 41.395, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 41.848, "source": "driver", "event": "arrived", "seconds": 0.47, "expected_s": 0.38, "project_speed": 100, "messages": 31, "lines": 1, "err_mm": 0.126, "err_deg": 0.007, "max_gap_s": 0.031}
+{"t": 41.848, "source": "driver", "event": "push_waypoint", "position": 1, "stage": "through", "target": [391.632, 626.123, 135.0, 180.0, 0.0, 44.846]}
+{"t": 41.872, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",391.63, 626.12, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 41.878, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 43.027, "source": "driver", "event": "arrived", "seconds": 1.16, "expected_s": 1.09, "project_speed": 100, "messages": 77, "lines": 1, "err_mm": 0.065, "err_deg": 0.012, "max_gap_s": 0.033}
+{"t": 43.028, "source": "driver", "event": "push_waypoint", "position": 1, "stage": "return", "target": [347.3, 669.467, 135.0, 180.0, 0.0, 44.846]}
+{"t": 43.058, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",347.30, 669.47, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 43.086, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 43.761, "source": "driver", "event": "arrived", "seconds": 0.7, "expected_s": 0.61, "project_speed": 100, "messages": 47, "lines": 1, "err_mm": 0.058, "err_deg": 0.01, "max_gap_s": 0.035}
+{"t": 43.761, "source": "driver", "event": "push_motion_complete", "position": 1}
+{"t": 43.761, "source": "driver", "event": "push_waypoint", "position": 2, "stage": "transfer", "target": [329.642, 652.028, 135.0, 180.0, 0.0, 44.846]}
+{"t": 43.792, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",329.64, 652.03, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 43.805, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 44.242, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.37, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.142, "err_deg": 0.007, "max_gap_s": 0.035}
+{"t": 44.242, "source": "driver", "event": "push_waypoint", "position": 2, "stage": "before_contact", "target": [348.484, 633.606, 135.0, 180.0, 0.0, 44.846]}
+{"t": 44.272, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",348.48, 633.61, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 44.294, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 44.737, "source": "driver", "event": "arrived", "seconds": 0.46, "expected_s": 0.38, "project_speed": 100, "messages": 31, "lines": 1, "err_mm": 0.14, "err_deg": 0.007, "max_gap_s": 0.031}
+{"t": 44.737, "source": "driver", "event": "push_waypoint", "position": 2, "stage": "through", "target": [373.974, 608.684, 135.0, 180.0, 0.0, 44.846]}
+{"t": 44.767, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",373.97, 608.68, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 44.794, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 45.937, "source": "driver", "event": "arrived", "seconds": 1.17, "expected_s": 1.09, "project_speed": 100, "messages": 78, "lines": 1, "err_mm": 0.043, "err_deg": 0.008, "max_gap_s": 0.033}
+{"t": 45.938, "source": "driver", "event": "push_waypoint", "position": 2, "stage": "return", "target": [329.642, 652.028, 135.0, 180.0, 0.0, 44.846]}
+{"t": 45.97, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",329.64, 652.03, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 45.97, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 46.649, "source": "driver", "event": "arrived", "seconds": 0.68, "expected_s": 0.61, "project_speed": 100, "messages": 45, "lines": 1, "err_mm": 0.047, "err_deg": 0.012, "max_gap_s": 0.031}
+{"t": 46.649, "source": "driver", "event": "push_motion_complete", "position": 2}
+{"t": 46.649, "source": "driver", "event": "push_waypoint", "position": 3, "stage": "transfer", "target": [311.429, 635.172, 135.0, 180.0, 0.0, 44.846]}
+{"t": 46.676, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",311.43, 635.17, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 46.689, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 47.122, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.37, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.162, "err_deg": 0.005, "max_gap_s": 0.032}
+{"t": 47.122, "source": "driver", "event": "push_waypoint", "position": 3, "stage": "before_contact", "target": [330.27, 616.751, 135.0, 180.0, 0.0, 44.846]}
+{"t": 47.143, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",330.27, 616.75, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 47.158, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 47.571, "source": "driver", "event": "arrived", "seconds": 0.43, "expected_s": 0.38, "project_speed": 100, "messages": 29, "lines": 1, "err_mm": 0.237, "err_deg": 0.012, "max_gap_s": 0.032}
+{"t": 47.571, "source": "driver", "event": "push_waypoint", "position": 3, "stage": "through", "target": [355.761, 591.828, 135.0, 180.0, 0.0, 44.846]}
+{"t": 47.602, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",355.76, 591.83, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 47.627, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 48.766, "source": "driver", "event": "arrived", "seconds": 1.16, "expected_s": 1.09, "project_speed": 100, "messages": 77, "lines": 1, "err_mm": 0.037, "err_deg": 0.003, "max_gap_s": 0.034}
+{"t": 48.767, "source": "driver", "event": "push_waypoint", "position": 3, "stage": "return", "target": [311.429, 635.172, 135.0, 180.0, 0.0, 44.846]}
+{"t": 48.802, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",311.43, 635.17, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 48.819, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 49.491, "source": "driver", "event": "arrived", "seconds": 0.69, "expected_s": 0.61, "project_speed": 100, "messages": 46, "lines": 1, "err_mm": 0.064, "err_deg": 0.009, "max_gap_s": 0.031}
+{"t": 49.492, "source": "driver", "event": "push_motion_complete", "position": 3}
+{"t": 49.492, "source": "driver", "event": "push_waypoint", "position": 4, "stage": "transfer", "target": [293.503, 618.035, 135.0, 180.0, 0.0, 44.846]}
+{"t": 49.525, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",293.50, 618.03, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 49.556, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 49.986, "source": "driver", "event": "arrived", "seconds": 0.46, "expected_s": 0.37, "project_speed": 100, "messages": 31, "lines": 1, "err_mm": 0.142, "err_deg": 0.005, "max_gap_s": 0.031}
+{"t": 49.987, "source": "driver", "event": "push_waypoint", "position": 4, "stage": "before_contact", "target": [312.344, 599.613, 135.0, 180.0, 0.0, 44.846]}
+{"t": 50.017, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",312.34, 599.61, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 50.021, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 50.452, "source": "driver", "event": "arrived", "seconds": 0.43, "expected_s": 0.38, "project_speed": 100, "messages": 28, "lines": 1, "err_mm": 0.178, "err_deg": 0.01, "max_gap_s": 0.032}
+{"t": 50.452, "source": "driver", "event": "push_waypoint", "position": 4, "stage": "through", "target": [337.835, 574.691, 135.0, 180.0, 0.0, 44.846]}
+{"t": 50.482, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",337.83, 574.69, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 50.506, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 51.652, "source": "driver", "event": "arrived", "seconds": 1.17, "expected_s": 1.09, "project_speed": 100, "messages": 78, "lines": 1, "err_mm": 0.075, "err_deg": 0.007, "max_gap_s": 0.034}
+{"t": 51.653, "source": "driver", "event": "push_waypoint", "position": 4, "stage": "return", "target": [293.503, 618.035, 135.0, 180.0, 0.0, 44.846]}
+{"t": 51.674, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",293.50, 618.03, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 51.682, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 52.348, "source": "driver", "event": "arrived", "seconds": 0.67, "expected_s": 0.61, "project_speed": 100, "messages": 45, "lines": 1, "err_mm": 0.029, "err_deg": 0.01, "max_gap_s": 0.031}
+{"t": 52.348, "source": "driver", "event": "push_motion_complete", "position": 4}
+{"t": 52.348, "source": "driver", "event": "push_waypoint", "position": 5, "stage": "transfer", "target": [276.226, 600.12, 135.0, 180.0, 0.0, 44.846]}
+{"t": 52.372, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",276.23, 600.12, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 52.372, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 52.791, "source": "driver", "event": "arrived", "seconds": 0.42, "expected_s": 0.37, "project_speed": 100, "messages": 28, "lines": 1, "err_mm": 0.204, "err_deg": 0.016, "max_gap_s": 0.031}
+{"t": 52.791, "source": "driver", "event": "push_waypoint", "position": 5, "stage": "before_contact", "target": [295.067, 581.699, 135.0, 180.0, 0.0, 44.846]}
+{"t": 52.822, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",295.07, 581.70, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 52.831, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 53.256, "source": "driver", "event": "arrived", "seconds": 0.43, "expected_s": 0.38, "project_speed": 100, "messages": 29, "lines": 1, "err_mm": 0.147, "err_deg": 0.005, "max_gap_s": 0.032}
+{"t": 53.256, "source": "driver", "event": "push_waypoint", "position": 5, "stage": "through", "target": [320.558, 556.776, 135.0, 180.0, 0.0, 44.846]}
+{"t": 53.287, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",320.56, 556.78, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 53.314, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 54.44, "source": "driver", "event": "arrived", "seconds": 1.15, "expected_s": 1.09, "project_speed": 100, "messages": 76, "lines": 1, "err_mm": 0.073, "err_deg": 0.006, "max_gap_s": 0.031}
+{"t": 54.441, "source": "driver", "event": "push_waypoint", "position": 5, "stage": "return", "target": [276.226, 600.12, 135.0, 180.0, 0.0, 44.846]}
+{"t": 54.472, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",276.23, 600.12, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 54.491, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 55.192, "source": "driver", "event": "arrived", "seconds": 0.72, "expected_s": 0.61, "project_speed": 100, "messages": 48, "lines": 1, "err_mm": 0.075, "err_deg": 0.01, "max_gap_s": 0.031}
+{"t": 55.193, "source": "driver", "event": "push_motion_complete", "position": 5}
+{"t": 55.193, "source": "driver", "event": "push_waypoint", "position": 6, "stage": "transfer", "target": [259.093, 582.064, 135.0, 180.0, 0.0, 44.846]}
+{"t": 55.224, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",259.09, 582.06, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 55.247, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 55.671, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.37, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.148, "err_deg": 0.004, "max_gap_s": 0.034}
+{"t": 55.671, "source": "driver", "event": "push_waypoint", "position": 6, "stage": "before_contact", "target": [277.934, 563.643, 135.0, 180.0, 0.0, 44.846]}
+{"t": 55.702, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",277.93, 563.64, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 55.716, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 56.152, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.38, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.155, "err_deg": 0.003, "max_gap_s": 0.031}
+{"t": 56.153, "source": "driver", "event": "push_waypoint", "position": 6, "stage": "through", "target": [303.425, 538.72, 135.0, 180.0, 0.0, 44.846]}
+{"t": 56.182, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",303.43, 538.72, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 56.188, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 57.321, "source": "driver", "event": "arrived", "seconds": 1.14, "expected_s": 1.09, "project_speed": 100, "messages": 76, "lines": 1, "err_mm": 0.032, "err_deg": 0.01, "max_gap_s": 0.035}
+{"t": 57.322, "source": "driver", "event": "push_waypoint", "position": 6, "stage": "return", "target": [259.093, 582.064, 135.0, 180.0, 0.0, 44.846]}
+{"t": 57.353, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",259.09, 582.06, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 57.377, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 58.057, "source": "driver", "event": "arrived", "seconds": 0.7, "expected_s": 0.61, "project_speed": 100, "messages": 47, "lines": 1, "err_mm": 0.105, "err_deg": 0.011, "max_gap_s": 0.035}
+{"t": 58.057, "source": "driver", "event": "push_motion_complete", "position": 6}
+{"t": 58.058, "source": "driver", "event": "push_waypoint", "position": 7, "stage": "transfer", "target": [241.868, 564.201, 135.0, 180.0, 0.0, 44.846]}
+{"t": 58.087, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",241.87, 564.20, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 58.099, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 58.537, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.37, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.116, "err_deg": 0.005, "max_gap_s": 0.032}
+{"t": 58.538, "source": "driver", "event": "push_waypoint", "position": 7, "stage": "before_contact", "target": [260.709, 545.78, 135.0, 180.0, 0.0, 44.846]}
+{"t": 58.57, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",260.71, 545.78, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 58.599, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 59.062, "source": "driver", "event": "arrived", "seconds": 0.49, "expected_s": 0.38, "project_speed": 100, "messages": 33, "lines": 1, "err_mm": 0.101, "err_deg": 0.001, "max_gap_s": 0.031}
+{"t": 59.062, "source": "driver", "event": "push_waypoint", "position": 7, "stage": "through", "target": [286.2, 520.858, 135.0, 180.0, 0.0, 44.846]}
+{"t": 59.092, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",286.20, 520.86, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 59.117, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 60.245, "source": "driver", "event": "arrived", "seconds": 1.15, "expected_s": 1.09, "project_speed": 100, "messages": 76, "lines": 1, "err_mm": 0.019, "err_deg": 0.006, "max_gap_s": 0.035}
+{"t": 60.245, "source": "driver", "event": "push_waypoint", "position": 7, "stage": "return", "target": [241.868, 564.201, 135.0, 180.0, 0.0, 44.846]}
+{"t": 60.277, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",241.87, 564.20, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 60.295, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 60.996, "source": "driver", "event": "arrived", "seconds": 0.72, "expected_s": 0.61, "project_speed": 100, "messages": 48, "lines": 1, "err_mm": 0.085, "err_deg": 0.009, "max_gap_s": 0.034}
+{"t": 60.997, "source": "driver", "event": "push_motion_complete", "position": 7}
+{"t": 60.997, "source": "driver", "event": "push_waypoint", "position": 9, "stage": "transfer", "target": [206.129, 529.61, 135.0, 180.0, 0.0, 44.846]}
+{"t": 61.029, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",206.13, 529.61, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 61.033, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 61.627, "source": "driver", "event": "arrived", "seconds": 0.6, "expected_s": 0.53, "project_speed": 100, "messages": 40, "lines": 1, "err_mm": 0.074, "err_deg": 0.007, "max_gap_s": 0.032}
+{"t": 61.628, "source": "driver", "event": "push_waypoint", "position": 9, "stage": "before_contact", "target": [224.97, 511.189, 135.0, 180.0, 0.0, 44.846]}
+{"t": 61.658, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",224.97, 511.19, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 61.689, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 62.137, "source": "driver", "event": "arrived", "seconds": 0.48, "expected_s": 0.38, "project_speed": 100, "messages": 32, "lines": 1, "err_mm": 0.149, "err_deg": 0.003, "max_gap_s": 0.031}
+{"t": 62.138, "source": "driver", "event": "push_waypoint", "position": 9, "stage": "through", "target": [250.461, 486.266, 135.0, 180.0, 0.0, 44.846]}
+{"t": 62.168, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",250.46, 486.27, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 62.174, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 63.306, "source": "driver", "event": "arrived", "seconds": 1.14, "expected_s": 1.09, "project_speed": 100, "messages": 76, "lines": 1, "err_mm": 0.044, "err_deg": 0.005, "max_gap_s": 0.034}
+{"t": 63.306, "source": "driver", "event": "push_waypoint", "position": 9, "stage": "return", "target": [206.129, 529.61, 135.0, 180.0, 0.0, 44.846]}
+{"t": 63.337, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",206.13, 529.61, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 63.361, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 64.042, "source": "driver", "event": "arrived", "seconds": 0.7, "expected_s": 0.61, "project_speed": 100, "messages": 47, "lines": 1, "err_mm": 0.051, "err_deg": 0.012, "max_gap_s": 0.032}
+{"t": 64.043, "source": "driver", "event": "push_motion_complete", "position": 9}
+{"t": 64.043, "source": "driver", "event": "push_waypoint", "position": 10, "stage": "transfer", "target": [188.957, 511.658, 135.0, 180.0, 0.0, 44.846]}
+{"t": 64.073, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",188.96, 511.66, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 64.099, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 64.537, "source": "driver", "event": "arrived", "seconds": 0.46, "expected_s": 0.37, "project_speed": 100, "messages": 31, "lines": 1, "err_mm": 0.104, "err_deg": 0.004, "max_gap_s": 0.032}
+{"t": 64.538, "source": "driver", "event": "push_waypoint", "position": 10, "stage": "before_contact", "target": [207.798, 493.236, 135.0, 180.0, 0.0, 44.846]}
+{"t": 64.568, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",207.80, 493.24, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 64.585, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 65.047, "source": "driver", "event": "arrived", "seconds": 0.48, "expected_s": 0.38, "project_speed": 100, "messages": 31, "lines": 1, "err_mm": 0.137, "err_deg": 0.006, "max_gap_s": 0.032}
+{"t": 65.047, "source": "driver", "event": "push_waypoint", "position": 10, "stage": "through", "target": [233.288, 468.314, 135.0, 180.0, 0.0, 44.846]}
+{"t": 65.077, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",233.29, 468.31, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 65.084, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 66.24, "source": "driver", "event": "arrived", "seconds": 1.16, "expected_s": 1.09, "project_speed": 100, "messages": 77, "lines": 1, "err_mm": 0.049, "err_deg": 0.011, "max_gap_s": 0.034}
+{"t": 66.24, "source": "driver", "event": "push_waypoint", "position": 10, "stage": "return", "target": [188.957, 511.658, 135.0, 180.0, 0.0, 44.846]}
+{"t": 66.262, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",188.96, 511.66, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 66.294, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 66.967, "source": "driver", "event": "arrived", "seconds": 0.71, "expected_s": 0.61, "project_speed": 100, "messages": 47, "lines": 1, "err_mm": 0.072, "err_deg": 0.014, "max_gap_s": 0.033}
+{"t": 66.967, "source": "driver", "event": "push_motion_complete", "position": 10}
+{"t": 66.967, "source": "driver", "event": "push_waypoint", "position": 12, "stage": "transfer", "target": [155.063, 475.349, 135.0, 180.0, 0.0, 44.846]}
+{"t": 66.999, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",155.06, 475.35, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 67.001, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 67.597, "source": "driver", "event": "arrived", "seconds": 0.6, "expected_s": 0.53, "project_speed": 100, "messages": 40, "lines": 1, "err_mm": 0.053, "err_deg": 0.008, "max_gap_s": 0.034}
+{"t": 67.598, "source": "driver", "event": "push_waypoint", "position": 12, "stage": "before_contact", "target": [173.904, 456.928, 135.0, 180.0, 0.0, 44.846]}
+{"t": 67.629, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",173.90, 456.93, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 67.641, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 68.076, "source": "driver", "event": "arrived", "seconds": 0.45, "expected_s": 0.38, "project_speed": 100, "messages": 30, "lines": 1, "err_mm": 0.131, "err_deg": 0.006, "max_gap_s": 0.034}
+{"t": 68.076, "source": "driver", "event": "push_waypoint", "position": 12, "stage": "through", "target": [199.394, 432.006, 135.0, 180.0, 0.0, 44.846]}
+{"t": 68.108, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",199.39, 432.01, 135.00, 180.00, 0.00, 44.85,40,200,0,false)", "ok": true}
+{"t": 68.125, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 69.262, "source": "driver", "event": "arrived", "seconds": 1.15, "expected_s": 1.09, "project_speed": 100, "messages": 77, "lines": 1, "err_mm": 0.043, "err_deg": 0.007, "max_gap_s": 0.034}
+{"t": 69.262, "source": "driver", "event": "push_waypoint", "position": 12, "stage": "return", "target": [155.063, 475.349, 135.0, 180.0, 0.0, 44.846]}
+{"t": 69.294, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",155.06, 475.35, 135.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 69.3, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 69.981, "source": "driver", "event": "arrived", "seconds": 0.69, "expected_s": 0.61, "project_speed": 100, "messages": 46, "lines": 1, "err_mm": 0.056, "err_deg": 0.01, "max_gap_s": 0.031}
+{"t": 69.981, "source": "driver", "event": "push_waypoint", "position": 12, "stage": "lift", "target": [155.063, 475.349, 210.0, 180.0, 0.0, 44.846]}
+{"t": 70.013, "source": "driver", "event": "send_script", "script": "Line(\"CAR\",155.06, 475.35, 210.00, 180.00, 0.00, 44.85,150,200,0,false)", "ok": true}
+{"t": 70.036, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 70.806, "source": "driver", "event": "arrived", "seconds": 0.79, "expected_s": 0.7, "project_speed": 100, "messages": 53, "lines": 1, "err_mm": 0.041, "err_deg": 0.006, "max_gap_s": 0.034}
+{"t": 70.806, "source": "driver", "event": "push_motion_complete", "position": 12}
+{"t": 70.837, "source": "driver", "event": "send_script", "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)", "ok": true}
+{"t": 70.854, "source": "driver", "event": "sct_response", "text": "mahjongmate OK"}
+{"t": 72.645, "source": "driver", "event": "arrived", "seconds": 1.81, "expected_s": 2.5, "project_speed": 100, "messages": 120, "lines": 1, "err_mm": 0.105, "err_deg": 0.017, "max_gap_s": 0.034}
+{"t": 72.645, "source": "loop", "event": "action", "kind": "reveal", "positions": [1, 2, 3, 4, 5, 6, 7, 9, 10, 12], "command": "reveal 1156m 234p 345s at [1, 2, 3, 4, 5, 6, 7, 9, 10, 12]", "webcam_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/webcam/game_221002_step004_reveal.jpg", "positions_why": "TM camera look (1207_single_acc1215): accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm)", "positions_source": "TM camera 22:10:41, calibration 1207_single_acc1215, scale x1.0000", "done": true, "free_spots": [true, false, false]}
+{"t": 72.645, "source": "loop", "event": "tai", "total": 1, "items": [{"key": "dragon", "zh": "三元牌刻", "en": "DRAGON TRIPLET", "tai": 1}]}
+{"t": 72.646, "source": "loop", "event": "end", "status": "robot WINS (win on 7m from right)", "phase": "game_over"}

@@ -1,0 +1,608 @@
+{
+ "test": "accuracy",
+ "dry_run": true,
+ "config": "/dev/fd/63 + lab_values",
+ "events": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single",
+   "problems": [],
+   "scale_factor": 0.99214,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.03,
+   "pitch_mm": 24.7,
+   "row_length_mm": 419.9,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.126,
+   "line_resid_mm": 1.14,
+   "max_line_dev_mm": 2.38,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 13.0,
+    "p95": 172.0,
+    "p99": 176.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     399.11,
+     615.37
+    ],
+    [
+     379.96,
+     599.71
+    ],
+    [
+     361.88,
+     582.87
+    ],
+    [
+     343.34,
+     566.69
+    ],
+    [
+     325.13,
+     550.0
+    ],
+    [
+     306.44,
+     533.68
+    ],
+    [
+     288.43,
+     516.63
+    ],
+    [
+     269.33,
+     500.74
+    ],
+    [
+     252.28,
+     482.67
+    ],
+    [
+     234.27,
+     465.62
+    ],
+    [
+     216.06,
+     448.93
+    ],
+    [
+     198.47,
+     431.72
+    ],
+    [
+     180.2,
+     415.24
+    ],
+    [
+     162.2,
+     398.47
+    ],
+    [
+     145.1,
+     380.89
+    ],
+    [
+     127.31,
+     364.04
+    ],
+    [
+     110.07,
+     346.07
+    ]
+   ],
+   "scale_mode": "per_look",
+   "raw_pitch_mm": 24.896,
+   "scale_error_pct": 0.792,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/accuracy_top_160202.jpg",
+   "t": "16:02:02"
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 9,
+   "camera_xy": [
+    252.28023567192423,
+    482.6683452644396
+   ],
+   "jog_xyz": [
+    252.28023567192423,
+    482.6683452644396,
+    145.0
+   ],
+   "t": "16:02:02"
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 1,
+   "camera_xy": [
+    399.11014253678104,
+    615.3689146163025
+   ],
+   "jog_xyz": [
+    399.11014253678104,
+    615.3689146163025,
+    145.0
+   ],
+   "t": "16:02:02"
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 17,
+   "camera_xy": [
+    110.07084396476964,
+    346.0720776853723
+   ],
+   "jog_xyz": [
+    110.07084396476964,
+    346.0720776853723,
+    145.0
+   ],
+   "t": "16:02:02"
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 5,
+   "camera_xy": [
+    325.1328294021252,
+    549.9981275809046
+   ],
+   "jog_xyz": [
+    325.1328294021252,
+    549.9981275809046,
+    145.0
+   ],
+   "t": "16:02:02"
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 13,
+   "camera_xy": [
+    180.20247487792008,
+    415.2404104086056
+   ],
+   "jog_xyz": [
+    180.20247487792008,
+    415.2404104086056,
+    145.0
+   ],
+   "t": "16:02:02"
+  }
+ ],
+ "method": "jog",
+ "calib_id": "1207_single",
+ "look": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "row_deg": -137.03,
+  "pitch_mm": 24.7,
+  "row_length_mm": 419.9,
+  "n_seams": 16,
+  "n_seams_expected": 16,
+  "width_sd_mm": 0.126,
+  "line_resid_mm": 1.14,
+  "max_line_dev_mm": 2.38,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 13.0,
+   "p95": 172.0,
+   "p99": 176.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 0.99214,
+  "centres_xy": [
+   [
+    399.11,
+    615.37
+   ],
+   [
+    379.96,
+    599.71
+   ],
+   [
+    361.88,
+    582.87
+   ],
+   [
+    343.34,
+    566.69
+   ],
+   [
+    325.13,
+    550.0
+   ],
+   [
+    306.44,
+    533.68
+   ],
+   [
+    288.43,
+    516.63
+   ],
+   [
+    269.33,
+    500.74
+   ],
+   [
+    252.28,
+    482.67
+   ],
+   [
+    234.27,
+    465.62
+   ],
+   [
+    216.06,
+    448.93
+   ],
+   [
+    198.47,
+    431.72
+   ],
+   [
+    180.2,
+    415.24
+   ],
+   [
+    162.2,
+    398.47
+   ],
+   [
+    145.1,
+    380.89
+   ],
+   [
+    127.31,
+    364.04
+   ],
+   [
+    110.07,
+    346.07
+   ]
+  ],
+  "problems": []
+ },
+ "scale": 0.9921436588103111,
+ "stage1": {
+  "fit": [
+   1,
+   9,
+   17
+  ],
+  "test": [
+   5,
+   13
+  ],
+  "corr": {
+   "offset_only": {
+    "d_st": [
+     0.0,
+     0.0
+    ],
+    "f": 1.0,
+    "rms_mm": 0.0,
+    "resid_st": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     -4.3305896398392444e-15,
+     0.0
+    ],
+    "f": 0.9999999999999997,
+    "rms_mm": 0.0,
+    "resid_st": [
+     [
+      -0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "used": "offset_only"
+  },
+  "ok": true,
+  "errors": {
+   "1": [
+    0.0,
+    0.0
+   ],
+   "9": [
+    0.0,
+    0.0
+   ],
+   "17": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "13": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "new_calib": {
+  "calib_id": "1207_single_acc1210",
+  "_comment": "Guide-free calibration (D16 item 1): one image (data/lab_1207/camera/top_touch_45.png) at vision.top.pose over the old method-B guide. row = the reference frame in robot X, Y (old method-B tile 1 / tile 17), not a guide on the table. ESTIMATED: zc_mm (camera height above the table) and the nadir (table point below the camera, assumed at the image centre). The per-look scale self-correction (the touching row as a ruler) and the lab B accuracy test (offset) correct both; the refined calibration gets a new calib_id.",
+  "date": "2026-12-07",
+  "made_at": "20:25:50",
+  "source_image": "data/lab_1207/camera/top_touch_45.png",
+  "pose": [
+   252.83,
+   478.28,
+   682.27,
+   -179.99,
+   0.0,
+   45.0
+  ],
+  "k1": 0.01606475498667526,
+  "model": [
+   0.2406638107843935,
+   -0.0017551762554210096,
+   -21.470509446797898,
+   -333.05958906374906
+  ],
+  "size": [
+   2592,
+   1944
+  ],
+  "row": [
+   [
+    457.65,
+    678.37
+   ],
+   [
+    48.02,
+    278.2
+   ]
+  ],
+  "nadir_xy": [
+   319.54442881327725,
+   401.68608452314504
+  ],
+  "nadir_guide": [
+   292.1358206500453,
+   -101.40907340834417
+  ],
+  "zc_mm": 700.0,
+  "estimated": [
+   "zc_mm",
+   "nadir_xy"
+  ],
+  "fit": {
+   "n": 40,
+   "by_kind": {
+    "cross": 7,
+    "bar": 33
+   },
+   "rms_mm": 0.2,
+   "max_mm": 0.47,
+   "k1": 0.01606,
+   "mm_per_px": 0.24258,
+   "rotation_deg": -0.418,
+   "missing": 7,
+   "group_offsets_mm": {
+    "bar@273": [
+     0.86,
+     2.44
+    ],
+    "bar@488": [
+     0.7,
+     0.74
+    ],
+    "bar@6": [
+     -0.43,
+     1.18
+    ]
+   }
+  },
+  "post": {
+   "d_st": [
+    0.0,
+    0.0
+   ],
+   "f": 1.0
+  }
+ },
+ "result": {
+  "calib_id": "1207_single_acc1210",
+  "passed": true,
+  "why": "tiles [5, 13] within the limits",
+  "date": "2026-12-10",
+  "at": "16:02:02",
+  "along_max_mm": 0.0,
+  "across_max_mm": 0.0,
+  "tested_xy": [
+   [
+    399.11,
+    615.37
+   ],
+   [
+    325.13,
+    550.0
+   ],
+   [
+    252.28,
+    482.67
+   ],
+   [
+    180.2,
+    415.24
+   ],
+   [
+    110.07,
+    346.07
+   ]
+  ],
+  "from_calib_id": "1207_single",
+  "correction": {
+   "offset_only": {
+    "d_st": [
+     0.0,
+     0.0
+    ],
+    "f": 1.0,
+    "rms_mm": 0.0,
+    "resid_st": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     -4.3305896398392444e-15,
+     0.0
+    ],
+    "f": 0.9999999999999997,
+    "rms_mm": 0.0,
+    "resid_st": [
+     [
+      -0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   },
+   "used": "offset_only"
+  },
+  "dry_run": true
+ },
+ "screen": [
+  "[script] PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+  "[script] Vision_DoJob(job1)",
+  "[script] PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+  "[script] PTP(\"CPP\",252.28, 482.67, 210.00, 180.00, 0.00, 132.17,30,200,0,false)",
+  "[script] Line(\"CAR\",252.28, 482.67, 145.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "",
+  "Tile 9: the arm is above where the camera sees its centre (252.28, 482.67).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "  dry run: jog result = camera point + (0.0, 0.0)",
+  "[script] Line(\"CAR\",252.28, 482.67, 210.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "[script] PTP(\"CPP\",399.11, 615.37, 210.00, 180.00, 0.00, 132.17,30,200,0,false)",
+  "[script] Line(\"CAR\",399.11, 615.37, 145.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "",
+  "Tile 1: the arm is above where the camera sees its centre (399.11, 615.37).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "  dry run: jog result = camera point + (0.0, 0.0)",
+  "[script] Line(\"CAR\",399.11, 615.37, 210.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "[script] PTP(\"CPP\",110.07, 346.07, 210.00, 180.00, 0.00, 132.17,30,200,0,false)",
+  "[script] Line(\"CAR\",110.07, 346.07, 145.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "",
+  "Tile 17: the arm is above where the camera sees its centre (110.07, 346.07).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "  dry run: jog result = camera point + (0.0, 0.0)",
+  "[script] Line(\"CAR\",110.07, 346.07, 210.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "[script] PTP(\"CPP\",325.13, 550.00, 210.00, 180.00, 0.00, 132.17,30,200,0,false)",
+  "[script] Line(\"CAR\",325.13, 550.00, 145.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "",
+  "Tile 5: the arm is above where the camera sees its centre (325.13, 550.00).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "  dry run: jog result = camera point + (0.0, 0.0)",
+  "[script] Line(\"CAR\",325.13, 550.00, 210.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "[script] PTP(\"CPP\",180.20, 415.24, 210.00, 180.00, 0.00, 132.17,30,200,0,false)",
+  "[script] Line(\"CAR\",180.20, 415.24, 145.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "",
+  "Tile 13: the arm is above where the camera sees its centre (180.20, 415.24).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "  dry run: jog result = camera point + (0.0, 0.0)",
+  "[script] Line(\"CAR\",180.20, 415.24, 210.00, 180.00, 0.00, 132.17,80,200,0,false)",
+  "[script] PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+  "",
+  "fit on tiles [1, 9, 17] (offset_only): rms 0.00 mm",
+  "  tile  1 fit   along  +0.0  across  +0.0 mm",
+  "  tile  9 fit   along  +0.0  across  +0.0 mm",
+  "  tile 17 fit   along  +0.0  across  +0.0 mm",
+  "  tile  5 test  along  +0.0  across  +0.0 mm  OK",
+  "  tile 13 test  along  +0.0  across  +0.0 mm  OK",
+  "limits: along +-3.4, across +-6.0 mm",
+  "",
+  "dry run: calibration and accuracy files not changed",
+  "",
+  "ACCURACY TEST: PASS (tiles [5, 13] within the limits)"
+ ]
+}

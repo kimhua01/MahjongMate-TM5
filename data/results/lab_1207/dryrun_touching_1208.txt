@@ -1,0 +1,51 @@
+Dry run (FakeArm), touching row from the shipped config:
+  tile 1 [394.18, 616.37], tile 17 [111.49, 340.2], pitch 24.700 mm
+  face geometry top used [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17], bottom used [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+
+== app.main --dry-run --steps 2 on touch_1 / touch_2 (exit 0)
+log: data/lab_1208/game_012626.jsonl
+[gripper] OPEN
+[gripper] CLOSE
+[gripper] OPEN
+[step 1] robot discards 1p (position 8) | put the robot's next drawn tile into position 8
+STOP: webcam files: no more image files (2 used)
+end: robot discards 1p (position 8) | put the robot's next drawn tile into position 8 (log data/lab_1208/game_012626.jsonl)
+
+== pick_test --dry-run pick --pos 1 (exit 0)
+[script] PTP("CPP",394.18, 616.37, 210.00, 180.00, 0.00, 133.53,30,200,0,false)
+[script] Line("CAR",394.18, 616.37, 145.00, 180.00, 0.00, 133.53,80,200,0,false)
+[script] Line("CAR",394.18, 616.37, 125.20, 180.00, 0.00, 133.53,30,200,0,false)
+13 commands, about 27.5 s
+
+== pick_test --dry-run pick --pos 9 (exit 0)
+[script] PTP("CPP",252.84, 478.28, 210.00, 180.00, 0.00, 133.53,30,200,0,false)
+[script] Line("CAR",252.84, 478.28, 145.00, 180.00, 0.00, 133.53,80,200,0,false)
+[script] Line("CAR",252.84, 478.28, 125.20, 180.00, 0.00, 133.53,30,200,0,false)
+13 commands, about 26.3 s
+
+== pick_test --dry-run pick --pos 17 (exit 0)
+[script] PTP("CPP",111.49, 340.20, 210.00, 180.00, 0.00, 133.53,30,200,0,false)
+[script] Line("CAR",111.49, 340.20, 145.00, 180.00, 0.00, 133.53,80,200,0,false)
+[script] Line("CAR",111.49, 340.20, 125.20, 180.00, 0.00, 133.53,30,200,0,false)
+13 commands, about 27.0 s
+
+== pick_test --dry-run push --pos 9, robot.push_rz 43.53 (exit 0)
+push direction 314.3 deg (row -135.7 deg, angle 90.0 deg), push_rz 43.53, push Z 132.0, approach 30.0 mm, through 12.0 mm, low_path True
+fingertips at push_rz 43.53 (90.0 deg from pick.grip_rz): 18.0 mm along the row, 18.0 mm along the push (tile 24.7 mm wide)
+  position  9: centre (252.8, 478.3), fingertip down at (231.9, 499.7), push to (261.2, 469.7)
+7 commands, about 13.4 s (from the photo pose back to it)
+
+== pick_test --dry-run push --pos 17, robot.push_rz 43.53 (exit 0)
+push direction 314.3 deg (row -135.7 deg, angle 90.0 deg), push_rz 43.53, push Z 132.0, approach 30.0 mm, through 12.0 mm, low_path True
+fingertips at push_rz 43.53 (90.0 deg from pick.grip_rz): 18.0 mm along the row, 18.0 mm along the push (tile 24.7 mm wide)
+  position 17: centre (111.5, 340.2), fingertip down at (90.5, 361.7), push to (119.9, 331.6)
+7 commands, about 13.4 s (from the photo pose back to it)
+
+== pick_test --dry-run reveal, robot.push_rz 43.53 (exit 0)
+push direction 314.3 deg (row -135.7 deg, angle 90.0 deg), push_rz 43.53, push Z 132.0, approach 30.0 mm, through 12.0 mm, low_path True
+fingertips at push_rz 43.53 (90.0 deg from pick.grip_rz): 18.0 mm along the row, 18.0 mm along the push (tile 24.7 mm wide)
+  position  1: centre (394.2, 616.4), fingertip down at (373.2, 637.8), push to (402.6, 607.8)
+  position  9: centre (252.8, 478.3), fingertip down at (231.9, 499.7), push to (261.2, 469.7)
+  position 17: centre (111.5, 340.2), fingertip down at (90.5, 361.7), push to (119.9, 331.6)
+55 commands, about 82.7 s (from the photo pose back to it)
+

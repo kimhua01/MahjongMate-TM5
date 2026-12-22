@@ -1,0 +1,800 @@
+{
+ "_comment": "Values measured at the robot (tools/pick_test.py set). Peter moves them into config/mahjongmate.json.",
+ "values": {
+  "robot.speed_pct": 40,
+  "robot.line_speed_mm_s": 150.0,
+  "robot.push_speed_mm_s": 40.0,
+  "robot.t_ptp_s": 2.5,
+  "robot.t_settle_s": 0.3,
+  "robot.t_grip_s": 0.5,
+  "pick.t_tilt_s": 2.0,
+  "robot.near_speed_mm_s": 60.0,
+  "robot.blend_mm": 25.0,
+  "robot.ptp_blend_pct": 0,
+  "pick.release_z": 130.0
+ },
+ "history": [
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.speed_pct",
+   "old": null,
+   "new": 20,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.line_speed_mm_s",
+   "old": null,
+   "new": 40.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.push_speed_mm_s",
+   "old": null,
+   "new": 20.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_ptp_s",
+   "old": null,
+   "new": 4.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_settle_s",
+   "old": null,
+   "new": 1.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.t_grip_s",
+   "old": null,
+   "new": 1.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "pick.t_tilt_s",
+   "old": null,
+   "new": 4.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.near_speed_mm_s",
+   "old": null,
+   "new": 20.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.blend_mm",
+   "old": null,
+   "new": 0.0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:26:26",
+   "key": "robot.ptp_blend_pct",
+   "old": null,
+   "new": 0,
+   "note": "speed step S0"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.speed_pct",
+   "old": 20,
+   "new": 30,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.line_speed_mm_s",
+   "old": 40.0,
+   "new": 80.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.push_speed_mm_s",
+   "old": 20.0,
+   "new": 30.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.t_ptp_s",
+   "old": 4.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.t_settle_s",
+   "old": 1.0,
+   "new": 0.5,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.t_grip_s",
+   "old": 1.0,
+   "new": 0.7,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "pick.t_tilt_s",
+   "old": 4.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.near_speed_mm_s",
+   "old": 20.0,
+   "new": 40.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 0.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:54:52",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.speed_pct",
+   "old": 30,
+   "new": 40,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.line_speed_mm_s",
+   "old": 80.0,
+   "new": 150.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.push_speed_mm_s",
+   "old": 30.0,
+   "new": 40.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.t_ptp_s",
+   "old": 3.0,
+   "new": 2.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.t_settle_s",
+   "old": 0.5,
+   "new": 0.3,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.t_grip_s",
+   "old": 0.7,
+   "new": 0.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "pick.t_tilt_s",
+   "old": 3.0,
+   "new": 2.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.near_speed_mm_s",
+   "old": 40.0,
+   "new": 60.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 25.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 19:57:38",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:07:33",
+   "key": "pick.release_z",
+   "old": null,
+   "new": 145.0
+  },
+  {
+   "time": "2026-12-14 20:15:26",
+   "key": "pick.release_z",
+   "old": 145.0,
+   "new": 130.0
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.speed_pct",
+   "old": 40,
+   "new": 30,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.line_speed_mm_s",
+   "old": 150.0,
+   "new": 80.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.push_speed_mm_s",
+   "old": 40.0,
+   "new": 30.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.t_ptp_s",
+   "old": 2.5,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.t_settle_s",
+   "old": 0.3,
+   "new": 0.5,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.t_grip_s",
+   "old": 0.5,
+   "new": 0.7,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "pick.t_tilt_s",
+   "old": 2.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.near_speed_mm_s",
+   "old": 60.0,
+   "new": 40.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.blend_mm",
+   "old": 25.0,
+   "new": 0.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:18:46",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.speed_pct",
+   "old": 30,
+   "new": 40,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.line_speed_mm_s",
+   "old": 80.0,
+   "new": 150.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.push_speed_mm_s",
+   "old": 30.0,
+   "new": 40.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.t_ptp_s",
+   "old": 3.0,
+   "new": 2.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.t_settle_s",
+   "old": 0.5,
+   "new": 0.3,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.t_grip_s",
+   "old": 0.7,
+   "new": 0.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "pick.t_tilt_s",
+   "old": 3.0,
+   "new": 2.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.near_speed_mm_s",
+   "old": 40.0,
+   "new": 60.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 25.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:20:21",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.speed_pct",
+   "old": 40,
+   "new": 50,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.line_speed_mm_s",
+   "old": 150.0,
+   "new": 200.0,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.push_speed_mm_s",
+   "old": 40.0,
+   "new": 40.0,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.t_ptp_s",
+   "old": 2.5,
+   "new": 2.0,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.t_settle_s",
+   "old": 0.3,
+   "new": 0.3,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.t_grip_s",
+   "old": 0.5,
+   "new": 0.5,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "pick.t_tilt_s",
+   "old": 2.0,
+   "new": 1.5,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.near_speed_mm_s",
+   "old": 60.0,
+   "new": 60.0,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.blend_mm",
+   "old": 25.0,
+   "new": 25.0,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:22:29",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 20,
+   "note": "speed step S3"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.speed_pct",
+   "old": 50,
+   "new": 40,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.line_speed_mm_s",
+   "old": 200.0,
+   "new": 150.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.push_speed_mm_s",
+   "old": 40.0,
+   "new": 40.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.t_ptp_s",
+   "old": 2.0,
+   "new": 2.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.t_settle_s",
+   "old": 0.3,
+   "new": 0.3,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.t_grip_s",
+   "old": 0.5,
+   "new": 0.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "pick.t_tilt_s",
+   "old": 1.5,
+   "new": 2.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.near_speed_mm_s",
+   "old": 60.0,
+   "new": 60.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.blend_mm",
+   "old": 25.0,
+   "new": 25.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 20:26:42",
+   "key": "robot.ptp_blend_pct",
+   "old": 20,
+   "new": 0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.speed_pct",
+   "old": 40,
+   "new": 30,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.line_speed_mm_s",
+   "old": 150.0,
+   "new": 80.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.push_speed_mm_s",
+   "old": 40.0,
+   "new": 30.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.t_ptp_s",
+   "old": 2.5,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.t_settle_s",
+   "old": 0.3,
+   "new": 0.5,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.t_grip_s",
+   "old": 0.5,
+   "new": 0.7,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "pick.t_tilt_s",
+   "old": 2.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.near_speed_mm_s",
+   "old": 60.0,
+   "new": 40.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.blend_mm",
+   "old": 25.0,
+   "new": 0.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:04:38",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.speed_pct",
+   "old": 30,
+   "new": 30,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.line_speed_mm_s",
+   "old": 80.0,
+   "new": 80.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.push_speed_mm_s",
+   "old": 30.0,
+   "new": 30.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.t_ptp_s",
+   "old": 3.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.t_settle_s",
+   "old": 0.5,
+   "new": 0.5,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.t_grip_s",
+   "old": 0.7,
+   "new": 0.7,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "pick.t_tilt_s",
+   "old": 3.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.near_speed_mm_s",
+   "old": 40.0,
+   "new": 40.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 0.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-14 21:06:09",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.speed_pct",
+   "old": 30,
+   "new": 30,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.line_speed_mm_s",
+   "old": 80.0,
+   "new": 80.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.push_speed_mm_s",
+   "old": 30.0,
+   "new": 30.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.t_ptp_s",
+   "old": 3.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.t_settle_s",
+   "old": 0.5,
+   "new": 0.5,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.t_grip_s",
+   "old": 0.7,
+   "new": 0.7,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "pick.t_tilt_s",
+   "old": 3.0,
+   "new": 3.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.near_speed_mm_s",
+   "old": 40.0,
+   "new": 40.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 0.0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:21:03",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S1"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.speed_pct",
+   "old": 30,
+   "new": 40,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.line_speed_mm_s",
+   "old": 80.0,
+   "new": 150.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.push_speed_mm_s",
+   "old": 30.0,
+   "new": 40.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.t_ptp_s",
+   "old": 3.0,
+   "new": 2.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.t_settle_s",
+   "old": 0.5,
+   "new": 0.3,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.t_grip_s",
+   "old": 0.7,
+   "new": 0.5,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "pick.t_tilt_s",
+   "old": 3.0,
+   "new": 2.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.near_speed_mm_s",
+   "old": 40.0,
+   "new": 60.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.blend_mm",
+   "old": 0.0,
+   "new": 25.0,
+   "note": "speed step S2"
+  },
+  {
+   "time": "2026-12-15 10:42:06",
+   "key": "robot.ptp_blend_pct",
+   "old": 0,
+   "new": 0,
+   "note": "speed step S2"
+  }
+ ]
+}

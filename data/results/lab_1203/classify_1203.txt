@@ -1,0 +1,249 @@
+Face geometry 12/03: height 108 -> 101 px, width 79 -> 70 px (pos 1 -> 17); top line from positions [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], bottom line from [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+Face geometry 12/02: top line from positions [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]; height from the 12/03 height/width ratio: 112 -> 96 px
+
+12/03 templates -> 12/03 row_17_retake: 17/17 correct, 0.57 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 8p    8p    ok  0.974  0.293   6p         0    
+  2 7p    7p    ok  0.994  0.387   6p         0    
+  3 6p    6p    ok  0.997  0.386   5p         0    
+  4 5p    5p    ok  0.998  0.286   4p         0    
+  5 4p    4p    ok  0.998  0.282   5p         0    
+  6 3p    3p    ok  0.998  0.516   5p         0    
+  7 2p    2p    ok  0.999  0.406   5m         0    
+  8 1p    1p    ok  0.998  0.385   F          0    
+  9 9m    9m    ok  0.998  0.163   6m         0    
+ 10 8m    8m    ok  0.998  0.201   6m         0    
+ 11 7m    7m    ok  0.997  0.234   6m         0    
+ 12 6m    6m    ok  0.997  0.163   9m         0    
+ 13 5m    5m    ok  0.997  0.175   3m         0    
+ 14 4m    4m    ok  0.997  0.203   2m         0    
+ 15 3m    3m    ok  0.997  0.129   2m         0    
+ 16 2m    2m    ok  0.996  0.160   1m         0    
+ 17 1m    1m    ok  0.996  0.256   7m         0    
+  lowest margin of the correct reads: 0.129; wrong: none; closest correct: 3m/2m 0.129, 2m/1m 0.160, 9m/6m 0.163
+
+12/03 templates -> 12/03 labels_A_flip: 17/17 correct, 0.58 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 8p    8p    ok  0.940  0.241   6p         0    
+  2 7p    7p    ok  0.888  0.333   6p         180  
+  3 6p    6p    ok  0.930  0.345   5p         180  
+  4 5p    5p    ok  0.968  0.215   4p         0    
+  5 4p    4p    ok  0.973  0.245   5p         0    
+  6 3p    3p    ok  0.976  0.492   5p         0    
+  7 2p    2p    ok  0.987  0.395   5m         0    
+  8 1p    1p    ok  0.996  0.384   F          0    
+  9 9m    9m    ok  0.948  0.152   6m         180  
+ 10 8m    8m    ok  0.961  0.173   6m         180  
+ 11 7m    7m    ok  0.960  0.223   6m         180  
+ 12 6m    6m    ok  0.943  0.144   9m         180  
+ 13 5m    5m    ok  0.953  0.147   3m         180  
+ 14 4m    4m    ok  0.977  0.195   2m         180  
+ 15 3m    3m    ok  0.893  0.009   2m         180  
+ 16 2m    2m    ok  0.947  0.112   1m         180  
+ 17 1m    1m    ok  0.940  0.193   2m         180  
+  lowest margin of the correct reads: 0.009; wrong: none; closest correct: 3m/2m 0.009, 2m/1m 0.112, 6m/9m 0.144
+
+12/03 templates -> 12/03 labels_B_flip: 17/17 correct, 0.59 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 9p    9p    ok  0.913  0.395   6p         0    
+  2 1s    1s    ok  0.775  0.216   E          180  
+  3 2s    2s    ok  0.984  0.454   1s         0    
+  4 3s    3s    ok  0.867  0.320   5s         180  
+  5 4s    4s    ok  0.976  0.125   5s         0    
+  6 5s    5s    ok  0.987  0.136   4s         0    
+  7 6s    6s    ok  0.972  0.284   9s         0    
+  8 7s    7s    ok  0.962  0.218   9s         180  
+  9 8s    8s    ok  0.969  0.372   6s         0    
+ 10 9s    9s    ok  0.986  0.224   7s         0    
+ 11 E     E     ok  0.961  0.322   C          180  
+ 12 S     S     ok  0.957  0.290   W          180  
+ 13 W     W     ok  0.918  0.230   S          180  
+ 14 N     N     ok  0.978  0.372   S          180  
+ 15 C     C     ok  0.927  0.295   E          180  
+ 16 F     F     ok  0.911  0.306   1p         180  
+ 17 P     P     ok  0.970  0.414   8s         0    
+  lowest margin of the correct reads: 0.125; wrong: none; closest correct: 4s/5s 0.125, 5s/4s 0.136, 1s/E 0.216
+
+12/03 templates -> 12/03 row_17_armpose: 17/17 correct, 0.59 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 9p    9p    ok  0.921  0.426   6p         0    
+  2 1s    1s    ok  0.768  0.200   E          180  
+  3 2s    2s    ok  0.990  0.459   1s         0    
+  4 3s    3s    ok  0.878  0.349   5s         180  
+  5 4s    4s    ok  0.975  0.124   5s         0    
+  6 5s    5s    ok  0.962  0.096   4s         0    
+  7 6s    6s    ok  0.975  0.275   9s         0    
+  8 7s    7s    ok  0.939  0.174   9s         180  
+  9 8s    8s    ok  0.988  0.401   4p         0    
+ 10 9s    9s    ok  0.961  0.208   7s         0    
+ 11 E     E     ok  0.971  0.336   C          180  
+ 12 S     S     ok  0.965  0.293   W          180  
+ 13 W     W     ok  0.902  0.225   S          180  
+ 14 N     N     ok  0.959  0.373   S          180  
+ 15 C     C     ok  0.917  0.310   E          180  
+ 16 F     F     ok  0.898  0.318   W          180  
+ 17 P     P     ok  0.974  0.422   8s         0    
+  lowest margin of the correct reads: 0.096; wrong: none; closest correct: 5s/4s 0.096, 4s/5s 0.124, 7s/9s 0.174
+
+(d) cross-session, templates = upper 85 % of the face, queries = whole face
+
+12/03 templates -> 12/02 row_17: 17/17 correct, 0.57 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 8p    8p    ok  0.918  0.219   6p         0    
+  2 7p    7p    ok  0.953  0.377   6p         0    
+  3 6p    6p    ok  0.987  0.290   5p         0    
+  4 5p    5p    ok  0.952  0.184   4p         0    
+  5 4p    4p    ok  0.967  0.261   5p         0    
+  6 3p    3p    ok  0.982  0.448   5p         0    
+  7 2p    2p    ok  0.989  0.350   C          0    
+  8 1p    1p    ok  0.989  0.385   F          0    
+  9 9m    9m    ok  0.990  0.176   6m         0    
+ 10 8m    8m    ok  0.982  0.207   6m         0    
+ 11 7m    7m    ok  0.980  0.234   1m         0    
+ 12 6m    6m    ok  0.987  0.183   9m         0    
+ 13 5m    5m    ok  0.971  0.165   3m         0    
+ 14 4m    4m    ok  0.972  0.197   2m         0    
+ 15 3m    3m    ok  0.980  0.123   2m         0    
+ 16 2m    2m    ok  0.967  0.120   1m         0    
+ 17 1m    1m    ok  0.967  0.243   6m         0    
+  lowest margin of the correct reads: 0.120; wrong: none; closest correct: 2m/1m 0.120, 3m/2m 0.123, 5m/3m 0.165
+
+12/03 templates -> 12/02 labels_A: 16/17 correct, 0.57 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 1m    1m    ok  0.789  0.114   6m         0    
+  2 2m    2m    ok  0.862  0.121   1m         0    
+  3 3m    3m    ok  0.917  0.110   2m         0    
+  4 4m    4m    ok  0.908  0.138   2m         0    
+  5 5m    5m    ok  0.934  0.155   3m         0    
+  6 6m    6m    ok  0.940  0.162   9m         0    
+  7 7m    7m    ok  0.964  0.219   6m         0    
+  8 8m    8m    ok  0.972  0.184   6m         0    
+  9 9m    9m    ok  0.989  0.180   6m         0    
+ 10 1p    1p    ok  0.949  0.357   F          0    
+ 11 2p    2p    ok  0.924  0.277   C          0    
+ 12 3p    3p    ok  0.898  0.388   2p         0    
+ 13 4p    4p    ok  0.804  0.221   8s         0    
+ 14 5p    5p    ok  0.760  0.027   4p         180  
+ 15 6p    6p    ok  0.742  0.100   4p         0    
+ 16 7p    7p    ok  0.750  0.174   6p         0    
+ 17 8p    P     NO  0.612  0.009   6p         0       truth 0.490, gap 0.122
+  lowest margin of the correct reads: 0.027; wrong: 8p->P; closest correct: 5p/4p 0.027, 6p/4p 0.100, 3m/2m 0.110
+
+12/03 templates -> 12/02 labels_B: 17/17 correct, 0.57 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 9p    9p    ok  0.944  0.192   6p         0    
+  2 1s    1s    ok  0.828  0.255   E          0    
+  3 2s    2s    ok  0.986  0.350   4s         0    
+  4 3s    3s    ok  0.970  0.381   5s         0    
+  5 4s    4s    ok  0.979  0.136   5s         0    
+  6 5s    5s    ok  0.956  0.103   4s         0    
+  7 6s    6s    ok  0.963  0.209   9s         0    
+  8 7s    7s    ok  0.984  0.215   9s         0    
+  9 8s    8s    ok  0.988  0.379   4p         0    
+ 10 9s    9s    ok  0.978  0.248   6s         0    
+ 11 E     E     ok  0.991  0.341   C          0    
+ 12 S     S     ok  0.990  0.290   W          0    
+ 13 W     W     ok  0.973  0.288   S          0    
+ 14 N     N     ok  0.982  0.361   S          0    
+ 15 C     C     ok  0.988  0.310   W          0    
+ 16 F     F     ok  0.964  0.314   W          0    
+ 17 P     P     ok  0.946  0.364   8s         0    
+  lowest margin of the correct reads: 0.103; wrong: none; closest correct: 5s/4s 0.103, 4s/5s 0.136, 9p/6p 0.192
+
+12/02 templates -> 12/03 row_17_retake: 15/17 correct, 0.59 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 8p    6p    NO  0.637  0.001   1p         180     truth 0.622, gap 0.014
+  2 7p    7p    ok  0.770  0.211   6p         0    
+  3 6p    6p    ok  0.781  0.160   5p         0    
+  4 5p    5p    ok  0.754  0.168   4p         180  
+  5 4p    4p    ok  0.792  0.050   5p         0    
+  6 3p    3p    ok  0.908  0.423   2p         0    
+  7 2p    2p    ok  0.923  0.268   5m         0    
+  8 1p    1p    ok  0.961  0.363   F          0    
+  9 9m    9m    ok  0.991  0.207   6m         0    
+ 10 8m    8m    ok  0.983  0.250   6m         0    
+ 11 7m    7m    ok  0.937  0.227   8m         0    
+ 12 6m    6m    ok  0.940  0.147   9m         0    
+ 13 5m    5m    ok  0.877  0.150   8m         0    
+ 14 4m    4m    ok  0.838  0.104   6m         0    
+ 15 3m    3m    ok  0.772  0.007   1m         0    
+ 16 2m    1m    NO  0.817  0.041   2m         0       truth 0.775, gap 0.041
+ 17 1m    1m    ok  0.753  0.040   6m         0    
+  lowest margin of the correct reads: 0.007; wrong: 8p->6p, 2m->1m; closest correct: 3m/1m 0.007, 1m/6m 0.040, 4p/5p 0.050
+
+12/02 templates -> 12/03 labels_A_flip: 16/17 correct, 0.58 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 8p    6p    NO  0.651  0.008   8p         180     truth 0.643, gap 0.008
+  2 7p    7p    ok  0.721  0.200   8p         180  
+  3 6p    6p    ok  0.734  0.126   4p         180  
+  4 5p    5p    ok  0.796  0.179   4p         0    
+  5 4p    4p    ok  0.790  0.047   5p         0    
+  6 3p    3p    ok  0.915  0.433   2p         0    
+  7 2p    2p    ok  0.932  0.295   5m         0    
+  8 1p    1p    ok  0.963  0.363   F          0    
+  9 9m    9m    ok  0.920  0.192   8m         180  
+ 10 8m    8m    ok  0.930  0.229   1m         180  
+ 11 7m    7m    ok  0.911  0.205   4m         180  
+ 12 6m    6m    ok  0.902  0.148   8m         180  
+ 13 5m    5m    ok  0.906  0.123   3m         180  
+ 14 4m    4m    ok  0.895  0.146   5m         180  
+ 15 3m    3m    ok  0.891  0.070   2m         180  
+ 16 2m    2m    ok  0.861  0.045   1m         180  
+ 17 1m    1m    ok  0.813  0.115   2m         180  
+  lowest margin of the correct reads: 0.045; wrong: 8p->6p; closest correct: 2m/1m 0.045, 4p/5p 0.047, 3m/2m 0.070
+
+12/02 templates -> 12/03 labels_B_flip: 17/17 correct, 0.58 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 9p    9p    ok  0.943  0.388   1p         0    
+  2 1s    1s    ok  0.687  0.121   E          180  
+  3 2s    2s    ok  0.988  0.430   7m         0    
+  4 3s    3s    ok  0.921  0.307   5s         180  
+  5 4s    4s    ok  0.971  0.131   5s         0    
+  6 5s    5s    ok  0.956  0.119   4s         0    
+  7 6s    6s    ok  0.955  0.265   9s         0    
+  8 7s    7s    ok  0.943  0.145   9s         180  
+  9 8s    8s    ok  0.967  0.367   4p         0    
+ 10 9s    9s    ok  0.982  0.224   6s         0    
+ 11 E     E     ok  0.944  0.314   C          180  
+ 12 S     S     ok  0.949  0.284   W          180  
+ 13 W     W     ok  0.924  0.250   S          180  
+ 14 N     N     ok  0.966  0.377   S          180  
+ 15 C     C     ok  0.952  0.289   W          180  
+ 16 F     F     ok  0.930  0.333   W          180  
+ 17 P     P     ok  0.944  0.340   8s         0    
+  lowest margin of the correct reads: 0.119; wrong: none; closest correct: 5s/4s 0.119, 1s/E 0.121, 4s/5s 0.131
+
+12/02 templates -> 12/03 row_17_armpose: 17/17 correct, 0.59 s per image (17 crops + match)
+pos truth read  ok  score  margin  runner-up  rot   (wrong: truth score, gap)
+  1 9p    9p    ok  0.868  0.320   1p         0    
+  2 1s    1s    ok  0.704  0.134   E          180  
+  3 2s    2s    ok  0.974  0.425   7m         0    
+  4 3s    3s    ok  0.905  0.277   5s         180  
+  5 4s    4s    ok  0.977  0.144   5s         0    
+  6 5s    5s    ok  0.984  0.131   4s         0    
+  7 6s    6s    ok  0.985  0.292   9s         0    
+  8 7s    7s    ok  0.927  0.109   9s         180  
+  9 8s    8s    ok  0.984  0.381   4s         0    
+ 10 9s    9s    ok  0.963  0.197   7s         0    
+ 11 E     E     ok  0.943  0.312   C          180  
+ 12 S     S     ok  0.948  0.291   W          180  
+ 13 W     W     ok  0.899  0.241   S          180  
+ 14 N     N     ok  0.958  0.391   C          180  
+ 15 C     C     ok  0.917  0.274   E          180  
+ 16 F     F     ok  0.898  0.309   W          180  
+ 17 P     P     ok  0.936  0.322   8s         0    
+  lowest margin of the correct reads: 0.109; wrong: none; closest correct: 7s/9s 0.109, 5s/4s 0.131, 1s/E 0.134
+
+Control: 12/03 templates (upper 85 % of the face) -> 12/03 images
+  row_17_retake   17/17, lowest correct margin 0.135, wrong none
+  labels_A_flip   17/17, lowest correct margin 0.071, wrong none
+  labels_B_flip   17/17, lowest correct margin 0.135, wrong none
+  row_17_armpose  17/17, lowest correct margin 0.091, wrong none
+
+Time per image (17 crops + 34 classes x 3 scales x 2 orientations), laptop: 0.57-0.59 s, mean 0.58 s
+
+Check (12/04): the saved set vision/templates/webcam_1203/ (geometry from labels_A + labels_B only, face_margin 0.06) read with border 10:
+  row_17_retake   17/17, lowest correct margin 0.129, wrong none, 0.55 s
+  labels_A_flip   16/17, lowest correct margin 0.121, wrong ['3m->2m'], 0.57 s
+  labels_B_flip   17/17, lowest correct margin 0.123, wrong none, 0.57 s
+  row_17_armpose  17/17, lowest correct margin 0.098, wrong none, 0.57 s

@@ -1,0 +1,30 @@
+{
+  "_comment": "Only for the QueueTag test on the LEFT arm (192.168.0.103). Limits (the HW3 XY_LIMITS box [200, 500, 200, 500] written as 4 corners) and pose are the measured HW3 values (reference/hw3/hw3_data/config.json). The test moves only near the HW3 photo pose height (Z 730 -> 700 -> 730).",
+
+  "robot": {
+    "dry_run_only": false,
+    "speed_pct": 20,
+    "line_speed_mm_s": 40,
+    "acc_ms": 200,
+    "t_ptp_s": 4.0,
+    "t_settle_s": 1.0,
+    "t_grip_s": 1.0,
+    "t_photo_s": 2.0,
+    "grip_close": 1.0,
+    "grip_open": 0.0,
+    "wait_mode": "tag",
+    "tag_timeout_factor": 2.0,
+    "tag_timeout_margin_s": 5.0,
+    "workspace_xy": [[200.0, 200.0], [500.0, 200.0], [500.0, 500.0], [200.0, 500.0]],
+    "min_z": 121.0,
+    "max_z": 800.0,
+    "safe_z": 271.0
+  },
+
+  "t1_8": {
+    "test_pose": [350.0, 350.0, 730.0, -180.0, 0.0, 135.0],
+    "line_dz_mm": 30.0,
+    "service_wait_s": 5.0,
+    "ask_period_s": 0.25
+  }
+}

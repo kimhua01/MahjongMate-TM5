@@ -1,0 +1,22 @@
+{
+ "test": "move",
+ "dry_run": true,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "--dry-run",
+  "move",
+  "231.86",
+  "504.64",
+  "210",
+  "180",
+  "0",
+  "42.18"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "screen": [
+  "[script] PTP(\"CPP\",231.86, 504.64, 210.00, 180.00, 0.00, 42.18,30,200,0,false)"
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "test": "pick_test",
+ "pos": 17,
+ "spot": 1,
+ "session": {
+  "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+  "date": "2026-12-07",
+  "tile1_xy": [
+   457.65,
+   678.37
+  ],
+  "tile17_xy": [
+   48.02,
+   278.2
+  ],
+  "taught_at": "19:25:12",
+  "checks": {},
+  "webcam": {
+   "image": "data/lab_1207/webcam/row_A.png",
+   "date": "2026-12-07",
+   "size_px": [
+    1920,
+    1080
+   ],
+   "pos1_side": "left",
+   "method": "click",
+   "points_px": [
+    [
+     124.8,
+     913.2
+    ],
+    [
+     229.2,
+     912.0
+    ],
+    [
+     339.6,
+     910.8
+    ],
+    [
+     448.8,
+     904.8
+    ],
+    [
+     560.4,
+     900.0
+    ],
+    [
+     669.6,
+     898.8
+    ],
+    [
+     780.0,
+     894.0
+    ],
+    [
+     888.0,
+     894.0
+    ],
+    [
+     996.0,
+     892.8
+    ],
+    [
+     1108.8,
+     889.2
+    ],
+    [
+     1216.8,
+     884.4
+    ],
+    [
+     1322.4,
+     885.6
+    ],
+    [
+     1432.8,
+     880.8
+    ],
+    [
+     1536.0,
+     873.6
+    ],
+    [
+     1645.2,
+     871.2
+    ],
+    [
+     1750.8,
+     868.8
+    ],
+    [
+     1852.8,
+     860.4
+    ]
+   ],
+   "face_geometry": {
+    "centres": [
+     [
+      119.73,
+      915.1
+     ],
+     [
+      230.59,
+      911.95
+     ],
+     [
+      341.14,
+      908.81
+     ],
+     [
+      451.37,
+      905.68
+     ],
+     [
+      561.29,
+      902.56
+     ],
+     [
+      670.9,
+      899.44
+     ],
+     [
+      780.2,
+      896.34
+     ],
+     [
+      889.2,
+      893.24
+     ],
+     [
+      997.89,
+      890.16
+     ],
+     [
+      1106.27,
+      887.08
+     ],
+     [
+      1214.36,
+      884.01
+     ],
+     [
+      1322.14,
+      880.94
+     ],
+     [
+      1429.62,
+      877.89
+     ],
+     [
+      1536.8,
+      874.85
+     ],
+     [
+      1643.68,
+      871.81
+     ],
+     [
+      1750.27,
+      868.78
+     ],
+     [
+      1856.56,
+      865.76
+     ]
+    ],
+    "widths": [
+     76.54,
+     76.43,
+     76.21,
+     76.0,
+     75.78,
+     75.57,
+     75.36,
+     75.15,
+     74.93,
+     74.72,
+     74.52,
+     74.31,
+     74.1,
+     73.89,
+     73.69,
+     73.48,
+     73.38
+    ],
+    "top": [
+     864.3182,
+     -0.028715
+    ],
+    "bottom": [
+     969.0491,
+     -0.027988
+    ],
+    "size_px": [
+     1920,
+     1080
+    ],
+    "info": {
+     "n_images": 1,
+     "tol_px": 3.0,
+     "top_measured": [
+      855.0,
+      855.0,
+      854.0,
+      851.0,
+      849.0,
+      846.0,
+      843.0,
+      839.0,
+      837.0,
+      833.0,
+      830.0,
+      827.0,
+      823.0,
+      809.0,
+      818.0,
+      813.0,
+      809.0
+     ],
+     "bottom_measured": [
+      961.0,
+      960.0,
+      959.0,
+      956.0,
+      954.0,
+      951.0,
+      948.0,
+      945.0,
+      942.0,
+      939.0,
+      936.0,
+      933.0,
+      930.0,
+      925.0,
+      922.0,
+      918.0,
+      913.0
+     ],
+     "top_used": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17
+     ],
+     "bottom_used": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "click_residual_px": [
+      5.4,
+      1.4,
+      2.5,
+      2.7,
+      2.7,
+      1.4,
+      2.3,
+      1.4,
+      3.3,
+      3.3,
+      2.5,
+      4.7,
+      4.3,
+      1.5,
+      1.6,
+      0.5,
+      6.6
+     ]
+    }
+   }
+  },
+  "taught_by": "method B: fixed row from config layout.method_b_tile1_xy / layout.method_b_tile17_xy"
+ },
+ "lab_values": {
+  "pick.grip_rz": 133.53,
+  "robot.finger_length_mm": 32.0,
+  "robot.finger_thickness_mm": 9.0,
+  "robot.photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "robot.speed_pct": 30,
+  "robot.line_speed_mm_s": 80.0,
+  "robot.push_speed_mm_s": 30.0,
+  "robot.t_ptp_s": 3.0,
+  "robot.t_settle_s": 0.5,
+  "robot.t_grip_s": 0.7,
+  "pick.t_tilt_s": 3.0
+ },
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab04/config/mahjongmate.json + lab_values + session 2026-12-07",
+ "values": {
+  "grip_axis": "faces",
+  "grip_rz": 133.53,
+  "grip_height_mm": 15.0,
+  "grip_z": 122.2,
+  "hover_z": 145.0,
+  "lift_z": 160.0,
+  "carry_z": 210.0,
+  "min_carry_z": 179.5,
+  "release_z": 127.0,
+  "min_release_z": 126.5,
+  "body_gap_mm": 14.2,
+  "body_clearance_mm": 5.0,
+  "tilt_deg": 45.0,
+  "tilt_limit_deg": 35.5,
+  "release_spots_xy": [
+   [
+    385.3,
+    298.4
+   ],
+   [
+    413.6,
+    326.7
+   ],
+   [
+    441.9,
+    355.0
+   ]
+  ],
+  "safe_z": 210.0,
+  "photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "pitch_mm": 35.79,
+  "tilt": {
+   "tilt_flip": false,
+   "release_orientation": [
+    178.49,
+    44.98,
+    132.87
+   ],
+   "lean_deg": 135.0,
+   "side": "toward the hand row",
+   "turn_deg": -0.0
+  }
+ },
+ "plan": [
+  "set_io(0.0)",
+  "PTP(\"CPP\",48.02, 278.20, 210.00, 180.00, 0.00, 133.53,30,200,0,false)",
+  "Line(\"CAR\",48.02, 278.20, 145.00, 180.00, 0.00, 133.53,80,200,0,false)",
+  "Line(\"CAR\",48.02, 278.20, 122.20, 180.00, 0.00, 133.53,30,200,0,false)",
+  "set_io(1.0)",
+  "Line(\"CAR\",48.02, 278.20, 160.00, 180.00, 0.00, 133.53,30,200,0,false)",
+  "Line(\"CAR\",48.02, 278.20, 210.00, 180.00, 0.00, 133.53,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 180.00, 0.00, 133.53,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 127.00, 178.49, 44.98, 132.87,30,200,0,false)",
+  "set_io(0.0)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,80,200,0,false)",
+  "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)"
+ ],
+ "seconds": 19.2,
+ "error": "RuntimeError: set_io failed (reply tm_msgs.srv.SetIO_Response(ok=False))",
+ "answers": {
+  "picked": "",
+  "face_up": "",
+  "in_zone": "",
+  "neighbours": "",
+  "notes": ""
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "event": "checklist_confirmed",
+   "items": [
+    "You ran the dry run first: python3 tools/pick_test.py --dry-run pick --pos N --spot K",
+    "The arm is at the photo pose or higher than safe_z (the first move is a PTP).",
+    "17 tiles stand in the guide boxes; the release spot is empty.",
+    "Nothing else is in the arm's path (hands, cables, phone).",
+    "One person has a hand on the emergency stop."
+   ]
+  },
+  {
+   "t": 2.294,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.353,
+   "event": "names",
+   "set_io": "/set_io"
+  },
+  {
+   "t": 2.355,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 3.071,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",48.02, 278.20, 210.00, 180.00, 0.00, 133.53,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 6.092,
+   "event": "send_script",
+   "script": "Line(\"CAR\",48.02, 278.20, 145.00, 180.00, 0.00, 133.53,80,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 7.623,
+   "event": "send_script",
+   "script": "Line(\"CAR\",48.02, 278.20, 122.20, 180.00, 0.00, 133.53,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 9.093,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=False)",
+   "ok": false
+  },
+  {
+   "t": 9.093,
+   "event": "error",
+   "text": "RuntimeError: set_io failed (reply tm_msgs.srv.SetIO_Response(ok=False))"
+  }
+ ]
+}

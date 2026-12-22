@@ -1,0 +1,109 @@
+{
+ "test": "move",
+ "pose": [
+  225.04,
+  511.96,
+  210.0,
+  180.0,
+  0.0,
+  42.18
+ ],
+ "config": "/dev/fd/63 + lab_values",
+ "events": [
+  {
+   "t": 2.306,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.464,
+   "event": "project_speed",
+   "expected": 60,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.23186,
+     0.50464,
+     0.21,
+     -3.14159,
+     -0.0,
+     0.73617
+    ]
+   }
+  },
+  {
+   "t": 2.466,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",225.04, 511.96, 210.00, 180.00, 0.00, 42.18,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "16:51:39"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "16:51:39"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "16:51:39"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 2.8,
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "16:51:42"
+  }
+ ],
+ "screen": [
+  "[script] PTP(\"CPP\",225.04, 511.96, 210.00, 180.00, 0.00, 42.18,30,200,0,false)",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first: python3 tools/pick_test.py --dry-run move ...",
+  "  2. The arm is higher than safe_z now and nothing is between it and the target.",
+  "  3. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  2.306 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.464 s] project_speed {\"expected\": 60, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.23186, 0.50464, 0.21, -3.14159, -0.0, 0.73617]}}",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "[  2.466 s] send_script {\"script\": \"PTP(\\\"CPP\\\",225.04, 511.96, 210.00, 180.00, 0.00, 42.18,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}"
+ ]
+}

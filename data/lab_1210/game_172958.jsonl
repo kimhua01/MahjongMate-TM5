@@ -1,0 +1,11 @@
+{"t": 0.004, "event": "attention_sound", "result": "test sound played", "way": "spd-say", "note": null, "source": "attention", "program": "app.main"}
+{"t": 0.005, "event": "attention_wait", "seq": 1, "kind": "question", "boxes": [], "question": "Type YES to start:", "stop": false, "crops": {}, "quads": {}, "source": "attention", "program": "app.main"}
+{"t": 0.005, "event": "attention_clap", "seq": 1, "result": "no clap", "reason": "no arm yet", "source": "attention", "program": "app.main"}
+{"t": 2.749, "event": "attention_answered", "seq": 1, "seconds": 2.7, "source": "attention", "program": "app.main"}
+{"t": 5.003, "source": "driver", "event": "driver_names", "send_script": "/send_script", "set_io": "/set_io", "ask_sta": "/ask_sta", "sta_response": "/sta_response"}
+{"t": 5.061, "source": "driver", "event": "feedback_topic", "name": "/feedback_states"}
+{"t": 5.171, "source": "driver", "event": "project_speed", "expected": 100, "topic": "/feedback_states", "state": {"project_speed": 60, "ma_mode": 0, "project_run": true, "robot_error": false, "tool_pose": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.3562]}}
+{"t": 5.171, "source": "loop", "event": "stop_before_game", "error": "ProjectSpeedError: TMflow project speed is 60 %, the waits are made for 100 % (robot.project_speed_pct). Press + / - on the robot stick until TMflow shows 100 %, then start again."}
+{"t": 5.172, "event": "attention_wait", "seq": 2, "kind": "stop", "boxes": [], "question": "STOP before the game started: TMflow project speed is 60 %, the waits are made for 100 % (robot.project_speed_pct). Press + / - on the robot stick until TMflow shows 100 %, then start again.", "stop": true, "crops": {}, "quads": {}, "source": "attention", "program": "app.main"}
+{"t": 5.172, "event": "attention_clap", "seq": 2, "result": "no clap", "reason": "the last motion is not confirmed finished (or failed)", "source": "attention", "program": "app.main"}
+{"t": 11.154, "event": "attention_answered", "seq": 2, "seconds": 6.0, "source": "attention", "program": "app.main"}

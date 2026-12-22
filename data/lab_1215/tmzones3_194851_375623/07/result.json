@@ -1,0 +1,122 @@
+{
+  "result": null,
+  "description": "座位判斷: on a seat boundary",
+  "frames": [
+    {
+      "status": "9m",
+      "regions": 1,
+      "lost_px": 52,
+      "tile": "9m",
+      "score": 0.945,
+      "margin": 0.161,
+      "runner_up": "6m",
+      "accepted": true,
+      "center": [
+        1241.1,
+        911.4
+      ],
+      "quad": [
+        [
+          1208.0,
+          836.0
+        ],
+        [
+          1303.0,
+          857.0
+        ],
+        [
+          1276.0,
+          987.0
+        ],
+        [
+          1180.0,
+          967.0
+        ]
+      ],
+      "zh": "九萬",
+      "runner_zh": "六萬",
+      "numeral": "9m",
+      "numeral_margin": 0.311,
+      "reason": "best 9m score 0.945 margin 0.161"
+    },
+    {
+      "status": "9m",
+      "regions": 1,
+      "lost_px": 53,
+      "tile": "9m",
+      "score": 0.954,
+      "margin": 0.172,
+      "runner_up": "6m",
+      "accepted": true,
+      "center": [
+        1241.1,
+        911.4
+      ],
+      "quad": [
+        [
+          1207.0,
+          836.0
+        ],
+        [
+          1304.0,
+          858.0
+        ],
+        [
+          1276.0,
+          987.0
+        ],
+        [
+          1179.0,
+          964.0
+        ]
+      ],
+      "zh": "九萬",
+      "runner_zh": "六萬",
+      "numeral": "9m",
+      "numeral_margin": 0.316,
+      "reason": "best 9m score 0.954 margin 0.172"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_05b.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_07a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_07b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmzones3.2",
+  "calib_id": "1207_single_acc1215",
+  "wall_mm": 25.0,
+  "bias_px": [
+    -9.3,
+    -16.3
+  ],
+  "photo_pose": [
+    419.39,
+    179.79,
+    682.27,
+    -179.99,
+    0.0,
+    135.0
+  ],
+  "seats": {
+    "L": "上家",
+    "A": "對家",
+    "R": "下家"
+  },
+  "robot_xy": [
+    [
+      495.9,
+      261.6
+    ],
+    [
+      495.9,
+      261.8
+    ]
+  ],
+  "seat_check": [
+    "on a seat boundary",
+    "on a seat boundary"
+  ]
+}

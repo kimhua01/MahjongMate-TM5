@@ -1,0 +1,154 @@
+# MahjongMate-TM5
+
+A TM5-900 robot arm that plays one seat of Taiwanese 16-tile Mahjong against three people.
+
+Final project of Robotics (CSIE5047), National Taiwan University, Fall 2026, Team 14.
+
+- Demo video: https://youtu.be/BAPUYlrA4bo
+- Final report (IEEE format): [docs/reports/Team14_MahjongMate_Final_Report.pdf](docs/reports/Team14_MahjongMate_Final_Report.pdf)
+
+![The table: TM5-900 arm, webcam, the robot's hand row and the discard area](docs/images/setup.png)
+
+## What the robot does
+
+The robot keeps its 16 tiles standing in a row, with their faces turned away from the
+other players, as a person would. In every turn it reads its own hand, watches the
+other players' discards, decides, and moves its own tiles:
+
+- **discard**: picks a tile out of its row, carries it to the discard area and tilts it so that
+  it lands face up;
+- **claim**: chows (from the left seat only) or pongs a discard when the hand after the claim
+  is better than passing, and pushes the two matching tiles of its row face up;
+- **win**: recognizes a winning hand and pushes the whole row face up;
+- **flowers**: pushes a flower in its row face up;
+- **pass**: nods twice when it does not claim;
+- **ask for help**: claps the gripper, plays a sound and shows one short question on the
+  laptop when it cannot verify what it sees.
+
+People still draw tiles for the robot (they stand the drawn tile in the free slot of its
+row) and arrange its exposed melds.
+
+## How it works
+
+![See, decide, act](docs/images/system.png)
+
+**See.** Three vision modules:
+
+1. A fixed webcam faces the robot's hand row and reads every standing tile by normalized
+   cross-correlation template matching (34 tile faces plus flowers, three scales, also
+   rotated by 180°). A projective fit along the row maps each slot to its image position.
+   The number of standing tiles tells whose turn it is.
+2. The eye-in-hand camera of the arm takes a top view of the row. A one-image calibration
+   (radial distortion plus a similarity transform, fitted on a printed guide with 40 marks,
+   RMS 0.2 mm) turns the tile tops into slot positions in millimeters, with quality checks
+   on width, straightness, pitch and scale.
+3. From a photo pose above the discard area, the eye-in-hand camera finds each new discard by
+   shape, labels it by template matching, assigns it to a seat by its angle, and accepts
+   it only when two consecutive images agree.
+
+**Decide.** The policy uses the shanten number σ(H), the number of tile changes that the
+hand H needs to become ready, and the effective tiles ε(H), the unseen copies of every tile
+that would lower σ:
+
+```math
+\sigma(H) = 2n - \max_{D} \left[\, 2g + \min(t,\, n-g) + a \,\right]
+```
+
+```math
+\varepsilon(H) = \sum_{x:\; \sigma(H+x) < \sigma(H)} r(x), \qquad r(x) = 4 - c_H(x) - c_S(x)
+```
+
+D runs over the ways of splitting the concealed tiles into g melds, t partial melds and
+a ∈ {0, 1} pairs; n is the number of melds still needed; r(x) counts the copies of x that are
+neither in the hand nor among the tiles already seen. On its own turn the robot discards
+
+```math
+d^{\ast} = \arg\min_{d \in H} \left( \sigma(H-d),\; -\varepsilon(H-d),\; v(d) \right)
+```
+
+in lexicographic order, where the keep value v(d) makes honors go first, then terminals;
+the tile order breaks any remaining tie. It claims a discard with a chow or a pong only if
+the hand H′ after the claim and its best discard is strictly better than passing:
+
+```math
+\left( \sigma(H'),\, -\varepsilon(H') \right) \prec \left( \sigma(H),\, -\varepsilon(H) \right)
+```
+
+A win is declared at once. The report gives the decision trace of the scripted game
+(Table I) and the ranking behind one of its discards (Table II).
+
+**Act.** Four motion primitives built from TM `PTP` and `Line` commands sent through the
+TM ROS 2 driver: pick-and-tilt discard, push (the push height is chosen so that a tile tips
+over instead of sliding), nod, and clap. After each motion the program waits until the
+reported tool pose is within 0.5 mm and 0.5° of the target.
+
+## Results
+
+From the logs of 14 recorded games (see the report for details):
+
+- The test game follows a script for the three human players in which each type of claim
+  happens once and correct play wins, so the results measure perception, decisions and
+  motion rather than the win rate.
+- The robot won 11 of the 14 games; the team stopped the other three. In the ten scripted
+  wins it made exactly the scripted decisions, and every decision matched an offline
+  recomputation from the logged game state.
+- The webcam read all 96 starting tiles of the free starts correctly and accepted all 463
+  reads. All 65 tiles that the discard detector accepted had the correct label.
+- All 23 tiles discarded by the robot in the won games landed face up in its own area.
+- A won game took 313 s (median), of which about 85 s was arm motion.
+- In 1000 simulated one-player games, our policy was ready within 16 draws in 53.5% of the
+  games, against 33.1% for shanten alone and 0% for random discards.
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `app/` | main program and game loop (perceive, decide, act), questions to the players |
+| `mahjong/` | tiles, rules, shanten, discard and claim policy, scoring, policy simulation |
+| `vision/` | webcam hand reader, top-view row locator and calibration, discard detector |
+| `robot/` | TM5 driver node, motion primitives, arrival check, dry-run arm |
+| `common/` | configuration, per-session layout, screen log |
+| `config/` | all tunable values (`mahjongmate.json`) and the camera calibrations |
+| `tools/` | lab tools: session setup, calibration, pick test, live view, demo script |
+| `tests/` | unit and integration tests (simulated table, recorded images) |
+| `data/` | lab logs and results by date, demo game scripts |
+| `docs/` | reports, printed placement guides, figures |
+
+## Running it
+
+Python 3 with `numpy`, `opencv-python` and `pytest` (see `requirements.txt`).
+
+Without a robot:
+
+```bash
+python -m pytest                                   # the test suite
+python tools/demo_script.py                        # play the demo game on a simulated table (messages in Chinese)
+python -m mahjong.simulate --games 1000 --seed 1 --out /tmp/sim   # policy simulation
+```
+
+At the robot (this moves the arm): the lab PC needs ROS 2 with the TM driver (`tm_msgs`),
+the image node of the eye-in-hand camera and `usb_cam` running, plus the course's `send_script` package
+(not included here). `lab_env.sh` sets up a terminal. Then
+
+```bash
+python3 tools/session_setup.py columns --image data/lab_MMDD/webcam/row_17.png --pos1 left --click
+                                    # today's hand row and its webcam points
+python3 -m app.main --free          # play from any deal; type YES to start
+```
+
+`python3 -m app.main --help` lists the other options (a dry run from saved images, a
+prepared start state, typed discards as a backup).
+
+## Team
+
+| Member | Work |
+|---|---|
+| Kim Hua Pham | program development; on-site testing and debugging; after each lab session, revised the code from the results and planned the next session; final presentation, report and video edit |
+| Yun-Ya Shih | ran the program on the arm, calibration, collected images and data, debugging at the robot, video recording; progress presentation |
+| Jing-Siang Kang | ran the program on the arm, calibration, collected images and data, debugging at the robot, video recording; proposal presentation |
+
+We thank Prof. Li-Chen Fu and the teaching assistants of the course.
+
+## License
+
+[MIT](LICENSE)

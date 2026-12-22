@@ -1,0 +1,9 @@
+{
+  "name": "resume17",
+  "start": {
+    "row": "1m 1m 5m 6m 2p 3p 4p - 3s 4s - 5s - - - - 9s",
+    "melds": ["chow 3s 4s 5s", "pong C C C"],
+    "seen": ["S", "9p", "4m", "E", "N"],
+    "after_claim": true
+  }
+}

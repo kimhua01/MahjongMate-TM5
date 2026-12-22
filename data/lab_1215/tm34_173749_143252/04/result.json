@@ -1,0 +1,56 @@
+{
+  "result": null,
+  "description": "檢查畫面或辨識分數",
+  "frames": [
+    {
+      "status": "C",
+      "regions": 1,
+      "lost_px": 118,
+      "tile": "C",
+      "score": 0.884,
+      "margin": 0.215,
+      "runner_up": "W",
+      "accepted": true,
+      "center": [
+        1115.0,
+        495.9
+      ],
+      "quad": [
+        [
+          1163.0,
+          429.0
+        ],
+        [
+          1166.0,
+          561.0
+        ],
+        [
+          1069.0,
+          564.0
+        ],
+        [
+          1063.0,
+          433.0
+        ]
+      ],
+      "zh": "中",
+      "runner_zh": "西",
+      "reason": "best C score 0.884 margin 0.215"
+    },
+    {
+      "status": "CHECK",
+      "regions": 3,
+      "lost_px": 126,
+      "reason": "multiple changes"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_04a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_04b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tm34.1"
+}

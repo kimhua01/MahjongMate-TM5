@@ -1,0 +1,63 @@
+287 reads (187 from 12/02-12/03, 100 from 12/07); wrong reads: 0
+
+Pairs with a read below 0.10 (or wrong), most first:
+  2m/3m   12 reads < 0.10 (3 < 0.05 = question), lowest 0.009, positions [3, 15]
+  1m/2m    4 reads < 0.10 (0 < 0.05 = question), lowest 0.060, positions [2, 16]
+  6p/8p    2 reads < 0.10 (0 < 0.05 = question), lowest 0.088, positions [1]
+  4p/5p    1 reads < 0.10 (0 < 0.05 = question), lowest 0.063, positions [14]
+  4p/6p    1 reads < 0.10 (0 < 0.05 = question), lowest 0.078, positions [15]
+
+Per tile: reads, lowest margin, share below 0.10:
+  3m   12  0.009  100 %
+  2m   12  0.060   33 %
+  5p   12  0.063    8 %
+  6p   12  0.078    8 %
+  8p   12  0.088   17 %
+  7s    5  0.108    0 %
+  5s    5  0.141    0 %
+  5m   12  0.147    0 %
+  4m   12  0.152    0 %
+  1m   12  0.153    0 %
+  9p    5  0.153    0 %
+  4s    5  0.156    0 %
+  9m   12  0.175    0 %
+  6m   11  0.178    0 %
+  4p   12  0.182    0 %
+  6s    5  0.202    0 %
+  8m   12  0.209    0 %
+  7m   12  0.220    0 %
+  W     5  0.220    0 %
+  9s    5  0.231    0 %
+  1s    5  0.236    0 %
+  7p   12  0.254    0 %
+  2p   12  0.270    0 %
+  C     5  0.303    0 %
+  E     5  0.321    0 %
+  3s    5  0.333    0 %
+  S     5  0.337    0 %
+  F     5  0.384    0 %
+  1p   12  0.389    0 %
+  3p   11  0.397    0 %
+  N     5  0.405    0 %
+  P     5  0.426    0 %
+  8s    5  0.442    0 %
+  2s    5  0.455    0 %
+
+Per position: reads, share below 0.10:
+   1  17   12 %
+   2  17    6 %
+   3  17    6 %
+   4  17    0 %
+   5  17    0 %
+   6  16    0 %
+   7  17    0 %
+   8  17    0 %
+   9  17    0 %
+  10  17    0 %
+  11  17    0 %
+  12  16    0 %
+  13  17    0 %
+  14  17    6 %
+  15  17   71 %
+  16  17   18 %
+  17  17    0 %

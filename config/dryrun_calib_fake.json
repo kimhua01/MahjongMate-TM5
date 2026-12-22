@@ -1,0 +1,10 @@
+{
+  "_comment": "FAKE calibration for dry runs and tests only (synthetic 900 x 900 TM images): X = 230 + 0.6 u, Y = 510 - 0.6 v. HW3 pixel_to_robot.json format. Never use at the robot.",
+  "H": [
+    [0.6, 0.0, 230.0],
+    [0.0, -0.6, 510.0],
+    [0.0, 0.0, 1.0]
+  ],
+  "n_points": 0,
+  "rms_mm": null
+}

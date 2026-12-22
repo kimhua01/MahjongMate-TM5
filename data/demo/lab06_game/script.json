@@ -1,0 +1,16 @@
+{
+ "_comment": "Lab 12/14, Target test: the 6 test scenarios in one prepared game (discard, pass, chow cancelled by pong, chow, pong, win on a discard). Run: python3 tools/demo_script.py --script data/demo/lab06_game/script.json",
+ "name": "lab06_game",
+ "hand": ["1m", "1m", "5m", "6m", "2p", "3p", "4p", "3s", "3s", "4s", "5s", "5s", "S", "N", "C", "C"],
+ "turns": [
+  {"do": "draw", "tile": "9s", "expect": ["discard"]},
+  {"do": "discard", "seat": "A", "tile": "9p", "expect": ["nod"]},
+  {"do": "discard", "seat": "L", "tile": "4m", "cancel": true, "expect": []},
+  {"do": "discard", "seat": "A", "tile": "E", "expect": ["nod"]},
+  {"do": "discard", "seat": "L", "tile": "4s", "expect": ["chow", "discard"], "allow_pong": true},
+  {"do": "discard", "seat": "A", "tile": "C", "expect": ["pong", "discard"]},
+  {"do": "discard", "seat": "R", "tile": "7m", "expect": ["reveal"]}
+ ],
+ "robot_discards": ["S", "N", "9s"],
+ "person_s": {"_comment": "estimates, not measured", "discard": 8, "replace": 8, "clear": 8, "draw": 8}
+}

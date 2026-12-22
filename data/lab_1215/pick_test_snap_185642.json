@@ -1,0 +1,15 @@
+{
+ "test": "snap",
+ "dry_run": false,
+ "argv": [
+  "snap",
+  "--name",
+  "photo_center_1215"
+ ],
+ "exit_code": 1,
+ "error": null,
+ "events": [],
+ "screen": [
+  "STOP: /home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/photo_center_1215.png exists; use another --name"
+ ]
+}

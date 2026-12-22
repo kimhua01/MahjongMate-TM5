@@ -1,0 +1,86 @@
+{
+  "_comment": "Custom five rounds, player actions supplied by the team.",
+  "name": "short_1221",
+  "needs": {
+    "center": "auto",
+    "claims": true,
+    "flowers": true,
+    "reveal_level": "tested"
+  },
+  "hand": [
+    "1m",
+    "1m",
+    "5m",
+    "6m",
+    "2p",
+    "3p",
+    "3f",
+    "3s",
+    "3s",
+    "4s",
+    "5s",
+    "5s",
+    "S",
+    "N",
+    "C",
+    "5f"
+  ],
+  "turns": [
+    {
+      "do": "flower",
+      "replace": [
+        "4p",
+        "C"
+      ],
+      "expect": [
+        "flower"
+      ]
+    },
+    {
+      "do": "discard",
+      "seat": "A",
+      "tile": "N",
+      "expect": [
+        "nod"
+      ]
+    },
+    {
+      "do": "discard",
+      "seat": "L",
+      "tile": "4m",
+      "expect": [
+        "chow",
+        "discard"
+      ],
+      "allow_pong": true
+    },
+    {
+      "do": "discard",
+      "seat": "R",
+      "tile": "C",
+      "expect": [
+        "pong",
+        "discard"
+      ]
+    },
+    {
+      "do": "discard",
+      "seat": "R",
+      "tile": "4s",
+      "expect": [
+        "reveal"
+      ]
+    }
+  ],
+  "robot_discards": [
+    "S",
+    "N"
+  ],
+  "person_s": {
+    "_comment": "estimates, not measured",
+    "discard": 8,
+    "replace": 8,
+    "clear": 8,
+    "draw": 8
+  }
+}

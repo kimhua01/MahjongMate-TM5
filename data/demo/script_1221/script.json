@@ -1,0 +1,19 @@
+{
+ "_comment": "Demo of 12/21 (planned 12/11). Robot = West, dealer = across (East), left = South, right = North. Run: python3 tools/demo_script.py. The robot's own discards are NOT written here: they come from the policy; `robot_discards` is what it must choose (checked).",
+ "name": "script_1221",
+ "needs": {"center": "auto", "claims": true, "flowers": true, "reveal_level": "tested"},
+ "hand": ["1m", "1m", "5m", "6m", "2p", "3p", "3f", "3s", "3s", "4s", "5s", "5s", "S", "N", "C", "5f"],
+ "turns": [
+  {"do": "flower", "replace": ["4p", "C"], "expect": ["flower"]},
+  {"do": "discard", "seat": "A", "tile": "4s", "expect": ["nod"]},
+  {"do": "discard", "seat": "L", "tile": "4s", "expect": ["chow", "discard"]},
+  {"do": "discard", "seat": "R", "tile": "9p", "expect": ["nod"]},
+  {"do": "discard", "seat": "A", "tile": "C", "expect": ["pong", "discard"]},
+  {"do": "discard", "seat": "R", "tile": "1s", "expect": ["nod"]},
+  {"do": "discard", "seat": "A", "tile": "9m", "expect": ["nod"]},
+  {"do": "discard", "seat": "L", "tile": "8p", "expect": ["nod"]},
+  {"do": "draw", "tile": "7m", "expect": ["reveal"]}
+ ],
+ "robot_discards": ["S", "N"],
+ "person_s": {"_comment": "estimates, not measured", "discard": 8, "replace": 8, "clear": 8, "draw": 8}
+}

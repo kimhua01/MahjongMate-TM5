@@ -1,0 +1,27 @@
+{
+  "result": null,
+  "description": "檢查畫面或辨識分數",
+  "frames": [
+    {
+      "status": "CHECK",
+      "regions": 1,
+      "lost_px": 6178,
+      "reason": "scene moved"
+    },
+    {
+      "status": "CHECK",
+      "regions": 1,
+      "lost_px": 6208,
+      "reason": "scene moved"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmseat_175133_843881_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmseat_175133_843881_06a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmseat_175133_843881_06b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmseat.1"
+}

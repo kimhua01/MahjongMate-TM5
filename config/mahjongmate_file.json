@@ -1,0 +1,7 @@
+{
+  "_comment": "Lab 12/14 (teammates): TM camera images from HW3 image_sub's latest.png instead of the techman_image topic (the topic gave 0 images on 12/14; cause unknown). Since 12/15 config/mahjongmate.json itself uses source file, so this overlay changes nothing; it is kept so the 12/14 command lines still work.",
+  "_base": "mahjongmate.json",
+  "values": {
+    "vision.center_camera.source": "file"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "test": "snap",
+ "name": "tm34_173749_143252_base",
+ "out": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png",
+ "events": [
+  {
+   "t": 2.618,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.662,
+   "event": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 3.792,
+   "event": "image",
+   "path": "/home/robot/workspace2/team14_ws/hw3_data/latest.png",
+   "after_s": 0.94
+  }
+ ],
+ "screen": [
+  "[  2.618 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.662 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  3.792 s] image {\"path\": \"/home/robot/workspace2/team14_ws/hw3_data/latest.png\", \"after_s\": 0.94}",
+  "saved /home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png  (image after 0.94 s)"
+ ]
+}

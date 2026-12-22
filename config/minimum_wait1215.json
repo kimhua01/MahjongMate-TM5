@@ -1,0 +1,584 @@
+{
+  "_comment": "All tunable values. null = TBD (not measured yet); the program stops if it needs a null value. Units: mm, deg, s. Robot base frame.",
+  "robot": {
+    "_comment": "Speeds and waits start from the HW3 values. table_z = TCP Z when the closed fingertips just touch the table (lab 11/23). workspace_xy = the 4 workspace corners jogged at Z 210 on 11/26 (corner 2 = 'hard'); every target must lie inside this polygon. min_z 117.2 = table_z + 10 and safe_z 210 = the height of the 11/26 corner jog: set 11/30. finger_length_mm = how far the fingertips stick out below the gripper body: 32.0 (lab 12/02, pick_test.py set). finger_thickness_mm 9.0 (lab 12/02): not used by the grip with grip_axis \"faces\"; it sets the free space beside the row. tool_rx_ry [180, 0] (12/01; physically the same as [-180, 0]): the tilt Line to the release RX 178.49 then changes RX by 1.5 deg, not by 358.5, even if TM interpolates Euler angles. wait_mode: \"fixed\" or \"tag\" (only after the QueueTag test passes). discard_mode: \"pick\" (pick-and-tilt) or \"push\" (fallback).",
+    "dry_run_only": false,
+    "photo_pose": [
+      419.39,
+      179.79,
+      682.27,
+      -179.99,
+      0.0,
+      135.0
+    ],
+    "tool_rx_ry": [
+      180.0,
+      0.0
+    ],
+    "push_rz": 43.53,
+    "finger_width_mm": 18.0,
+    "finger_thickness_mm": 9.0,
+    "finger_length_mm": 32.0,
+    "gripper_max_open_mm": 31.26,
+    "_comment_1211": "12/11: wait_mode arrive (robot/arm.py): send a whole group, then wait until FeedbackState.tool_pose is within arrive_pos_mm / arrive_deg of the target in arrive_messages new messages in a row; timeout = tag_timeout_factor x expected time + tag_timeout_margin_s. near_speed_mm_s = Lines near the tiles (last pick.near_mm into the grip, lift until pick.clearance_mm above the neighbours). blend_mm / ptp_blend_pct = corners without a stop (Line radius mm / PTP %). The speeds here are speed step S1; raise them at the robot with tools/pick_test.py speed 2, 3. photo_pose = the value used 12/02-12/10.",
+    "speed_pct": 30,
+    "line_speed_mm_s": 80,
+    "push_speed_mm_s": 30,
+    "near_speed_mm_s": 40,
+    "blend_mm": 0,
+    "ptp_blend_pct": 0,
+    "acc_ms": 200,
+    "t_ptp_s": 3.0,
+    "t_settle_s": 0.5,
+    "t_grip_s": 0.7,
+    "t_photo_s": 2.0,
+    "grip_close": 1.0,
+    "grip_open": 0.0,
+    "wait_mode": "arrive",
+    "arrive_pos_mm": 0.5,
+    "arrive_deg": 0.5,
+    "arrive_messages": 3,
+    "tag_timeout_factor": 2.0,
+    "tag_timeout_margin_s": 5.0,
+    "workspace_xy": [
+      [
+        -100.26,
+        280.0
+      ],
+      [
+        400.26,
+        780.0
+      ],
+      [
+        730.26,
+        300.0
+      ],
+      [
+        430.26,
+        0.0
+      ]
+    ],
+    "min_z": 117.2,
+    "max_z": 800.0,
+    "table_z": 107.2,
+    "safe_z": 210.0,
+    "_comment_row_reach": "row_reach_mm (12/08): [min, max] distance from the base (X, Y = 0) allowed for every hand-row position, checked before anything moves (session_setup and robot/actions.py). max 820: box 1 (818.3 mm) picked at grip Z 122.2 (12/03). min 340: PROPOSED, not measured: box 17 (282.3 mm) stopped at Z 123.6-124.4 (12/07); nothing is known between 282 and 358 mm; lab B tests the near end.",
+    "row_reach_mm": [
+      340.0,
+      820.0
+    ],
+    "discard_mode": "pick",
+    "_comment_project_speed": "12/08 (teammates): the TMflow PROJECT SPEED (+ / - on the robot stick, 5 % per press; manual mode starts at 5 %) scales the commanded speeds; 12/07 ran at 40 % (step 4) and 60 % (from step 5b). project_speed_pct = the project speed our fixed waits are made for; app.main and tools/pick_test.py move / pick / push / reveal read tm_msgs FeedbackState.project_speed on feedback_topic (tmr_ros2: feedback_states) at start, log it, and STOP if it is a different 1..100 value; not reported within feedback_wait_s -> warning only (robot/feedback.py). 100: set 12/11 (before: 60).",
+    "project_speed_pct": 100,
+    "feedback_topic": "feedback_states",
+    "feedback_wait_s": 2.0,
+    "_comment_stall": "12/15 (after the 12/14 error 00000009): while the program waits for the arm, no new FeedbackState for feedback_stall_s, robot_error true or project_run false = the controller stopped or the driver lost it: the program stops at once (not after the timeout), does not touch the gripper and prints the recovery steps. 1.0 s: not measured (set 12/15; the driver publishes about 65 messages per second, 12/14 logs).",
+    "feedback_stall_s": 1.0
+  },
+  "layout": {
+    "_comment": "Hand row: 17 positions 1..17 on a straight line from tile 1 to tile 17. tile1_xy / tile17_xy are NOT here: they are taught every session into config/session_layout.json (tools/session_setup.py) because the tiles are packed away after each session. 11/26 values (one session only): tile 1 (455.26, 665.00), tile 17 (50.26, 260.00), pitch 35.80. center_* = the center discard area (11/26). method_b_tile1_xy / method_b_tile17_xy (12/04): the fixed row of guide method B (= the 12/02 teach, 572.7 mm); tools/session_setup.py writes today's session_layout.json from them (auto, or inside columns), so the teammates do not type them. Named method_b_* on purpose: layout.tile1_xy would be used by robot/actions.py without the today check.",
+    "n_positions": 17,
+    "_comment_touching": "12/08 00:52: the 17 tiles stand touching, like real players (Prof. Fu). pitch_mm = measured tile width (row_length_mm 420 / 17 = 24.71, lab 12/07); tools/session_setup.py refuses a row whose tile 1 -> tile 17 distance is not 16 x pitch_mm (+-5 mm). touching true: offsets checked but not applied, pick.grip_axis faces only (robot/actions.py). method_b_tile1_xy / tile17_xy below (12/08, temporary until the _comment_row_ab row): the 12/07 touching row, 9m on box 9 of the spaced guide (252.83, 478.28), +-8 x 24.71 mm along the old row direction. The spaced row before (12/04 - 12/07): tile 1 (457.65, 678.37), tile 17 (48.02, 278.20), pitch 35.79.",
+    "pitch_mm": 24.7,
+    "touching": true,
+    "source": "camera",
+    "meld_area": "touching",
+    "meld_line_max": {
+      "touching": 5,
+      "gap": 4
+    },
+    "_comment_meld_line_max": "Layout since 12/16: one meld (3 tiles) per line, the next meld in the next line on the table-centre side, flowers in their own line, about 1 cm beyond slot 17; this number is only the upper limit of one line. 12/11: most flat tiles in one line beyond tile 17 (by meld_area); more tiles continue in a second line right beside it, on the table-centre side. Measured on the seats.jpg photo (about +-15 mm): the aluminium plate under the robot base starts about 184 mm beyond the centre of tile 17; 8 tiles in line would lie beside the plate, 5 end at 136 mm (tiles 24.7 mm).",
+    "_comment_meld_area": "12/11: the claimed tiles + 2 pushed tiles (and the robot's flowers) lie flat beyond tile 17 on the base side: \"touching\" tile 17 or \"gap\" (3 cm). To be decided after the 12/14 camera test; until then touching, the careful value (tile 17 is gripped without the shift toward that side).",
+    "_comment_source": "layout.source: camera = TM top-view positions when the gate in vision.top._comment_gate passes, else the coordinates by itself (the program says why); coordinates = always the method-B row.",
+    "_comment_row_ab": "12/08 (16 x 24.7 mm, keep the row centred on box 9 unless the reach check says otherwise): tile 1 / tile 17 = old box 9 (252.835, 478.285) -/+ 8 x 24.7 mm along the old row direction (-135.67 deg). Distances from the base: tile 17 (near) 358.0 mm, tile 1 (far) 731.6 mm. Reach check (robot.row_reach_mm 340..820): near end 76 mm farther out than box 17 (282 mm, where the arm stopped at Z 123.6-124.4, reach limit near the base, teammates 12/08); far end 87 mm inside box 1 (818 mm, picked at grip Z 122.2 on 12/03). Centring between the two known limits would give 363 / 737 mm, only 5 mm different, so box 9 stays the centre (same guide line, same top-view pose).",
+    "method_b_tile1_xy": [
+      394.18,
+      616.37
+    ],
+    "method_b_tile17_xy": [
+      111.49,
+      340.2
+    ],
+    "center_xy": [
+      490.26,
+      250.0
+    ],
+    "center_corners_xy": [
+      [
+        510.26,
+        500.0
+      ],
+      [
+        240.26,
+        230.0
+      ],
+      [
+        470.26,
+        0.0
+      ],
+      [
+        740.26,
+        270.0
+      ]
+    ],
+    "center_zones": {
+      "_comment": "4 triangles of the center area, split along its diagonals (11/30; seats confirmed by the teammates 11/30, top-down photo data/lab_1126/photos/seats.jpg: robot = right side of the photo, 下家 = top, 對家 = left, 上家 = bottom, play counter-clockwise). Each zone is named by the direction (deg, robot frame) from the center (490.26, 250) to its outer edge; out_135 faces the hand row.",
+      "out_135": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          510.26,
+          500.0
+        ],
+        [
+          240.26,
+          230.0
+        ]
+      ],
+      "out_315": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          470.26,
+          0.0
+        ],
+        [
+          740.26,
+          270.0
+        ]
+      ],
+      "out_045": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          510.26,
+          500.0
+        ],
+        [
+          740.26,
+          270.0
+        ]
+      ],
+      "out_225": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          240.26,
+          230.0
+        ],
+        [
+          470.26,
+          0.0
+        ]
+      ]
+    },
+    "zone_seats": {
+      "_comment": "zone -> seat (left = 上家, across = 對家, right = 下家). Play goes counter-clockwise; 上家 is on the robot's left. Change one line here if the teammates answer differently.",
+      "out_135": "robot",
+      "out_315": "across",
+      "out_045": "left",
+      "out_225": "right"
+    }
+  },
+  "push": {
+    "_comment_1208": "12/08: direction_deg 314.33 = start on the face side, push away from the webcam, the tile falls face-up (12/07 lab A files; the 134.33 of the lab procedure was the wrong side). robot.push_rz 43.53 = pick.grip_rz 133.53 - 90 (12/07: gripper turned 90 deg for the push): of the two choices (43.53, 223.53) RZ 45 was already used on 12/07 (top view above box 9, move_202532, no cable or limit problem); 223.53 never tried. robot/actions.py checks push_rz = grip_rz or grip_rz +- 90 and the fingertip size along the row (turned: 2 x finger_thickness 9 = 18 mm < tile 24.7). The teammates lab_values.json (12/07) still holds robot.push_rz 133.53, which overrides this: the lab procedure sets 43.53 (pick_test.py set robot.push_rz 43.53) and checks it statically before the first push.",
+    "_comment": "Pushes for chow / pong / reveal (and discard_mode \"push\"). direction_deg = push direction (about 90 deg to the row). height_mm = contact height above table_z: 24.8 = Z 132 tipped 5/5 on 11/26 (Z 128 slid 5/5). max_offset_mm: a webcam left-right offset larger than this stops with CHECK. low_path (12/04): true = between tiles the fingertip moves sideways at the push height along the approach line (approach_mm behind the standing tiles), false = up to hover_z and down again (old path, 5 Lines per tile); the move back after each push is always at line_speed_mm_s (no contact). Set at the robot with tools/pick_test.py set push.low_path 0 / 1.",
+    "direction_deg": 314.33,
+    "_comment_1211": "height_mm 24.8 -> 27.8 = push Z 135.0 (12/11). approach 50, through 12, hover 30: the values of the lab B pushes (12/10).",
+    "height_mm": 27.8,
+    "approach_mm": 50.0,
+    "through_mm": 12.0,
+    "hover_clearance_mm": 30.0,
+    "low_path": true,
+    "max_offset_mm": 5.0,
+    "_comment_reveal": "12/16, reveal only, not chow / pong: level 0 = the 12/15 motion of game_221002 (approach_mm 50, stop before the contact, robot.push_speed_mm_s); level 1 / 2 = one Line through the tile at 60 / 80 mm/s from 30 mm, back 30 mm. One arrival wait per motion, no blends. Change with tools/pick_test.py reveal-level 0 / 1 / 2 / fail. Offline only.",
+    "reveal_level": 0,
+    "reveal_failures": 0,
+    "reveal_levels": [
+      {"push_speed_mm_s": 60, "approach_mm": 30.0},
+      {"push_speed_mm_s": 80, "approach_mm": 30.0}
+    ]
+  },
+  "pick": {
+    "_comment_1208": "12/07 22:05 / 12/08: grip_height_mm 15 -> 18 (grip Z 125.2 instead of 122.2; box 17 stopped at Z 123.6-124.4 on 12/07). The release check then needs release_z >= table_z + 18 cos(45.0) + 12.35 sin(45.0) = 128.66 (old 127.0 fails) -> release_z 129.0. Body gap 18 + 32 - 32.8 = 17.2 mm (>= 5). Lab B: picks at grip 18 and face-up releases at Z 129.",
+    "_comment": "Pick-and-tilt discard. grip_axis: \"sides\" (fingers in the gaps beside the tile) or \"faces\" (fingers in front of and behind the tile); faces first. grip_height_mm = TCP height above table_z when the fingers close: 15. body_clearance_mm: the gripper body stays this far above the tile tops (otherwise grip_height = tile height + 5 - finger length). release_spots_xy: 3 spots 40 mm apart through the robot zone centroid (413.6, 326.7), parallel to the row. release_z 127.0 = lowest value the release check accepts for grip height 15 (126.5), rounded up. Set 11/30: clearance_mm 5, carry_z 210 (= safe_z; the check needs >= 179.5), carry_margin_mm 10, min_tilt_margin_deg 5, t_tilt_s 4. grip_rz 133.53 read at the robot (lab 12/02, pick_test.py set). release_orientation 11/26 test at (490, 250, Z 120): 10/10 face-up, but the tile was put into the gripper by hand (face direction unknown). tilt_flip: false = release_orientation as written; true = the same tilt angle the other way (with RX 180 this is RY -> -RY), the tile falls onto its other side. Default false (11/30, changed from true): the teammates' release_orientation as written, tile top leans toward the hand row (135 deg), so a tile picked from the row (face toward the webcam) is held face toward the table, as in the 11/26 video (data/lab_1126/tilt_release_test.mp4: the tile lands on its bottom end, stands, then falls back onto its back = face-up, 10/10). true leans toward the center (315 deg). If the first real release from the row lands face-down: tools/pick_test.py set pick.tilt_flip 1.",
+    "grip_axis": "faces",
+    "grip_rz": 133.53,
+    "grip_height_mm": 18.0,
+    "clearance_mm": 5.0,
+    "body_clearance_mm": 5.0,
+    "carry_z": 210.0,
+    "carry_margin_mm": 10.0,
+    "wall_layers": 2,
+    "_comment_1211": "12/11: release tilt 36 deg (RY 35.97, same lean) instead of 45; release_z 175: the 5 lab B picks at 36 deg (a temporary config, not saved) opened at Z 168-182 because the arm had not arrived, how many landed face-up is not known; 175 is tried first with the arrival wait, step 5 on 12/14 counts; 129.1 (lowest allowed 129.02) is not tried on 12/14 (12/11). free_side_shift_mm: with exactly one free side the grip moves this far toward it. near_mm: last part of the descent at robot.near_speed_mm_s. release_vertical_mm: the last part above the spot stays vertical.",
+    "release_orientation": [
+      178.49,
+      35.97,
+      132.87
+    ],
+    "min_tilt_margin_deg": 5.0,
+    "t_tilt_s": 3.0,
+    "free_side_shift_mm": 3.0,
+    "near_mm": 15.0,
+    "release_vertical_mm": 30.0,
+    "tilt_flip": false,
+    "release_spots_xy": [
+      [
+        385.3,
+        298.4
+      ],
+      [
+        413.6,
+        326.7
+      ],
+      [
+        441.9,
+        355.0
+      ]
+    ],
+    "release_z": 130.0,
+    "_comment_face_offset": "face_offset_mm (teammates 12/14 20:44, robot/actions.py _pick_points): the grip points move this many mm across the row toward the tile faces (webcam). 0 = off. Never together with a passed 5-point accuracy test of 12/15 or later (robot/actions.py refuses it: both would move the grip toward the faces). release_z 130 = lab 12/14 (5 / 5 good at S1-S3; was 175).",
+    "face_offset_mm": 0.0
+  },
+  "nod": {
+    "_comment": "dz_mm 40: set 12/11 (not tested at the robot); photo pose Z 682 - 40 is far above safe_z.",
+    "dz_mm": 40.0,
+    "count": 2
+  },
+  "tiles": {
+    "width_mm": 24.7,
+    "height_mm": 32.8,
+    "thickness_mm": 19.3
+  },
+  "vision": {
+    "auto_center": {
+      "_comment": "--auto-center only. meld_zones (12/16): read the 2 tiles another seat lays down at its wall after it took a discard (vision/meld_zone.py). Offline only, not yet tested with real melds: keep false in games; use x and v.",
+      "meld_zones": false
+    },
+    "_comment": "Two cameras (11/29): the USB webcam reads ONLY the robot's hand (read it only while the arm is at the photo pose); the TM eye-in-hand camera at the photo pose reads ONLY the center area. Separate template sets. Zones: layout.center_zones. hand_camera.ivory_*: HSV limits for the tile faces (copied from the phone-photo prototype; check on the webcam image, tools/session_setup.py columns). hand_camera.min_size_frac 0.6 (set 12/01): a position counts as occupied when its largest ivory blob is >= 60 % of the expected tile width and height. templates_dir: one PNG per class, NN_<name>.png.",
+    "calib_file": null,
+    "refresh_s": null,
+    "hand_camera": {
+      "_comment": "source: \"ros\" = usb_cam node (ros-drivers/usb_cam), topic ros_topic, conversion as HW3 image_sub (11/30); \"opencv\" = cv2.VideoCapture on device_index (fallback; not while usb_cam runs). ros_timeout_s 5.0 set 11/30 (not measured). Reads (12/04): front face cut by geometry (session file webcam.face_geometry, from tools/session_setup.py columns); templates_dir = the 12/03 set (34, one per class); face_margin 0.14 = webcam's own inner-face margin (vision.match.face_margin stays for the TM camera): CHOSEN ON THE 12/03 IMAGES THEMSELVES (0.06 / 0.10 / 0.14 compared, data/results/lab_1203/sensitivity_1203.txt), must be checked on the next lab images; the templates are cut with the same value (the reader refuses a mismatch). read_border_px 10 = template shift search in output px (about 1 px per image px, about +-3 mm along the row). min_margin 0.05 (12/05) = best minus second-best score needed to accept a webcam read: CHOSEN ON THE 12/03 IMAGES (+ 12/02 for the cross-session test), check on the next lab images. Largest margin of a wrong read 0.039 (6 wrong reads at face_margin 0.06 / 0.10); at 0.14 / 10: 0 wrong of 187 reads, 184 of 187 correct reads kept (data/results/lab_1203/min_margin_1203.txt). A rejected read is retried / asked, never acted on. vision.match.min_margin stays TBD for the TM camera.",
+      "source": "ros",
+      "ros_topic": "image_raw",
+      "ros_timeout_s": 5.0,
+      "device_index": null,
+      "width": 1920,
+      "height": 1080,
+      "fourcc": "MJPG",
+      "templates_dir": "vision/templates/webcam_1203",
+      "flower_templates_dir": "vision/templates/webcam_flowers_1214",
+      "_comment_flower": "The 8 flowers cut from data/lab_1214/webcam/flowers_up.png (copied 12/16). Read only when game.flowers_enabled is true (a scenario file turns it on). flower_min_score 0.75: below it a flower is no candidate. All 12/14 + 12/15 webcam images: flat tiles seen through an empty slot <= 0.56 as a flower, the 8 real flowers turned by 180 deg 0.93-0.97; 2037 reads of standing normal tiles: 0 flowers.",
+      "flower_min_score": 0.75,
+      "face_margin": 0.14,
+      "read_border_px": 10,
+      "min_margin": 0.05,
+      "ivory_s_max": 70,
+      "ivory_v_min": 140,
+      "min_size_frac": 0.6,
+      "occ_rel_v_min": 0.7,
+      "occ_rel_v_max": 1.25,
+      "occ_rel_s_min": 0.35,
+      "occ_rel_s_max": 2.8,
+      "occ_min_face_frac": 0.3,
+      "occ_min_group": 2,
+      "_comment_top": "occ_min_top_frac (12/15, game_203228): a standing tile must also have >= this share of tile-coloured pixels in the upper band of its face (8-38 % of the face height); a tile lying flat is only 19.3 of 32.8 mm high, so that band is empty. 12/14, 12/10, 12/07 webcam images: flat tiles 0.00-0.02, standing tiles 0.20-1.00. 0.10 chosen 12/15.",
+      "occ_min_top_frac": 0.1,
+      "_comment_rim": "occ_new_min_rim (12/16, game_105028: a flat tile seen through the empty slot 14 was read as a new 1m): a tile in a slot the game knows as empty counts only when at least this share of the bottom rim of its face (84-100 % of the face height) is tile-coloured. 12/15 webcam images: flat tiles 0.00, standing tiles >= 0.26 (12/14: >= 0.22). Offline only.",
+      "occ_new_min_rim": 0.12,
+      "neighbour_min_ncc": 0.9,
+      "neighbour_search_px": 6,
+      "_comment_neighbour": "12/08: after a pick the faces of the picked box's neighbours in the next webcam snapshot are compared with the snapshot before (vision/neighbour_check.py, NCC, search +- neighbour_search_px). Below neighbour_min_ncc = the neighbour moved: stop, save the images, ask the teammate, suggest the accuracy test again. 0.9 estimated from the 12/07 images only (same row 0.98-1.00; changed slot <= 0; 15 px shift 0.38)."
+    },
+    "center_camera": {
+      "_comment": "TM camera at the photo pose (vision/center_camera.py, center_area.py). source (12/01): \"topic\" = our node subscribes to ros_topic (HW3 image_sub's topic, from tm_image image_talker, left arm); \"file\" = HW3 image_sub writes image_file (latest.png, path as in tools/pick_test.py snap), the first version newer than the request is used. ros_timeout_s 15 = HW3 take_photo timeout (both sources). ivory_*: copied from the hand camera (check on TM images). cloth_v_max: pixels brighter than this are not cloth (TBD from the empty-center TM image). calib_file (vision.calib_file): pixel -> robot XY homography, HW3 pixel_to_robot.json format, fitted at the face-up tile-top height. Not measured (set 12/01): min_tile_frac 0.5 (a blob counts if >= half a tile), spot_radius_mm 15 and spot_taken_frac 0.1 (a release spot is taken when >= 10 % of a 15 mm disc is not cloth). enabled false (12/04, Minimum): no TM camera at all (no Vision_DoJob, no calibration or center templates needed); the zones count 0 and the discard is always released at spot 1 (pick.release_spots_xy[0]), which a teammate keeps clear.",
+      "enabled": false,
+      "templates_dir": null,
+      "source": "file",
+      "ros_topic": "techman_image",
+      "image_file": "~/workspace2/team14_ws/hw3_data/latest.png",
+      "ros_timeout_s": 15.0,
+      "ivory_s_max": 70,
+      "ivory_v_min": 140,
+      "cloth_v_max": null,
+      "min_tile_frac": 0.5,
+      "spot_radius_mm": 15.0,
+      "spot_taken_frac": 0.1
+    },
+    "match": {
+      "_comment": "Tile read by template matching (vision/tile_reader.py), both cameras. face_* / border / scales as in the prototype (vision_proto). min_margin = best minus second-best score needed to accept a TM-camera read: TBD from the TM lab images (prototype margins went down to 0.001); the webcam has its own vision.hand_camera.min_margin (12/05).",
+      "face_size_px": [
+        60,
+        80
+      ],
+      "face_margin": 0.06,
+      "border_px": 4,
+      "scales": [
+        0.9,
+        1.0,
+        1.1
+      ],
+      "min_margin": null
+    },
+    "top": {
+      "_comment": "TM-camera top view of the touching row (vision/top_calib.py, tools/top_calib.py). pose = the fixed top pose above box 9 (12/07 move_202532: all 17 tiles in view at RZ 45). Calibration (once, lab B): the empty guide A snapped at pose and dz_mm higher (pure vertical Line) -> nadir + camera height Zc + lens term k1, written to calib_file. prior = the 12/07 fit of top_touch_45.png (old spaced guide, method-B row old_row) used only as the start for the first fit (moved to today's guide by method B). min_contrast = grey levels a guide line must be darker than its surroundings. recheck_max_mm: per session an empty-guide snap at pose must match the calibration within this (else coordinates). Not measured (set 12/08): recheck_max_mm 1.5, fit_max_rms_mm 0.6 (12/07 fit 0.20), max_width_sd_mm 0.5 (12/07 0.13), max_diff_to_coordinates_mm 5.0 (a whole row more than 5 mm from the guide is a placement mistake: CHECK).",
+      "pose": [
+        252.83,
+        478.28,
+        682.27,
+        -179.99,
+        0.0,
+        45.0
+      ],
+      "dz_mm": 50.0,
+      "calib_file": "config/top_calib.json",
+      "prior": {
+        "k1": 0.016051,
+        "a": 0.2425664,
+        "b": -0.0017691,
+        "tx": -23.95,
+        "ty": -334.891,
+        "size": [
+          2592,
+          1944
+        ],
+        "zc_mm": 700.0,
+        "old_row": [
+          [
+            457.65,
+            678.37
+          ],
+          [
+            48.02,
+            278.2
+          ]
+        ]
+      },
+      "min_contrast": 12.0,
+      "fit_max_rms_mm": 0.6,
+      "recheck_max_mm": 1.5,
+      "max_width_sd_mm": 0.5,
+      "max_diff_to_coordinates_mm": 5.0,
+      "_comment_gate": "Camera / coordinates switch (12/08): with layout.source camera the program uses the camera positions only if (1) accuracy_file says the lab B accuracy test passed (every accuracy_positions tile within accuracy_along_mm along the row and accuracy_across_mm across) with the calibration in calib_file, (2) check_file is from today and passed (empty-guide snap: exposure + crosses vs the calibration), (3) positions_file is from today without problems (16 seams, widths, distance to the coordinates, exposure) for today's guide row; otherwise it uses the coordinates by itself and prints why. exposure_max_saturated 0.01 / exposure_min_p99 120 set 12/08 from 12/03 (over-exposed: 13-93 % white pixels) and 12/07 (good: 0 %, p99 200). accuracy_positions [1, 5, 9, 13, 17] proposed (both ends + 3 inside).",
+      "check_file": "config/top_check.json",
+      "positions_file": "config/top_positions.json",
+      "accuracy_file": "config/top_accuracy.json",
+      "accuracy_along_mm": 3.4,
+      "accuracy_across_mm": 6.0,
+      "accuracy_positions": [
+        1,
+        5,
+        9,
+        13,
+        17
+      ],
+      "exposure_max_saturated": 0.01,
+      "exposure_min_p99": 120.0,
+      "free": {
+        "_comment": "Guide-free main mode (12/08): no paper on the table; the 17 touching tiles are found in ONE image at vision.top.pose with the STORED calibration vision.top.calib_file (vision/row_locate.py, app/row_camera.py, tools/row_cam.py). All numbers not measured (set 12/08); chosen values: row_length_tol_mm 3 (row length 420 +- 3), max_row_angle_deg 10, max_from_tested_mm 50 (proposed), scale_max 0.03 (+-3 %), looks 3 (3 looks, = ui.ask_after_checks). row_max_saturated: share of tile-top pixels >= 250 (12/07: 0; 12/03 tiles white) -> stop, offer the guide; row_min_contrast / row_min_p95: below -> 'mild', contrast stretch for the seam finder only. scale_deadband 0.0015: smaller scale errors are not corrected (0.6 mm over the row). 12/09 (approved: width sd 0.5, line 3 mm, scale max 3 %): scale_deadband applies only until the accuracy test has passed; after it the scale is FIXED by the test: no per-look correction while the raw pitch is within loose_row_error (1 %); LONGER than that the program prints 請把牌推緊 and looks again (one of the 3 looks), and only if the pitch is still off it corrects the scale (<= scale_max) and logs a camera change (small gaps between the tiles and a camera scale change look the same); SHORTER than that cannot come from gaps: corrected at once (<= scale_max) and logged as a camera change, no question (12/09). With the fixed scale and no correction the 1 % rule replaces the row-length check (1 % = 4.2 mm > row_length_tol_mm). max_line_dev_mm 3: a tile farther from the smooth curve through the row (12/11; before, a straight line); max_row_bow_mm 5 (set 12/11): how far that curve may leave the straight line (12/10 rows: 1.1..2.1). 'place' (12/09 15:52, one rule before AND after the accuracy test): OK when all 17 tiles are found, every slot inside robot.row_reach_mm and the TM view (tile top >= view_margin_px from the image border; PROPOSED 20 px = 4.9 mm), the row within max_row_angle_deg of the reference line and every slot within max_from_tested_mm of the reference row (before the test: guide A tile 1 - tile 17; after it: the tested tiles); moves printed in tile widths (layout.pitch_mm), mm only in the log. The old placement_along_mm / placement_across_mm / placement_deg (20 / 15 mm / 5 deg) are removed: no code used them elsewhere. accuracy_*: the lab B accuracy test: fit tiles 1 9 17, test tiles 5 13 (not in the fit), retest tiles 3 15 after a refit with all 5; hover Z 145; a scale term only if the offset-only fit leaves > 1 mm and the scale removes > 50 % of the rms.",
+        "row_max_saturated": 0.05,
+        "row_min_contrast": 40.0,
+        "row_min_p95": 120.0,
+        "max_width_sd_mm": 0.5,
+        "max_line_dev_mm": 3.0,
+        "max_row_bow_mm": 5.0,
+        "row_length_tol_mm": 3.0,
+        "max_row_angle_deg": 10.0,
+        "max_from_tested_mm": 50.0,
+        "scale_deadband": 0.0015,
+        "scale_max": 0.03,
+        "scale_min_seams": 8,
+        "loose_row_error": 0.01,
+        "looks": 3,
+        "_comment_still": "12/16, the game only: a crooked or loose tile is waited for without Enter: hands seen at the row, then no change on the tile faces for still_s seconds -> the TM camera looks again. still_max_frac = largest changed share of one tile face between two webcam frames that still counts as no motion (12/15: hands 0.047-0.94, nobody 0.000-0.039). relook_after_s: look again even when nobody came. Offline only.",
+        "still_s": 2.0,
+        "still_max_frac": 0.045,
+        "relook_after_s": 20.0,
+        "view_margin_px": 20,
+        "accuracy_fit_tiles": [
+          1,
+          9,
+          17
+        ],
+        "accuracy_test_tiles": [
+          5,
+          13
+        ],
+        "accuracy_retest_tiles": [
+          3,
+          15
+        ],
+        "accuracy_hover_z": 145.0,
+        "accuracy_scale_min_resid_mm": 1.0,
+        "accuracy_scale_min_gain": 0.5,
+        "image_dir": "camera",
+        "save_looks_max": 40
+      }
+    },
+    "row_top": {
+      "_comment": "Part C feasibility (tools/partc_feasibility.py, vision/row_top.py): tile tops in top-down TM images by their green back layer. Not measured (set 12/01): OpenCV hue 35..90 (0..180 scale), S >= 60, V >= 40, a position counts as occupied if >= 0.2 of a tile top (24.7 x 19.3 mm) is green; clip_margin_mm 1.0 = margin around the expected top face for the clip window. Check on the lab row_top images.",
+      "green_h_range": [
+        35,
+        90
+      ],
+      "green_s_min": 60,
+      "green_v_min": 40,
+      "min_blob_frac": 0.2,
+      "clip_margin_mm": 1.0
+    }
+  },
+  "perception": {
+    "_comment": "Two-image agreement (vision/perception.py). Not measured (set 12/01): agree_offset_mm 1.0 (two webcam offsets of a tile may differ by this much), max_images 4 per step.",
+    "agree_offset_mm": 1.0,
+    "max_images": 4
+  },
+  "vision_proto": {
+    "_comment": "Prototype on the phone photo data/photos/Mahjong.jpg only (not the TM camera).",
+    "ivory_s_max": 70,
+    "ivory_v_min": 140,
+    "blackhat_kernel_px": 15,
+    "gap_threshold": 6,
+    "gap_vertical_px": 120,
+    "gap_horizontal_px": 150,
+    "tile_w_range_px": [
+      95,
+      145
+    ],
+    "tile_h_range_px": [
+      145,
+      185
+    ],
+    "face_margin": 0.06,
+    "face_size_px": [
+      60,
+      80
+    ],
+    "match_border_px": 4,
+    "match_scales": [
+      0.9,
+      1.0,
+      1.1
+    ]
+  },
+  "speed_steps": {
+    "_comment": "Speed steps for tools/pick_test.py speed 0 / 1 / 2 / 3 (12/04; raised 12/11: PTP 30 / 40 / 50 %, Line 80 / 150 / 200 mm/s; blended corners from S2, PTP blend 20 % only in S3): the command writes all values of a step into config/lab_values.json at once. Line speeds in mm/s, PTP speed in % (Expression Editor 1.82 examples: Line 100 mm/s, PTP 10 %). S0 = the values used until 12/03, S1 = lab A (12/07), S2 = lab B, only after S1 is clean. The waits are computed from the commanded speed: if the arm is slower than commanded, the gripper acts too early -> back to S0.",
+    "S0": {
+      "robot.speed_pct": 20,
+      "robot.line_speed_mm_s": 40,
+      "robot.push_speed_mm_s": 20,
+      "robot.t_ptp_s": 4.0,
+      "robot.t_settle_s": 1.0,
+      "robot.t_grip_s": 1.0,
+      "pick.t_tilt_s": 4.0,
+      "robot.near_speed_mm_s": 20,
+      "robot.blend_mm": 0,
+      "robot.ptp_blend_pct": 0
+    },
+    "S1": {
+      "robot.speed_pct": 30,
+      "robot.line_speed_mm_s": 80,
+      "robot.push_speed_mm_s": 30,
+      "robot.t_ptp_s": 3.0,
+      "robot.t_settle_s": 0.5,
+      "robot.t_grip_s": 0.7,
+      "pick.t_tilt_s": 3.0,
+      "robot.near_speed_mm_s": 40,
+      "robot.blend_mm": 0,
+      "robot.ptp_blend_pct": 0
+    },
+    "S2": {
+      "robot.speed_pct": 40,
+      "robot.line_speed_mm_s": 150,
+      "robot.push_speed_mm_s": 40,
+      "robot.t_ptp_s": 2.5,
+      "robot.t_settle_s": 0.3,
+      "robot.t_grip_s": 0.5,
+      "pick.t_tilt_s": 2.0,
+      "robot.near_speed_mm_s": 60,
+      "robot.blend_mm": 25,
+      "robot.ptp_blend_pct": 0
+    },
+    "S3": {
+      "robot.speed_pct": 50,
+      "robot.line_speed_mm_s": 200,
+      "robot.push_speed_mm_s": 40,
+      "robot.t_ptp_s": 2.0,
+      "robot.t_settle_s": 0.3,
+      "robot.t_grip_s": 0.5,
+      "pick.t_tilt_s": 1.5,
+      "robot.near_speed_mm_s": 60,
+      "robot.blend_mm": 25,
+      "robot.ptp_blend_pct": 20
+    }
+  },
+  "ui": {
+    "_comment": "ask_after_checks (12/04): the same box gives a doubtful webcam read (margin below min_margin, or a read that would be a 5th copy) on this many steps in a row -> app.main asks the teammate once (app/questions.py). 3 = chosen value.",
+    "ask_after_checks": 3,
+    "_comment_check_images": "check_images_max (12/08: save the webcam images when app.main stops with CHECK): every CHECK step (no snapshot, or the discard refused before moving) saves its webcam images (up to perception.max_images) as data/lab_MMDD/webcam/check_<game log>_<step>_<k>.jpg, for at most this many CHECK steps per run (0 = never). 10 set 12/08 (about 1 MB per image).",
+    "check_images_max": 10,
+    "_comment_attention": "Attention signal while a program waits for a teammate (12/09 17:40, app/attention.py): gripper clap at the photo pose or the top pose when no tile is held and the arm stands still (open / close clap_times times, clap_pause_s per half; never a nod), repeated every clap_every_s (20) until the answer; clap_still_margin_s = extra time after the last motion (plus the time the arm runs behind at robot.project_speed_pct with fixed waits). sound \"auto\" = paplay + freedesktop bell / complete, spd-say, terminal bell (first that works; one test sound at the start of a real run), \"off\" = none. state_file: written atomically in data/lab_MMDD/ for tools/live_view.py (real runs only). live_view_*: the viewer reads the state file live_view_hz times a second, shows the asked box live_view_zoom times larger in a corner, and fits the image into live_view_max_px [width, height]. Not measured (set 12/09): clap_times 2 (twice), clap_pause_s 0.8, clap_still_margin_s 1.0, live_view_hz 5 (about 5), live_view_zoom 4, live_view_max_px [1280, 720].",
+    "clap_every_s": 20,
+    "clap_times": 2,
+    "clap_pause_s": 0.8,
+    "clap_still_margin_s": 1.0,
+    "sound": "auto",
+    "state_file": "ui_state.json",
+    "live_view_hz": 5,
+    "live_view_zoom": 4,
+    "live_view_max_px": [
+      1280,
+      720
+    ]
+  },
+  "game": {
+    "_comment": "center_input (12/05): read only when claims_enabled is true; \"typed\" = the teammate types the other seats' discards (e.g. 5p L, app/center_input.py), \"camera\" = TM camera (needs vision.center_camera.enabled). claims_enabled false = Minimum: other seats' discards are counted as visible, the robot never claims (Target turns it on; needs the push values). flowers_enabled (extra goal, 12/11): the robot pushes its own flowers and waits for the replacement in the same box; needs flower templates (vision.hand_camera.flower_templates_dir), so false until after the 12/14 lab.",
+    "claim_window_s": 3.0,
+    "_comment_chow_window": "chow_window_s 8.0 (12/16): a chow waits longer than a pong, so the TM camera can see that another seat ponged the tile. 3 s teammate reaction + one TM image period 4.5 s (12/15 games: median 4.0-4.5 s, 9 intervals) = 7.5 -> 8. When the last image does not show the tile clearly on its place, the claim waits longer (app/auto_center.py).",
+    "chow_window_s": 8.0,
+    "claims_enabled": false,
+    "center_input": "typed",
+    "flowers_enabled": false
+  },
+  "scoring": {
+    "_comment": "Tai shown when the ROBOT wins (extra goal, 12/11; mahjong/scoring.py). Values = common Taiwanese 16-tile rules; house rules vary (12/11: say so in the report). Confirmed by the teammates: a flower counts only as a seat flower = the robot's seat number printed on it (West = 3: 3f and 7f). from_dealer 0: no dealer tai is shown (12/11). flower_set 0 and eight_flowers 0: no extra tai for flowers (12/12). 0 = item not used. Seats: dealer = 對家 (East), robot = West, round wind East. concealed_self_drawn replaces concealed + self_drawn; big / small dragons and winds replace their single triplets; flower_set replaces own_flower in that set.",
+    "enabled": true,
+    "round_wind": "E",
+    "seat_wind": "W",
+    "dealer_seat": "across",
+    "values": {
+      "self_drawn": 1,
+      "concealed": 1,
+      "concealed_self_drawn": 3,
+      "single_wait": 1,
+      "all_claimed": 2,
+      "round_wind": 1,
+      "seat_wind": 1,
+      "dragon": 1,
+      "own_flower": 1,
+      "flower_set": 0,
+      "eight_flowers": 0,
+      "all_chows": 2,
+      "three_concealed": 2,
+      "four_concealed": 5,
+      "five_concealed": 8,
+      "all_triplets": 4,
+      "half_flush": 4,
+      "full_flush": 8,
+      "all_honors": 16,
+      "small_dragons": 4,
+      "big_dragons": 8,
+      "small_winds": 8,
+      "big_winds": 16,
+      "from_dealer": 0
+    }
+  }
+}

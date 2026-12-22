@@ -1,0 +1,7 @@
+{
+  "_comment": "Lab 12/14 20:44 (teammates): the grip 2.0 mm toward the tile faces (pick.face_offset_mm). NOT tested at the robot. Not to be used together with a 5-point accuracy test of 12/15 or later: robot/actions.py refuses it (both move the grip toward the faces).",
+  "_base": "mahjongmate_file.json",
+  "values": {
+    "pick.face_offset_mm": 2.0
+  }
+}

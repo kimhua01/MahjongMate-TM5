@@ -1,0 +1,218 @@
+MahjongMate 實驗 06 紀錄表（12/14，實驗 C，19:00–21:00）
+程式印在畫面上的字和數字都會自動存進 data/lab_1214/ 的檔案（會一起打包），不用抄。
+這張表只填你們用眼睛看到的結果、時間、yes / no、次數、檔名。
+每一行都要填：寫 yes / no、時間、次數或量到的數字，沒量到寫 none，沒做的步驟寫 not done。單位：mm、度、秒、cm。
+每一行都要有字，不要留空行。沒做完的步驟寫 not done，接著做下一步，12/17 再接著做。
+=============================================================
+
+三條規則（今天每一步都適用）
+1. 計時區塊 A、1 到 6：每個區塊寫「開始時間」和「結束時間」（HH:MM）。區塊的結束時間到了還沒做完：寫 not done，做下一個區塊。
+   時間：A 19:00-19:35 / 1 19:35-19:40 / 2 19:40-19:53 / 3 19:53-20:01 / 4 20:01-20:30 / 5 20:30-20:42 / 6 20:42-20:48 / 收拾 20:48-21:00
+2. 某一步失敗，或程式印出 CHECK / STOP / FAIL：用手機拍照或錄影，把檔名寫在那一步的「照片/影片檔名」。沒拍寫 none。
+3. 手臂在動的時候，安全員的手一直放在緊急停止上。20:48 開始收拾，不管做到哪一步。
+
+日期：
+人員（操作員 / 安全員 / 第三人）：
+time_booked（預約時段）：19:00-21:00
+time_real（實際開始–結束，例如 19:02-20:55；結束時間在步驟 9b 打包前寫）：
+
+[步驟 1a 解壓縮、資料夾、紀錄表]（⏱ 區塊 A 開始）
+A 開始時間（HH:MM）：
+send_script OK 有看到（yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 1b-1 TMflow（專案速度 30 %）]
+project 名稱（應該是 RosNode）：
+project_speed_shown（TMflow 顯示的專案速度 %，應該是 30）：
+照片/影片檔名：
+done / not done：
+
+[步驟 1b-2 TM driver]
+照片/影片檔名（沒有問題寫 none）：
+done / not done：
+
+[步驟 1c usb_cam]
+N（/dev/videoN 的編號）：
+照片/影片檔名：
+done / not done：
+
+[步驟 1c-2、1c-3 終端機 4、5、6（image_talker、image_sub、live_view）]
+兩個 ros2 程式都在執行中、沒有錯誤（yes / no）：
+live_view 有畫面（yes / no）：
+照片/影片檔名（沒有問題寫 none）：
+done / not done：
+
+[步驟 1d 位置檔、速度 S0、check、status]
+check_ok（yes / no）：
+status_ok（三行都和教學一樣：yes / no；不一樣寫哪一行）：
+照片/影片檔名：
+done / not done：
+
+[步驟 2a 擺 17 張牌（牌局的手牌）]
+touch_stand_ok（貼在一起都站得穩：yes / no）：
+row_order_ok（順序和表一樣：yes / no；no 的話寫哪個位置放了哪張牌）：
+照片/影片檔名：
+done / not done：
+
+[步驟 2b place 和 setup]
+place 幾輪（按幾次 Enter 才 OK）、有沒有出現 OK: the row is placed（yes / no）：
+SETUP CHECK 最後是 PASS 嗎（yes / no）：
+打了幾次 setup（次數）：
+照片/影片檔名：
+done / not done：
+
+[步驟 2c 看兩張圖]（⏱ 區塊 A 結束）
+setup_top_*.jpg 17 個框都在牌頂上、左上角 PASS（yes / no）：
+webcam_setup_*.jpg 17 個框都在牌面上（yes / no）：
+A 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 3 Ctrl+C 停止測試]（⏱ 區塊 1 開始）
+區塊 1 開始時間（HH:MM）：
+arm_stopped（Ctrl+C 之後手臂停在路上：yes / no）：
+Ctrl+C 之後手臂又移動了大約幾 cm：
+message_shown（StopAndClearBuffer 那行和 stopped with Ctrl+C 都有：yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 3（續）移回拍照姿態、專案速度 100 %]（⏱ 區塊 1 結束）
+moved_back_ok（yes / no）：
+project_speed_shown（TMflow 顯示的專案速度 %，應該是 100）：
+區塊 1 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 4a S1 夾位置 9 x 1]（⏱ 區塊 2 開始）
+區塊 2 開始時間（HH:MM）：
+pick 1（位置 9）picked（夾起來：yes / no）、gripper_after_stop（夾爪在手臂停住之後才開：yes / no）：
+pick 1 landed（滑下 / 翻面 / 蓋著）、in_zone（在丟牌區裡：yes / no）：
+pick 1 neighbours_moved（旁邊的牌：沒動寫 none；一起被夾起來寫 lifted together ＋ 位置；動了一點寫 moved a little ＋ 位置）：
+這一步每一次都正常（夾起來、不抖、夾爪在停住後才開：yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 4b S2 夾位置 1、位置 9 x 2]
+pick 2（位置 1）picked（yes / no）、gripper_after_stop（yes / no）：
+pick 2 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 2 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 3（位置 9）picked（yes / no）、gripper_after_stop（yes / no）：
+pick 3 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 3 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+這一步每一次都正常（yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 4c S3 夾位置 9、位置 17 x 2]（⏱ 區塊 2 結束）
+pick 4（位置 9）picked（yes / no）、gripper_after_stop（yes / no）：
+pick 4 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 4 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 5（位置 17）picked（yes / no）、gripper_after_stop（yes / no）：
+pick 5 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 5 neighbours_moved（none / lifted together / moved a little ＋ 位置；位置 16 的牌有沒有被碰到）：
+這一步每一次都正常（yes / no）：
+today_speed（今天的速度，最後一個每次都正常的步驟：S1 / S2 / S3）：
+區塊 2 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 5 36° 丟牌，Z 175，5 次]（⏱ 區塊 3 開始；這一步沒有 gripper_after_stop）
+區塊 3 開始時間（HH:MM）：
+pick 1（位置 9）picked（夾起來：yes / no）：
+pick 1 landed（滑下 / 翻面 / 蓋著）、in_zone（在丟牌區裡：yes / no）：
+pick 1 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 2（位置 5）picked（yes / no）：
+pick 2 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 2 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 3（位置 13）picked（yes / no）：
+pick 3 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 3 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 4（位置 1）picked（yes / no）：
+pick 4 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 4 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+pick 5（位置 17）picked（yes / no）：
+pick 5 landed（滑下 / 翻面 / 蓋著）、in_zone（yes / no）：
+pick 5 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+面朝下的牌的照片檔名（沒有寫 none）：
+影片（手機橫拍、固定不動）檔名（拍這 5 次）：
+區塊 3 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 6 Target 牌局]（⏱ 區塊 4 開始）
+區塊 4 開始時間（HH:MM）：
+today_speed_in_game（牌局用的速度：S1 / S2）：
+app.main 開始了幾次（最多 3 次）：
+第 1 輪（機器人打出 南）和表一樣（yes / no）、出了什麼問題：
+第 1 輪 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+第 2 輪（9p A，機器人點頭）和表一樣（yes / no）、出了什麼問題：
+第 3 輪（4m L，x，機器人不動）和表一樣（yes / no）、出了什麼問題：
+第 4 輪（E A，機器人點頭）和表一樣（yes / no）、出了什麼問題：
+第 5 輪（4s L，機器人吃、打出 北）和表一樣（yes / no）、出了什麼問題：
+第 5 輪 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+第 6 輪（C A，機器人碰、打出 九條）和表一樣（yes / no）、出了什麼問題：
+第 6 輪 neighbours_moved（none / lifted together / moved a little ＋ 位置）：
+第 7 輪（7m R，機器人胡牌，顯示台數）和表一樣（yes / no）、出了什麼問題：
+pushed_not_face_up（推倒後沒有正面朝上的牌：哪幾張；沒有寫 none）：
+全場幾分鐘：
+區塊 4 結束時間（HH:MM）：
+影片（手機橫拍、固定不動）檔名（拍整場）：
+照片/影片檔名：
+done / not done：
+
+[步驟 7 準確度測試]（⏱ 區塊 5）
+區塊 5 開始時間（HH:MM）：
+jog_blocked_message（TMflow 在程式等待時不讓點動：寫 TMflow 的訊息和照片檔名；沒有寫 none）：
+method（jog / ruler）：
+ACCURACY TEST 最後是 PASS 嗎（yes / no）：
+status 有寫 camera picks / pushes: allowed 且日期是今天（yes / no）：
+區塊 5 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 8 花牌照片]（⏱ 區塊 6）
+區塊 6 開始時間（HH:MM）：
+setup 最後是 PASS 嗎（yes / no；FAIL 寫原因那一行）：
+flowers_up、flowers_180 都有存（yes / no；重拍的檔名也寫）：
+flower_templates.py 最後兩行寫什麼（FLOWERS OK 或 FLOWERS: look at box ...）：
+8 張花牌放回盒子（yes / no）：
+區塊 6 結束時間（HH:MM）：
+照片/影片檔名：
+done / not done：
+
+[步驟 9a-1 準備時間總表]
+區塊 A 開始、結束、分鐘：
+哪一個小步驟最慢（1a、1b-1、1b-2、1c、1c-2/1c-3、1d、2a、2b、2c 選一個）、原因：
+
+[步驟 9a-2 收拾]（20:48 開始）
+table_clean（每張牌和我們的東西都拿走、桌上沒有我們的東西：yes / no）：
+tmflow_back_to_RosNode（yes / no）：
+time_real 結束時間已填（yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 9b 打包]
+zip_ok（lab_1214.zip 做好：yes / no）：
+照片/影片檔名：
+done / not done：
+
+[備用（有用到才填，沒有用寫 not done）]
+有打 mode guide（yes / no）、原因：
+有打 mode camera 切回來（yes / no）：
+照片/影片檔名：
+
+[等待訊號（只有步驟 6 牌局）]
+clap_seen（牌局裡有看到夾爪開合兩下：yes / no）：
+sound_heard（有聽到提示聲：yes / no）：
+（sound_heard 是 no 的話：沒有聲音也沒關係，夾爪開合和紅色畫面就夠了）
+
+[要回答的問題]
+教學哪裡看不懂、哪一步最容易出錯？：
+
+[其他]
+今天做到哪一步：
+12/17 要接著做的步驟：
+problems（哪一步、發生什麼事；沒有寫 none）：
+
+規則：每一行都要填；沒做的寫 not done。計時區塊的開始、結束時間要填。失敗或 CHECK / STOP / FAIL 要拍照或錄影，檔名寫進那一步。

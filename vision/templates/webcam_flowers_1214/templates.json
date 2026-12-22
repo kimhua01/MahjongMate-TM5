@@ -1,0 +1,258 @@
+{
+ "images": {
+  "up": "flowers_up.png",
+  "turned": "flowers_180.png"
+ },
+ "session": "2026-12-14",
+ "face_size_px": [
+  60,
+  80
+ ],
+ "face_margin": 0.14,
+ "crop": "face_geometry",
+ "reads": {
+  "up": [
+   {
+    "tile": "1f",
+    "score": 1.0,
+    "margin": 0.447,
+    "runner_up": "4f",
+    "accepted": true
+   },
+   {
+    "tile": "2f",
+    "score": 1.0,
+    "margin": 0.447,
+    "runner_up": "3f",
+    "accepted": true
+   },
+   {
+    "tile": "3f",
+    "score": 1.0,
+    "margin": 0.438,
+    "runner_up": "4f",
+    "accepted": true
+   },
+   {
+    "tile": "4f",
+    "score": 1.0,
+    "margin": 0.454,
+    "runner_up": "5f",
+    "accepted": true
+   },
+   {
+    "tile": "5f",
+    "score": 1.0,
+    "margin": 0.552,
+    "runner_up": "2m",
+    "accepted": true
+   },
+   {
+    "tile": "6f",
+    "score": 1.0,
+    "margin": 0.429,
+    "runner_up": "5f",
+    "accepted": true
+   },
+   {
+    "tile": "7f",
+    "score": 1.0,
+    "margin": 0.467,
+    "runner_up": "5f",
+    "accepted": true
+   },
+   {
+    "tile": "8f",
+    "score": 1.0,
+    "margin": 0.465,
+    "runner_up": "5f",
+    "accepted": true
+   },
+   {
+    "tile": "3s",
+    "score": 0.87,
+    "margin": 0.4,
+    "runner_up": "S",
+    "accepted": true
+   },
+   {
+    "tile": "4s",
+    "score": 0.843,
+    "margin": 0.134,
+    "runner_up": "5s",
+    "accepted": true
+   },
+   {
+    "tile": "5s",
+    "score": 0.847,
+    "margin": 0.179,
+    "runner_up": "4s",
+    "accepted": true
+   },
+   {
+    "tile": "5s",
+    "score": 0.846,
+    "margin": 0.182,
+    "runner_up": "4s",
+    "accepted": true
+   },
+   {
+    "tile": "S",
+    "score": 0.926,
+    "margin": 0.28,
+    "runner_up": "W",
+    "accepted": true
+   },
+   {
+    "tile": "N",
+    "score": 0.944,
+    "margin": 0.361,
+    "runner_up": "S",
+    "accepted": true
+   },
+   {
+    "tile": "C",
+    "score": 0.947,
+    "margin": 0.289,
+    "runner_up": "E",
+    "accepted": true
+   },
+   {
+    "tile": "C",
+    "score": 0.934,
+    "margin": 0.267,
+    "runner_up": "E",
+    "accepted": true
+   },
+   {
+    "tile": "9s",
+    "score": 0.928,
+    "margin": 0.216,
+    "runner_up": "7s",
+    "accepted": true
+   }
+  ],
+  "turned": [
+   {
+    "tile": "1f",
+    "score": 0.941,
+    "margin": 0.421,
+    "runner_up": "3f",
+    "accepted": true
+   },
+   {
+    "tile": "2f",
+    "score": 0.961,
+    "margin": 0.441,
+    "runner_up": "3f",
+    "accepted": true
+   },
+   {
+    "tile": "3f",
+    "score": 0.945,
+    "margin": 0.414,
+    "runner_up": "1p",
+    "accepted": true
+   },
+   {
+    "tile": "4f",
+    "score": 0.961,
+    "margin": 0.419,
+    "runner_up": "1p",
+    "accepted": true
+   },
+   {
+    "tile": "5f",
+    "score": 0.955,
+    "margin": 0.469,
+    "runner_up": "1p",
+    "accepted": true
+   },
+   {
+    "tile": "6f",
+    "score": 0.951,
+    "margin": 0.402,
+    "runner_up": "1p",
+    "accepted": true
+   },
+   {
+    "tile": "7f",
+    "score": 0.926,
+    "margin": 0.454,
+    "runner_up": "W",
+    "accepted": true
+   },
+   {
+    "tile": "8f",
+    "score": 0.966,
+    "margin": 0.35,
+    "runner_up": "1p",
+    "accepted": true
+   },
+   {
+    "tile": "3s",
+    "score": 0.866,
+    "margin": 0.396,
+    "runner_up": "S",
+    "accepted": true
+   },
+   {
+    "tile": "4s",
+    "score": 0.84,
+    "margin": 0.133,
+    "runner_up": "5s",
+    "accepted": true
+   },
+   {
+    "tile": "5s",
+    "score": 0.844,
+    "margin": 0.176,
+    "runner_up": "4s",
+    "accepted": true
+   },
+   {
+    "tile": "5s",
+    "score": 0.851,
+    "margin": 0.18,
+    "runner_up": "4s",
+    "accepted": true
+   },
+   {
+    "tile": "S",
+    "score": 0.926,
+    "margin": 0.279,
+    "runner_up": "W",
+    "accepted": true
+   },
+   {
+    "tile": "N",
+    "score": 0.944,
+    "margin": 0.363,
+    "runner_up": "S",
+    "accepted": true
+   },
+   {
+    "tile": "C",
+    "score": 0.946,
+    "margin": 0.285,
+    "runner_up": "E",
+    "accepted": true
+   },
+   {
+    "tile": "C",
+    "score": 0.935,
+    "margin": 0.268,
+    "runner_up": "E",
+    "accepted": true
+   },
+   {
+    "tile": "9s",
+    "score": 0.928,
+    "margin": 0.218,
+    "runner_up": "7s",
+    "accepted": true
+   }
+  ]
+ },
+ "not_ok": []
+}

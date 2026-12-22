@@ -1,0 +1,6 @@
+Runtime reader on the 12/03 images (12/04, min_margin 12/05): face_margin 0.14, read_border_px 10, min_margin 0.05, templates vision/templates/webcam_1203, geometry from columns on row_17_retake.png
+  row_17_retake   standing 17/17, read 17/17, accepted 17/17, lowest margins 3m/2m 0.080, 2m/3m 0.130, 9m/6m 0.190, wrong none, 0.57 s (17 reads)
+  labels_A_flip   standing 17/17, read 17/17, accepted 17/17, lowest margins 3m/2m 0.056, 2m/1m 0.106, 4m/1m 0.177, wrong none, 0.59 s (17 reads)
+  labels_B_flip   standing 17/17, read 17/17, accepted 17/17, lowest margins 5s/4s 0.148, 4s/5s 0.171, 7s/9s 0.248, wrong none, 0.62 s (17 reads)
+  row_17_armpose  standing 17/17, read 17/17, accepted 17/17, lowest margins 5s/4s 0.141, 4s/5s 0.156, 7s/9s 0.213, wrong none, 0.61 s (17 reads)
+  total 68/68; one read (position 17 only, incl. occupancy): 0.041-0.044 s

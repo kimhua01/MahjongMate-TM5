@@ -1,0 +1,1458 @@
+{
+ "test": "place",
+ "dry_run": false,
+ "config": "/dev/fd/63 + lab_values",
+ "looks": [
+  {
+   "problems": [],
+   "summary": {
+    "standing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "row_deg": -137.23,
+    "pitch_mm": 24.705,
+    "row_length_mm": 420.0,
+    "n_seams": 16,
+    "n_seams_expected": 16,
+    "width_sd_mm": 0.135,
+    "line_resid_mm": 0.72,
+    "max_line_dev_mm": 1.18,
+    "exposure": {
+     "saturated": 0.0,
+     "p5": 31.0,
+     "p95": 166.0,
+     "p99": 169.0
+    },
+    "exposure_state": "ok",
+    "stretched": false,
+    "scale_factor": 0.99737,
+    "centres_xy": [
+     [
+      428.49,
+      654.0
+     ],
+     [
+      412.26,
+      638.25
+     ],
+     [
+      394.3,
+      621.44
+     ],
+     [
+      375.66,
+      605.37
+     ],
+     [
+      357.62,
+      588.49
+     ],
+     [
+      338.83,
+      572.29
+     ],
+     [
+      320.72,
+      555.35
+     ],
+     [
+      302.47,
+      538.55
+     ],
+     [
+      283.68,
+      522.34
+     ],
+     [
+      265.5,
+      505.33
+     ],
+     [
+      247.18,
+      488.47
+     ],
+     [
+      229.13,
+      471.31
+     ],
+     [
+      210.67,
+      454.6
+     ],
+     [
+      193.18,
+      437.13
+     ],
+     [
+      175.28,
+      420.11
+     ],
+     [
+      157.51,
+      402.94
+     ],
+     [
+      139.35,
+      386.5
+     ]
+    ],
+    "problems": []
+   },
+   "advice": [
+    "位置還不行（離參考位置太遠）：",
+    "整排往機器人底座方向（第 17 張那一端）移大約 2 張牌寬",
+    "整排往遠離 webcam 的方向移大約半張牌寬"
+   ],
+   "detail": {
+    "reference": "guide-A row",
+    "slot9_along_mm": -52.9,
+    "slot9_across_mm": 10.0,
+    "tile1_end_across_mm": -7.0,
+    "tiles_found": 17,
+    "renumbered_by": 0,
+    "pitch_mm": 24.7,
+    "turn_deg": -1.56,
+    "far_mm": 50.9,
+    "reach": [],
+    "out_of_view": [],
+    "fails": [
+     "far"
+    ],
+    "moves": [
+     {
+      "part": "across",
+      "mm": -12.3,
+      "tiles": 0.5
+     },
+     {
+      "part": "along",
+      "mm": 49.4,
+      "tiles": 2.0
+     }
+    ]
+   },
+   "ok": false
+  },
+  {
+   "problems": [],
+   "summary": {
+    "standing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "row_deg": -137.09,
+    "pitch_mm": 24.701,
+    "row_length_mm": 419.9,
+    "n_seams": 16,
+    "n_seams_expected": 16,
+    "width_sd_mm": 0.147,
+    "line_resid_mm": 1.17,
+    "max_line_dev_mm": 2.39,
+    "exposure": {
+     "saturated": 0.0,
+     "p5": 8.0,
+     "p95": 178.0,
+     "p99": 181.0
+    },
+    "exposure_state": "ok",
+    "stretched": false,
+    "scale_factor": 0.99336,
+    "centres_xy": [
+     [
+      399.3,
+      615.19
+     ],
+     [
+      380.3,
+      599.44
+     ],
+     [
+      362.07,
+      582.77
+     ],
+     [
+      343.43,
+      566.54
+     ],
+     [
+      325.41,
+      549.79
+     ],
+     [
+      306.57,
+      533.64
+     ],
+     [
+      288.4,
+      516.75
+     ],
+     [
+      269.77,
+      500.52
+     ],
+     [
+      251.87,
+      483.35
+     ],
+     [
+      234.25,
+      465.88
+     ],
+     [
+      216.16,
+      449.06
+     ],
+     [
+      198.48,
+      431.8
+     ],
+     [
+      180.12,
+      415.28
+     ],
+     [
+      162.31,
+      398.45
+     ],
+     [
+      145.18,
+      380.9
+     ],
+     [
+      127.3,
+      364.0
+     ],
+     [
+      109.94,
+      346.23
+     ]
+    ],
+    "problems": []
+   },
+   "advice": [],
+   "detail": {
+    "reference": "guide-A row",
+    "slot9_along_mm": -2.9,
+    "slot9_across_mm": 4.3,
+    "tile1_end_across_mm": -8.7,
+    "tiles_found": 17,
+    "renumbered_by": 0,
+    "pitch_mm": 24.7,
+    "turn_deg": -1.42,
+    "far_mm": 6.2,
+    "reach": [],
+    "out_of_view": [],
+    "fails": [],
+    "moves": []
+   },
+   "ok": true,
+   "webcam": "webcam: the 17 faces were not found automatically: click them instead. Tried: edge 480..1682: slot 1 of the 17 is not a tile face; the row of faces is only 358 px wide"
+  }
+ ],
+ "events": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:23"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:23"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:23"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 12.6,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:36"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 60,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single",
+   "problems": [],
+   "scale_factor": 0.99737,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.23,
+   "pitch_mm": 24.705,
+   "row_length_mm": 420.0,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.135,
+   "line_resid_mm": 0.72,
+   "max_line_dev_mm": 1.18,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 31.0,
+    "p95": 166.0,
+    "p99": 169.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     428.49,
+     654.0
+    ],
+    [
+     412.26,
+     638.25
+    ],
+    [
+     394.3,
+     621.44
+    ],
+    [
+     375.66,
+     605.37
+    ],
+    [
+     357.62,
+     588.49
+    ],
+    [
+     338.83,
+     572.29
+    ],
+    [
+     320.72,
+     555.35
+    ],
+    [
+     302.47,
+     538.55
+    ],
+    [
+     283.68,
+     522.34
+    ],
+    [
+     265.5,
+     505.33
+    ],
+    [
+     247.18,
+     488.47
+    ],
+    [
+     229.13,
+     471.31
+    ],
+    [
+     210.67,
+     454.6
+    ],
+    [
+     193.18,
+     437.13
+    ],
+    [
+     175.28,
+     420.11
+    ],
+    [
+     157.51,
+     402.94
+    ],
+    [
+     139.35,
+     386.5
+    ]
+   ],
+   "scale_mode": "per_look",
+   "raw_pitch_mm": 24.765,
+   "scale_error_pct": 0.264,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/place_155048.jpg",
+   "t": "15:50:48"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "question",
+   "boxes": [],
+   "question": "照上面移好、手離開後按 Enter（q = 停止）：",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:48"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:50:52"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.78541
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     1e-05,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.78541
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:51:15"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25282,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     0.78541
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25282,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.78541
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:51:38"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 58.7,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:51:47"
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single",
+   "problems": [],
+   "scale_factor": 0.99336,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.09,
+   "pitch_mm": 24.701,
+   "row_length_mm": 419.9,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.147,
+   "line_resid_mm": 1.17,
+   "max_line_dev_mm": 2.39,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 8.0,
+    "p95": 178.0,
+    "p99": 181.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     399.3,
+     615.19
+    ],
+    [
+     380.3,
+     599.44
+    ],
+    [
+     362.07,
+     582.77
+    ],
+    [
+     343.43,
+     566.54
+    ],
+    [
+     325.41,
+     549.79
+    ],
+    [
+     306.57,
+     533.64
+    ],
+    [
+     288.4,
+     516.75
+    ],
+    [
+     269.77,
+     500.52
+    ],
+    [
+     251.87,
+     483.35
+    ],
+    [
+     234.25,
+     465.88
+    ],
+    [
+     216.16,
+     449.06
+    ],
+    [
+     198.48,
+     431.8
+    ],
+    [
+     180.12,
+     415.28
+    ],
+    [
+     162.31,
+     398.45
+    ],
+    [
+     145.18,
+     380.9
+    ],
+    [
+     127.3,
+     364.0
+    ],
+    [
+     109.94,
+     346.23
+    ]
+   ],
+   "scale_mode": "per_look",
+   "raw_pitch_mm": 24.865,
+   "scale_error_pct": 0.668,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/place_155155.jpg",
+   "t": "15:51:55"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 3,
+   "kind": "question",
+   "boxes": [],
+   "question": "照上面移好、手離開後按 Enter（q = 停止）：",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:51:59"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "no clap",
+   "reason": "the arm may still be moving (project speed 60 %)",
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:51:59"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.35618
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.35619
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.35619
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.35619
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:52:04"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:52:27"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:52:50"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14143,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:53:14"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14141,
+     -0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:53:37"
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 1.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "set_io",
+   "state": 0.0,
+   "ok": true,
+   "feedback": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:54:00"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 3,
+   "seconds": 128.9,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "15:54:08"
+  }
+ ],
+ "placement_reference": "guide-A row",
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "位置還不行（離參考位置太遠）：",
+  "整排往機器人底座方向（第 17 張那一端）移大約 2 張牌寬",
+  "整排往遠離 webcam 的方向移大約半張牌寬",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  照上面移好、手離開後按 Enter（q = 停止）：                               \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "webcam: the 17 faces were not found automatically: click them instead. Tried: edge 480..1682: slot 1 of the 17 is not a tile face; the row of faces is only 358 px wide",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  照上面移好、手離開後按 Enter（q = 停止）：                               \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m"
+ ]
+}

@@ -1,0 +1,94 @@
+MahjongMate 實驗 01 紀錄表
+沒量到的寫 none，不要猜。今天沒做完的步驟寫 not done（下次接著做）。單位：mm、度、秒。
+=============================================================
+
+日期：11/23
+人員（操作員 / 安全員）：
+
+[Step 2] Python
+python_version：Python 3.12.3
+which_python3：/usr/bin/python3
+numpy_cv2：NumPy 1.26.4，OpenCV 4.12.0
+
+[Step 3] driver
+robot_ip：192.168.0.103
+driver_commands（實際打的指令，原樣抄）：cd ~/colcon_ws
+source install/setup.bash
+ros2 run tm_driver tm_driver robot_ip:=192.168.0.103
+
+[Step 4] 麻將牌（寬 x 高 x 厚）、夾爪
+tile1：24.72x32.76x19.3
+tile2：24.74x32.76x18.94
+tile3：24.72x32.76x19.12
+gripper_closed_width：18
+gripper_max_open：31.26
+
+[Step 5] 推倒高度測試（筆推，黑色桌布；每個高度：倒 / 滑）
+push_test：
+30mm/5/0
+27mm/5/0
+24mm/5/0
+21mm/5/0
+18mm/5/0
+15mm/0/5
+min_tip_height（5 次都倒的最低高度）：18
+
+[Step 6] 桌面高度（X, Y, Z）
+table_p1：（282.197,134.235,106.189）
+table_p2：（150.197,450.235,107.189）
+table_p3：（350.197,500.235,107.189）
+
+[Step 7] 工作範圍角落（X, Y, yes / hard / no）、排尺
+corner1：
+corner2：
+corner3：
+corner4：
+ruler（有 / 無，長 x 寬 x 高）：
+
+[Step 8] 清單裡有沒有（yes / no）
+send_script：
+ask_sta：
+sta_response：
+
+[Step 9] PASSED / NOT passed；往下、往上兩個動作都有做嗎
+run1：
+run2：
+run3：
+
+[Step 10] 沒通過才做
+ask1_output：
+
+[Step 11–12] 相機影像
+camera_done（yes / no）：
+camera_notes：
+
+[Step 13] 拍照時間、更多影像
+photo_times（5 個秒數）：
+camera_notes_extra（lights_off / edge_1 / seats_1）：
+
+[Step 14] 實際桌面佈局（X, Y）
+layout_tile1：
+layout_tile16：
+layout_slot：
+seat_shang：
+seat_dui：
+seat_xia：
+tile_pitch：
+
+[Step 15] 指尖推牌（每次：Z、倒 / 滑、有沒有推歪）
+finger_push_1：
+finger_push_2：
+finger_push_3：
+
+[其他]
+今天做到哪一步：6
+問題（哪一步、發生什麼事）：Step 4的部份，原本沒有執行成功，問了ai之後在第二個終端機前面加上以下的代碼才成功讓關閉夾爪的程式碼可以執行。
+source ~/colcon_ws/install/setup.bash &&
+source ~/workspace2/team14_ws/install/local_setup.bash &&
+cd ~/workspace2/team14_ws/MahjongMate &&
+export AMENT_PREFIX_PATH="$HOME/workspace2/team14_ws/install/send_script:$AMENT_PREFIX_PATH" &&
+export PYTHONPATH="$HOME/workspace2/team14_ws/src/send_script${PYTHONPATH:+:$PYTHONPATH}" &&
+ros2 pkg prefix send_script &&
+python3 -c 'import send_script.send_script as m; print(m.__file__)'
+花了多少時間：3小時
+教學哪裡看不懂：其實還可以，可以的話指示的部份可以寫的更加詳細

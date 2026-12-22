@@ -1,0 +1,55 @@
+# Python environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Run logs written by the program
+logs/
+
+# Raw lab copies and recordings (large, kept locally; the video is on YouTube)
+raw_lab_data/
+*.mov
+*.MOV
+
+# Large images and videos from the lab sessions.
+# The small text results (csv, json, txt) stay in Git.
+data/lab_*/**/*.png
+data/lab_*/**/*.jpg
+data/lab_*/**/*.jpeg
+data/lab_*/**/*.bmp
+data/lab_*/**/*.tif
+data/lab_*/**/*.tiff
+data/lab_*/**/*.mp4
+data/lab_*/**/*.webp
+data/lab_*/**/*.zip
+
+# Patch kits and test scripts carried to the lab PC on 12/15 (not results)
+data/lab_1215/handoff_1215/
+data/lab_1215/night_extra/
+
+# Backup copies of edited files
+*.before_*
+backup_auto_setup/
+
+# Per-session files written at the robot (copies are kept in data/lab_MMDD/)
+config/session_layout.json
+config/lab_values.json
+config/*.tmp
+
+# Course material (not ours to publish)
+reference/
+data/lab_1202/lab_version/
+docs/reports/Final_project_proposal-1.zip
+
+# Reports: only the PDFs are published
+docs/reports/*.pptx
+docs/reports/*.docx
+docs/reports/MahjongMate_1207_progress_report_content.pdf
+~$*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

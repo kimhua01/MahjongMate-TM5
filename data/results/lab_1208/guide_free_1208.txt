@@ -1,0 +1,42 @@
+== 1. calibration 1207_single: sanity checks ==
+source image top_touch_45.png 2592x1944, pose [252.83, 478.28, 682.27, -179.99, 0.0, 45.0] (= vision.top.pose: True)
+model: k1 0.01606, scale 0.24258 mm/px, fit rms on the old guide lines 0.20 mm (40 lines, max 0.47; make_calib_1207_single.py)
+nadir (ESTIMATED = image centre on the table) (319.5, 401.7); TCP (252.8, 478.3): camera 102 mm from the fingertip axis
+Zc 700 mm (ESTIMATED); TCP height above the table 575.1 mm (682.27 - table_z 107.2); camera above the fingertip by Zc - that = 125 mm
+exposure on the tile tops: {'saturated': 0.0, 'p5': 104.0, 'p95': 187.0, 'p99': 189.0} -> ok
+
+== 2. guide-free locate (no guide lines) vs the guide-based result ==
+tiles 1-17, seams 16/16, width sd 0.163 mm, line rms 0.32 mm (max 0.65), row -135.77 deg, 1.00 s
+raw comb pitch 24.878 mm -> row length 422.9 mm (17 x 24.7 = 419.9): +0.72 %
+tile 1 [395.27, 615.94] vs guide-based (395.13, 615.93): 0.14 mm; tile 17 [110.12, 338.35] vs (110.48, 337.85): 0.61 mm
+with the scale self-correction: factor 0.9929, pitch after 24.702 mm, tile 1 moves 1.71 mm, tile 17 1.51 mm
+tile 9 (253.2, 476.2) vs guide-A box 9 (252.8, 478.3): 2.2 mm (the 12/07 row lay on the OLD spaced guide, not on guide A)
+
+== 3. synthetic bare cloth (paper -> cloth of the same image) ==
+cloth: tiles 1-17, seams 16, max diff to the paper result 0.35 mm
+cloth, tile 9 removed: tiles 1-8, 10-17, seams 14 of 14 expected
+
+== 4. scale self-correction on scaled images (about the image centre) ==
+x0.98: without correction max 2.96 mm; with: max 0.19 mean 0.06 mm; pitch error -1.244 % -> -0.014 %; problems none
+x0.99: without correction max 0.66 mm; with: max 0.15 mean 0.08 mm; pitch error -0.269 % -> -0.014 %; problems none
+x1.01: without correction max 3.99 mm; with: max 0.54 mean 0.10 mm; pitch error 1.718 % -> -0.006 %; problems none
+x1.02: without correction max 6.19 mm; with: max 1.05 mean 0.14 mm; pitch error 2.691 % -> 0.029 %; problems none
+x1.04: without correction max 10.76 mm; with: max 10.76 mean 7.43 mm; pitch error 4.713 % -> None %; problems ['scale error +4.7 % (measured pitch 25.86 mm vs 24.70): more than +-3 %, the calibration does not fit this image']
+
+== 5. webcam auto-find (no click) vs the 12/07 clicks ==
+touch_1 paper: band, seams 16/16, fit 0.44 px, |du| max 7.3 px (pitch 75.6 px), mean du +0.2, |dv| max 5.8 px, 0.16 s
+touch_1 cloth (synthetic): edge, seams 16/16, fit 0.53 px, |du| max 7.9 px (pitch 75.6 px), mean du +0.3, |dv| max 3.4 px, 0.15 s
+touch_2 paper: band, seams 16/16, fit 0.51 px, |du| max 7.1 px (pitch 75.6 px), mean du +0.2, |dv| max 5.7 px, 0.16 s
+touch_2 cloth (synthetic): edge, seams 16/16, fit 0.44 px, |du| max 6.5 px (pitch 75.6 px), mean du -0.0, |dv| max 8.0 px, 0.17 s
+touch_gap (row with a gap): refused -> click fallback (the 17 faces were not found automatically: click them instead. Tried: edge 1202.)
+
+== 6. neighbour check after a pick (NCC of the neighbour faces) ==
+same row, two images: min 0.997; touch_gap: slots 6 / 12 (changed) -0.018 / -0.068, others min 0.980; threshold 0.90 (PROPOSED)
+
+== 7. what offline data cannot prove ==
+- the true tile positions on the table: every number above compares the camera with itself or with the guide-based result, which shares Zc 700 and the nadir; only the lab B accuracy test (arm at the tile-top centre) measures the error;
+- the camera height (scale) and the nadir: the row as a ruler fixes the scale per look; an offset of the whole row (nadir, camera mounting) is invisible in the image and is set only by the accuracy test;
+- the bare black cloth: no image of tiles on the cloth exists from either camera; the synthetic cloth keeps the real tiles but not the real shading, shadows or edges;
+- the center-area outline at the photo pose: predicted from the top-pose calibration (same Z and tilt, RZ 45 -> 135), never measured;
+- the neighbour threshold 0.90: from two 12/07 images; arm vibration, light changes and real small pushes are not in the data;
+- light at the demo, other teams' changes of job1, a row placed far from the 12/07 area (checked: +-50 mm of the tested area after the accuracy test).

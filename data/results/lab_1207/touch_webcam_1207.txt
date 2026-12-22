@@ -1,0 +1,124 @@
+12/08: runtime webcam reader on the 12/07 touching row
+config: face_margin 0.14, read_border_px 10, min_margin 0.05, templates vision/templates/webcam_1203
+spaced row pitch 35.79 mm (method B); touching pitch P = 420.0 / 17 = 24.706 mm
+row_A click fit u(s): residual max 5.1 px, mean 1.8 px (click noise)
+face_geometry.build as it is, touching points: GeometryError: only 11 of 17 positions agree on a straight face edge (need 12)
+with the edge windows scaled by 1.449 (analysis patch only):
+touching face geometry: width 76.0 -> 73.9 px, height 105.0 -> 105.5 px, top used [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17], bottom used [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+seams in touch_1, automatic darkest column within +-14 px of the predicted seam (UNRELIABLE: it takes dark prints near the face edge, seams 1-4 and 7 are off by -11..-13 px; the overlay touch_gap_quads.jpg was checked by eye instead: the predicted face boxes sit on the visible seams along the whole row): predicted - measured, px: [np.float64(-12.2), np.float64(-12.2), np.float64(-11.4), np.float64(-12.8), np.float64(2.8), np.float64(2.1), np.float64(-12.7), np.float64(1.4), np.float64(0.3), np.float64(0.1), np.float64(-0.3), np.float64(-1.8), np.float64(-3.4), np.float64(-4.2), np.float64(-5.2), np.float64(-5.3)]
+  = mm (3.03 px/mm): max |4.21| mm, mean 1.54 mm; seam depth (grey levels): [16.0, 102.0, 53.2, 19.2, 16.8, 22.3, 42.0, 13.0, 28.2, 25.2, 13.5, 16.2, 10.8, 13.2, 7.5, 8.7]
+
+row_A: 0.57 s, reference {'group': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], 'B': 179.0, 'S': 12.0}
+  right and accepted 17 / 17; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.403 run=90   off=2.47   read=8p  score=0.954 margin=0.305 2nd=6p
+    2 7p  stand=True  cover=0.46  run=104  off=-0.06  read=7p  score=0.963 margin=0.384 2nd=6p
+    3 6p  stand=True  cover=1.0   run=109  off=0.0    read=6p  score=0.963 margin=0.335 2nd=8p
+    4 5p  stand=True  cover=1.0   run=90   off=3.0    read=5p  score=0.975 margin=0.245 2nd=4p
+    5 4p  stand=True  cover=1.0   run=88   off=2.13   read=4p  score=0.984 margin=0.369 2nd=5p
+    6 3p  stand=True  cover=1.0   run=85   off=1.61   read=3p  score=0.982 margin=0.569 2nd=5m
+    7 2p  stand=True  cover=1.0   run=79   off=1.14   read=2p  score=0.986 margin=0.438 2nd=C
+    8 1p  stand=True  cover=1.0   run=75   off=-0.16  read=1p  score=0.973 margin=0.431 2nd=W
+    9 9m  stand=True  cover=1.0   run=76   off=1.0    read=9m  score=0.993 margin=0.188 2nd=6m
+   10 8m  stand=True  cover=1.0   run=79   off=-0.7   read=8m  score=0.991 margin=0.223 2nd=6m
+   11 7m  stand=True  cover=1.0   run=82   off=-1.26  read=7m  score=0.991 margin=0.26  2nd=1m
+   12 6m  stand=True  cover=1.0   run=85   off=-1.26  read=6m  score=0.985 margin=0.193 2nd=9m
+   13 5m  stand=True  cover=1.0   run=88   off=-2.18  read=5m  score=0.979 margin=0.185 2nd=3m
+   14 4m  stand=True  cover=1.0   run=92   off=-1.34  read=4m  score=0.981 margin=0.198 2nd=1m
+   15 3m  stand=True  cover=1.0   run=105  off=0.11   read=3m  score=0.984 margin=0.067 2nd=2m
+   16 2m  stand=True  cover=1.0   run=101  off=-0.07  read=2m  score=0.974 margin=0.116 2nd=1m
+   17 1m  stand=True  cover=1.0   run=91   off=-1.95  read=1m  score=0.98  margin=0.276 2nd=6m
+row_A_2: 0.65 s, reference {'group': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], 'B': 179.0, 'S': 12.0}
+  right and accepted 17 / 17; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.408 run=90   off=2.47   read=8p  score=0.953 margin=0.304 2nd=6p
+    2 7p  stand=True  cover=0.463 run=104  off=-0.06  read=7p  score=0.961 margin=0.382 2nd=6p
+    3 6p  stand=True  cover=1.0   run=109  off=0.0    read=6p  score=0.964 margin=0.335 2nd=8p
+    4 5p  stand=True  cover=1.0   run=90   off=3.0    read=5p  score=0.974 margin=0.242 2nd=4p
+    5 4p  stand=True  cover=1.0   run=88   off=2.13   read=4p  score=0.983 margin=0.367 2nd=5p
+    6 3p  stand=True  cover=1.0   run=85   off=1.61   read=3p  score=0.983 margin=0.568 2nd=5m
+    7 2p  stand=True  cover=1.0   run=79   off=1.14   read=2p  score=0.988 margin=0.439 2nd=C
+    8 1p  stand=True  cover=1.0   run=76   off=-0.33  read=1p  score=0.977 margin=0.434 2nd=W
+    9 9m  stand=True  cover=1.0   run=76   off=1.0    read=9m  score=0.993 margin=0.187 2nd=6m
+   10 8m  stand=True  cover=1.0   run=79   off=-0.7   read=8m  score=0.992 margin=0.223 2nd=6m
+   11 7m  stand=True  cover=1.0   run=82   off=-1.26  read=7m  score=0.991 margin=0.262 2nd=1m
+   12 6m  stand=True  cover=1.0   run=85   off=-1.26  read=6m  score=0.984 margin=0.191 2nd=9m
+   13 5m  stand=True  cover=1.0   run=88   off=-2.18  read=5m  score=0.98  margin=0.191 2nd=3m
+   14 4m  stand=True  cover=1.0   run=92   off=-1.34  read=4m  score=0.98  margin=0.195 2nd=1m
+   15 3m  stand=True  cover=1.0   run=105  off=0.11   read=3m  score=0.985 margin=0.066 2nd=2m
+   16 2m  stand=True  cover=1.0   run=101  off=-0.07  read=2m  score=0.973 margin=0.115 2nd=1m
+   17 1m  stand=True  cover=1.0   run=91   off=-1.95  read=1m  score=0.98  margin=0.275 2nd=6m
+touch_1: 0.56 s, reference {'group': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], 'B': 171.0, 'S': 12.0}
+  right and accepted 17 / 17; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.397 run=75   off=-0.1   read=8p  score=0.892 margin=0.288 2nd=6p
+    2 7p  stand=True  cover=0.465 run=75   off=-0.11  read=7p  score=0.944 margin=0.334 2nd=6p
+    3 6p  stand=True  cover=1.0   run=75   off=-0.07  read=6p  score=0.954 margin=0.392 2nd=8p
+    4 5p  stand=True  cover=1.0   run=75   off=0.02   read=5p  score=0.96  margin=0.21  2nd=4p
+    5 4p  stand=True  cover=1.0   run=74   off=-0.01  read=4p  score=0.975 margin=0.363 2nd=5p
+    6 3p  stand=True  cover=1.0   run=75   off=0.01   read=3p  score=0.977 margin=0.568 2nd=C
+    7 2p  stand=True  cover=1.0   run=74   off=0.08   read=2p  score=0.98  margin=0.436 2nd=C
+    8 1p  stand=True  cover=1.0   run=74   off=0.04   read=1p  score=0.975 margin=0.442 2nd=W
+    9 9m  stand=True  cover=1.0   run=74   off=0.04   read=9m  score=0.978 margin=0.178 2nd=6m
+   10 8m  stand=True  cover=1.0   run=74   off=0.09   read=8m  score=0.982 margin=0.217 2nd=6m
+   11 7m  stand=True  cover=1.0   run=73   off=0.02   read=7m  score=0.981 margin=0.228 2nd=1m
+   12 6m  stand=True  cover=1.0   run=74   off=0.0    read=6m  score=0.976 margin=0.178 2nd=9m
+   13 5m  stand=True  cover=1.0   run=73   off=0.03   read=5m  score=0.989 margin=0.19  2nd=3m
+   14 4m  stand=True  cover=1.0   run=73   off=-0.06  read=4m  score=0.978 margin=0.194 2nd=1m
+   15 3m  stand=True  cover=1.0   run=73   off=-0.1   read=3m  score=0.989 margin=0.081 2nd=2m
+   16 2m  stand=True  cover=1.0   run=73   off=-0.1   read=2m  score=0.974 margin=0.113 2nd=3m
+   17 1m  stand=True  cover=1.0   run=73   off=-0.05  read=1m  score=0.983 margin=0.278 2nd=7m
+touch_2: 0.57 s, reference {'group': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], 'B': 172.0, 'S': 12.0}
+  right and accepted 17 / 17; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.401 run=75   off=-0.1   read=8p  score=0.892 margin=0.286 2nd=6p
+    2 7p  stand=True  cover=0.463 run=75   off=-0.11  read=7p  score=0.944 margin=0.335 2nd=6p
+    3 6p  stand=True  cover=1.0   run=75   off=-0.07  read=6p  score=0.954 margin=0.395 2nd=8p
+    4 5p  stand=True  cover=1.0   run=75   off=0.02   read=5p  score=0.959 margin=0.208 2nd=4p
+    5 4p  stand=True  cover=1.0   run=74   off=-0.01  read=4p  score=0.974 margin=0.36  2nd=5p
+    6 3p  stand=True  cover=1.0   run=75   off=0.01   read=3p  score=0.977 margin=0.568 2nd=C
+    7 2p  stand=True  cover=1.0   run=74   off=0.08   read=2p  score=0.98  margin=0.435 2nd=C
+    8 1p  stand=True  cover=1.0   run=74   off=0.04   read=1p  score=0.974 margin=0.439 2nd=W
+    9 9m  stand=True  cover=1.0   run=74   off=0.04   read=9m  score=0.978 margin=0.179 2nd=6m
+   10 8m  stand=True  cover=1.0   run=74   off=0.09   read=8m  score=0.982 margin=0.216 2nd=6m
+   11 7m  stand=True  cover=1.0   run=73   off=0.02   read=7m  score=0.981 margin=0.228 2nd=1m
+   12 6m  stand=True  cover=1.0   run=74   off=0.0    read=6m  score=0.977 margin=0.178 2nd=9m
+   13 5m  stand=True  cover=1.0   run=73   off=0.03   read=5m  score=0.989 margin=0.19  2nd=3m
+   14 4m  stand=True  cover=1.0   run=73   off=-0.06  read=4m  score=0.978 margin=0.193 2nd=1m
+   15 3m  stand=True  cover=1.0   run=73   off=-0.1   read=3m  score=0.989 margin=0.081 2nd=2m
+   16 2m  stand=True  cover=1.0   run=73   off=-0.1   read=2m  score=0.973 margin=0.112 2nd=3m
+   17 1m  stand=True  cover=1.0   run=73   off=-0.05  read=1m  score=0.983 margin=0.278 2nd=7m
+touch_gap: 0.52 s, reference {'group': [6, 10, 11, 13, 14, 15, 16, 17], 'B': 172.5, 'S': 9.5}
+  right and accepted 15 / 15; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.351 run=75   off=-0.1   read=8p  score=0.891 margin=0.291 2nd=6p
+    2 7p  stand=True  cover=0.443 run=75   off=-0.11  read=7p  score=0.941 margin=0.328 2nd=6p
+    3 6p  stand=True  cover=1.0   run=75   off=-0.07  read=6p  score=0.942 margin=0.385 2nd=8p
+    4 5p  stand=True  cover=1.0   run=75   off=0.02   read=5p  score=0.948 margin=0.199 2nd=4p
+    5 4p  stand=True  cover=1.0   run=74   off=-0.01  read=4p  score=0.968 margin=0.358 2nd=5p
+    6 -   stand=False cover=0.0   run=None off=None   read=    score=      margin=      2nd=
+    7 2p  stand=True  cover=1.0   run=74   off=0.08   read=2p  score=0.977 margin=0.433 2nd=5m
+    8 1p  stand=True  cover=1.0   run=74   off=0.04   read=1p  score=0.974 margin=0.445 2nd=W
+    9 9m  stand=True  cover=1.0   run=74   off=0.04   read=9m  score=0.973 margin=0.175 2nd=6m
+   10 8m  stand=True  cover=1.0   run=74   off=0.09   read=8m  score=0.985 margin=0.218 2nd=6m
+   11 7m  stand=True  cover=1.0   run=73   off=0.02   read=7m  score=0.986 margin=0.231 2nd=1m
+   12 -   stand=False cover=0.0   run=None off=None   read=    score=      margin=      2nd=
+   13 5m  stand=True  cover=1.0   run=73   off=0.03   read=5m  score=0.982 margin=0.179 2nd=3m
+   14 4m  stand=True  cover=1.0   run=73   off=-0.06  read=4m  score=0.98  margin=0.198 2nd=1m
+   15 3m  stand=True  cover=1.0   run=73   off=-0.1   read=3m  score=0.988 margin=0.082 2nd=2m
+   16 2m  stand=True  cover=1.0   run=73   off=-0.1   read=2m  score=0.981 margin=0.122 2nd=3m
+   17 1m  stand=True  cover=1.0   run=73   off=-0.05  read=1m  score=0.979 margin=0.278 2nd=7m
+touch_1_rot_synthetic (2,4,..,16 turned 180): 0.59 s, reference {'group': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], 'B': 171.0, 'S': 12.0}
+  right and accepted 17 / 17; occupancy errors 0; failures: none
+    1 8p  stand=True  cover=0.397 run=75   off=-0.1   read=8p  score=0.892 margin=0.288 2nd=6p
+    2 7p  stand=True  cover=0.47  run=75   off=-0.11  read=7p  score=0.936 margin=0.317 2nd=6p
+    3 6p  stand=True  cover=1.0   run=75   off=-0.07  read=6p  score=0.954 margin=0.392 2nd=8p
+    4 5p  stand=True  cover=1.0   run=75   off=0.02   read=5p  score=0.957 margin=0.205 2nd=4p
+    5 4p  stand=True  cover=1.0   run=74   off=-0.01  read=4p  score=0.975 margin=0.363 2nd=5p
+    6 3p  stand=True  cover=1.0   run=75   off=0.01   read=3p  score=0.979 margin=0.572 2nd=C
+    7 2p  stand=True  cover=1.0   run=74   off=0.08   read=2p  score=0.98  margin=0.436 2nd=C
+    8 1p  stand=True  cover=1.0   run=74   off=0.04   read=1p  score=0.975 margin=0.454 2nd=W
+    9 9m  stand=True  cover=1.0   run=74   off=0.04   read=9m  score=0.978 margin=0.178 2nd=6m
+   10 8m  stand=True  cover=1.0   run=74   off=0.09   read=8m  score=0.983 margin=0.211 2nd=6m
+   11 7m  stand=True  cover=1.0   run=73   off=0.02   read=7m  score=0.981 margin=0.228 2nd=1m
+   12 6m  stand=True  cover=1.0   run=74   off=0.0    read=6m  score=0.981 margin=0.183 2nd=9m
+   13 5m  stand=True  cover=1.0   run=73   off=0.03   read=5m  score=0.989 margin=0.19  2nd=3m
+   14 4m  stand=True  cover=1.0   run=73   off=-0.06  read=4m  score=0.987 margin=0.205 2nd=1m
+   15 3m  stand=True  cover=1.0   run=73   off=-0.1   read=3m  score=0.989 margin=0.081 2nd=2m
+   16 2m  stand=True  cover=1.0   run=73   off=-0.1   read=2m  score=0.985 margin=0.125 2nd=3m
+   17 1m  stand=True  cover=1.0   run=73   off=-0.05  read=1m  score=0.983 margin=0.278 2nd=7m

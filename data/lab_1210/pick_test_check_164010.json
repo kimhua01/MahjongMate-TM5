@@ -1,0 +1,17 @@
+{
+ "test": "check",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "check"
+ ],
+ "exit_code": 1,
+ "error": "geometry check failed:\n  pick.release_z 129.0 too low: the tilted tile would reach 107.2, below table_z 107.2 (lowest allowed release_z 129.0)",
+ "events": [],
+ "screen": [
+  "session 2026-12-10, lab values: pick.grip_rz, pick.t_tilt_s, push.approach_mm, push.direction_deg, push.hover_clearance_mm, push.through_mm, robot.finger_length_mm, robot.finger_thickness_mm, robot.line_speed_mm_s, robot.photo_pose, robot.push_rz, robot.push_speed_mm_s, robot.speed_pct, robot.t_grip_s, robot.t_ptp_s, robot.t_settle_s",
+  "STOP (nothing moved): geometry check failed:",
+  "  pick.release_z 129.0 too low: the tilted tile would reach 107.2, below table_z 107.2 (lowest allowed release_z 129.0)"
+ ]
+}

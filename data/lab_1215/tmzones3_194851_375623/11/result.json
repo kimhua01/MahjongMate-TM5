@@ -1,0 +1,118 @@
+{
+  "result": "F",
+  "description": "發",
+  "frames": [
+    {
+      "status": "F",
+      "regions": 1,
+      "lost_px": 44,
+      "tile": "F",
+      "score": 0.904,
+      "margin": 0.357,
+      "runner_up": "W",
+      "accepted": true,
+      "center": [
+        1260.2,
+        579.7
+      ],
+      "quad": [
+        [
+          1237.0,
+          500.0
+        ],
+        [
+          1342.0,
+          581.0
+        ],
+        [
+          1283.0,
+          661.0
+        ],
+        [
+          1178.0,
+          577.0
+        ]
+      ],
+      "zh": "發",
+      "runner_zh": "西",
+      "reason": "best F score 0.904 margin 0.357"
+    },
+    {
+      "status": "F",
+      "regions": 1,
+      "lost_px": 52,
+      "tile": "F",
+      "score": 0.898,
+      "margin": 0.356,
+      "runner_up": "W",
+      "accepted": true,
+      "center": [
+        1260.1,
+        580.0
+      ],
+      "quad": [
+        [
+          1237.0,
+          500.0
+        ],
+        [
+          1342.0,
+          581.0
+        ],
+        [
+          1284.0,
+          660.0
+        ],
+        [
+          1178.0,
+          577.0
+        ]
+      ],
+      "zh": "發",
+      "runner_zh": "西",
+      "reason": "best F score 0.898 margin 0.356"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_09b.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_11a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones3_194851_375623_11b.png"
+  ],
+  "seat": "L",
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmzones3.2",
+  "calib_id": "1207_single_acc1215",
+  "wall_mm": 25.0,
+  "bias_px": [
+    -9.3,
+    -16.3
+  ],
+  "photo_pose": [
+    419.39,
+    179.79,
+    682.27,
+    -179.99,
+    0.0,
+    135.0
+  ],
+  "seats": {
+    "L": "上家",
+    "A": "對家",
+    "R": "下家"
+  },
+  "robot_xy": [
+    [
+      555.6,
+      314.7
+    ],
+    [
+      555.7,
+      314.7
+    ]
+  ],
+  "seat_check": [
+    "ok",
+    "ok"
+  ]
+}

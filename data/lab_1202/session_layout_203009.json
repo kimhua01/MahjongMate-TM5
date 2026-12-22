@@ -1,0 +1,29 @@
+{
+ "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+ "date": "2026-12-02",
+ "tile1_xy": [
+  457.65,
+  678.37
+ ],
+ "tile17_xy": [
+  48.02,
+  278.2
+ ],
+ "taught_at": "20:22:59",
+ "checks": {
+  "9": {
+   "jog_xy": [
+    240.25,
+    481.8
+   ],
+   "expected_xy": [
+    252.83,
+    478.28
+   ],
+   "diff_mm": 13.07,
+   "along_row_mm": 6.55,
+   "across_row_mm": -11.31
+  }
+ },
+ "webcam": null
+}

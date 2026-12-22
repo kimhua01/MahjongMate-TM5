@@ -1,0 +1,376 @@
+{
+ "test": "setup",
+ "dry_run": false,
+ "config": "/dev/fd/63 + lab_values",
+ "events": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "15:34:48"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "15:34:48"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "15:34:48"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 11.7,
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "15:35:00"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 60,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single",
+   "problems": [],
+   "scale_factor": 0.99739,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.2,
+   "pitch_mm": 24.79,
+   "row_length_mm": 421.4,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.135,
+   "line_resid_mm": 0.96,
+   "max_line_dev_mm": 1.75,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 22.0,
+    "p95": 178.0,
+    "p99": 181.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     407.75,
+     633.78
+    ],
+    [
+     389.33,
+     617.2
+    ],
+    [
+     370.77,
+     601.04
+    ],
+    [
+     351.86,
+     585.1
+    ],
+    [
+     333.63,
+     568.14
+    ],
+    [
+     315.25,
+     551.33
+    ],
+    [
+     297.09,
+     534.45
+    ],
+    [
+     279.07,
+     517.41
+    ],
+    [
+     260.36,
+     501.11
+    ],
+    [
+     242.06,
+     484.37
+    ],
+    [
+     224.1,
+     467.12
+    ],
+    [
+     206.21,
+     449.94
+    ],
+    [
+     188.26,
+     432.98
+    ],
+    [
+     170.37,
+     415.8
+    ],
+    [
+     152.55,
+     398.68
+    ],
+    [
+     134.94,
+     381.49
+    ],
+    [
+     116.89,
+     364.43
+    ]
+   ],
+   "scale_mode": "per_look",
+   "raw_pitch_mm": 24.765,
+   "scale_error_pct": 0.262,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/setup_top_153513.jpg",
+   "t": "15:35:13"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  }
+ ],
+ "calib_id": "1207_single",
+ "top": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "row_deg": -137.2,
+  "pitch_mm": 24.79,
+  "row_length_mm": 421.4,
+  "n_seams": 16,
+  "n_seams_expected": 16,
+  "width_sd_mm": 0.135,
+  "line_resid_mm": 0.96,
+  "max_line_dev_mm": 1.75,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 22.0,
+   "p95": 178.0,
+   "p99": 181.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 0.99739,
+  "centres_xy": [
+   [
+    407.75,
+    633.78
+   ],
+   [
+    389.33,
+    617.2
+   ],
+   [
+    370.77,
+    601.04
+   ],
+   [
+    351.86,
+    585.1
+   ],
+   [
+    333.63,
+    568.14
+   ],
+   [
+    315.25,
+    551.33
+   ],
+   [
+    297.09,
+    534.45
+   ],
+   [
+    279.07,
+    517.41
+   ],
+   [
+    260.36,
+    501.11
+   ],
+   [
+    242.06,
+    484.37
+   ],
+   [
+    224.1,
+    467.12
+   ],
+   [
+    206.21,
+    449.94
+   ],
+   [
+    188.26,
+    432.98
+   ],
+   [
+    170.37,
+    415.8
+   ],
+   [
+    152.55,
+    398.68
+   ],
+   [
+    134.94,
+    381.49
+   ],
+   [
+    116.89,
+    364.43
+   ]
+  ],
+  "problems": []
+ },
+ "top_ok": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/top_ok_153513.png",
+ "top_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/setup_top_153513_2.jpg",
+ "center_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/setup_center_153518.jpg",
+ "center_outline_px": [
+  [
+   587.8,
+   186.2
+  ],
+  [
+   594.6,
+   1777.3
+  ],
+  [
+   1949.6,
+   1770.8
+  ],
+  [
+   1942.5,
+   180.8
+  ]
+ ],
+ "webcam": {
+  "text": "webcam: the 17 faces were not found automatically: click them instead. Tried: edge 986..1768: only 1 of 16 seams between the faces found; edge 982..1698: only 13 of 16 seams between the faces found; the row of faces is only 375 px wide",
+  "points": null,
+  "raw": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/webcam/webcam_setup_raw_153519.jpg"
+ },
+ "webcam_image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/webcam/webcam_setup_153519.jpg",
+ "fails": [
+  "webcam: the 17 faces were not found automatically: click them instead. Tried: edge 986..1768: only 1 of 16 seams between the faces found; edge 982..1698: only 13 of 16 seams between the faces found; the row of faces is only 375 px wide"
+ ],
+ "result": "FAIL",
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "TM camera: 17 tiles at slots 1-17, row -137.2 deg, scale x0.9974",
+  "webcam: the 17 faces were not found automatically: click them instead. Tried: edge 986..1768: only 1 of 16 seams between the faces found; edge 982..1698: only 13 of 16 seams between the faces found; the row of faces is only 375 px wide",
+  "",
+  "SETUP CHECK: FAIL",
+  "  - webcam: the 17 faces were not found automatically: click them instead. Tried: edge 986..1768: only 1 of 16 seams between the faces found; edge 982..1698: only 13 of 16 seams between the faces found; the row of faces is only 375 px wide",
+  "If the TM camera part cannot be fixed (light, row), use the backup:",
+  "  python3 tools/row_cam.py mode guide"
+ ]
+}

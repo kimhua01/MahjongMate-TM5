@@ -1,0 +1,4 @@
+old S1 fixed {'pick 1': 27.5, 'pick 9': 26.3, 'pick 17': 27.0, 'push 2': 19.5, 'reveal 11': 66.7, 'nod': 4.8}
+S1 arrive {'pick 1': 17.7, 'pick 9': 16.6, 'pick 17': 17.2, 'push 2': 15.5, 'reveal 11': 46.1, 'nod': 3.6} pick at 129.1: 17.7
+S2 arrive {'pick 1': 11.7, 'pick 9': 11.6, 'pick 17': 11.6, 'push 2': 10.2, 'reveal 11': 26.8, 'nod': 2.7} pick at 129.1: 12.2
+S3 arrive {'pick 1': 9.9, 'pick 9': 9.8, 'pick 17': 9.8, 'push 2': 8.6, 'reveal 11': 23.5, 'nod': 2.4} pick at 129.1: 10.3

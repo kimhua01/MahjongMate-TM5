@@ -1,0 +1,5 @@
+image                      pitch   tile 1: edge-centre  bias | tile 17: edge-centre  bias | edges 1-17  row 17 x 24.7 | seams: rms, first, last resid
+top_ok_153513.png          24.656   11.89 -0.46 |  12.17 -0.18 | 418.12 419.90 | n 16 rms 0.13 first +0.13 last -0.31 fixed=True
+top_ok_153513.png          24.694   11.97 -0.38 |  12.20 -0.15 | 418.86 419.90 | n 16 rms 0.14 first +0.16 last -0.26 fixed=False
+top_ok_160042.png          24.691   11.99 -0.36 |  11.98 -0.37 | 418.65 419.90 | n 16 rms 0.21 first -0.05 last -0.40 fixed=True
+top_ok_160042.png          24.691   11.99 -0.36 |  11.98 -0.37 | 418.65 419.90 | n 16 rms 0.21 first -0.05 last -0.40 fixed=False

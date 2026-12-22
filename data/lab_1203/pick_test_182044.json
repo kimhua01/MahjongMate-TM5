@@ -1,0 +1,310 @@
+{
+ "test": "pick_test",
+ "pos": 9,
+ "spot": 1,
+ "session": {
+  "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+  "date": "2026-12-03",
+  "tile1_xy": [
+   457.65,
+   678.37
+  ],
+  "tile17_xy": [
+   48.02,
+   278.2
+  ],
+  "taught_at": "15:48:38",
+  "checks": {},
+  "webcam": {
+   "image": "data/lab_1203/webcam/row_17_retake.png",
+   "size_px": [
+    1920,
+    1080
+   ],
+   "pos1_side": "left",
+   "method": "click",
+   "points_px": [
+    [
+     57.6,
+     886.8
+    ],
+    [
+     172.8,
+     884.4
+    ],
+    [
+     277.2,
+     884.4
+    ],
+    [
+     394.8,
+     882.0
+    ],
+    [
+     505.2,
+     879.6
+    ],
+    [
+     620.4,
+     874.8
+    ],
+    [
+     724.8,
+     874.8
+    ],
+    [
+     834.0,
+     870.0
+    ],
+    [
+     945.6,
+     867.6
+    ],
+    [
+     1057.2,
+     862.8
+    ],
+    [
+     1160.4,
+     859.2
+    ],
+    [
+     1264.8,
+     856.8
+    ],
+    [
+     1372.8,
+     856.8
+    ],
+    [
+     1471.2,
+     850.8
+    ],
+    [
+     1578.0,
+     847.2
+    ],
+    [
+     1677.6,
+     842.4
+    ],
+    [
+     1780.8,
+     837.6
+    ]
+   ]
+  }
+ },
+ "lab_values": {
+  "pick.grip_rz": 133.53,
+  "robot.finger_length_mm": 32.0,
+  "robot.finger_thickness_mm": 9.0,
+  "robot.photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ]
+ },
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab03/config/mahjongmate.json + lab_values + session 2026-12-03",
+ "values": {
+  "grip_axis": "faces",
+  "grip_rz": 133.53,
+  "grip_height_mm": 15.0,
+  "grip_z": 122.2,
+  "hover_z": 145.0,
+  "lift_z": 160.0,
+  "carry_z": 210.0,
+  "min_carry_z": 179.5,
+  "release_z": 127.0,
+  "min_release_z": 126.5,
+  "body_gap_mm": 14.2,
+  "body_clearance_mm": 5.0,
+  "tilt_deg": 45.0,
+  "tilt_limit_deg": 35.5,
+  "release_spots_xy": [
+   [
+    385.3,
+    298.4
+   ],
+   [
+    413.6,
+    326.7
+   ],
+   [
+    441.9,
+    355.0
+   ]
+  ],
+  "safe_z": 210.0,
+  "photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "pitch_mm": 35.79,
+  "tilt": {
+   "tilt_flip": false,
+   "release_orientation": [
+    178.49,
+    44.98,
+    132.87
+   ],
+   "lean_deg": 135.0,
+   "side": "toward the hand row",
+   "turn_deg": -0.0
+  }
+ },
+ "plan": [
+  "set_io(0.0)",
+  "PTP(\"CPP\",252.83, 478.28, 210.00, 180.00, 0.00, 133.53,20,200,0,false)",
+  "Line(\"CAR\",252.83, 478.28, 145.00, 180.00, 0.00, 133.53,40,200,0,false)",
+  "Line(\"CAR\",252.83, 478.28, 122.20, 180.00, 0.00, 133.53,20,200,0,false)",
+  "set_io(1.0)",
+  "Line(\"CAR\",252.83, 478.28, 160.00, 180.00, 0.00, 133.53,20,200,0,false)",
+  "Line(\"CAR\",252.83, 478.28, 210.00, 180.00, 0.00, 133.53,40,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 180.00, 0.00, 133.53,40,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,40,200,0,false)",
+  "Line(\"CAR\",385.30, 298.40, 127.00, 178.49, 44.98, 132.87,20,200,0,false)",
+  "set_io(0.0)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,40,200,0,false)",
+  "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,20,200,0,false)"
+ ],
+ "seconds": 50.6,
+ "error": null,
+ "answers": {
+  "picked": "Y",
+  "face_up": "y",
+  "in_zone": "y",
+  "neighbours": "none",
+  "notes": ""
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "event": "checklist_confirmed",
+   "items": [
+    "You ran the dry run first: python3 tools/pick_test.py --dry-run pick --pos N --spot K",
+    "The arm is at the photo pose or higher than safe_z (the first move is a PTP).",
+    "17 tiles stand in the guide boxes; the release spot is empty.",
+    "Nothing else is in the arm's path (hands, cables, phone).",
+    "One person has a hand on the emergency stop."
+   ]
+  },
+  {
+   "t": 2.303,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.361,
+   "event": "names",
+   "set_io": "/set_io"
+  },
+  {
+   "t": 2.363,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 3.365,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 210.00, 180.00, 0.00, 133.53,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 7.372,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.83, 478.28, 145.00, 180.00, 0.00, 133.53,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 10.21,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.83, 478.28, 122.20, 180.00, 0.00, 133.53,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 12.559,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 13.579,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.83, 478.28, 160.00, 180.00, 0.00, 133.53,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 16.682,
+   "event": "send_script",
+   "script": "Line(\"CAR\",252.83, 478.28, 210.00, 180.00, 0.00, 133.53,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 19.142,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 180.00, 0.00, 133.53,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 25.931,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 30.948,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 127.00, 178.49, 44.98, 132.87,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 36.311,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 37.331,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 44.98, 132.87,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 40.611,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 44.63,
+   "event": "motion_done",
+   "seconds": 42.3
+  }
+ ]
+}

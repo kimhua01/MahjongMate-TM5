@@ -1,0 +1,38 @@
+[
+  {
+    "test": "01",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  },
+  {
+    "test": "02",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  },
+  {
+    "test": "03",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  },
+  {
+    "test": "04",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  },
+  {
+    "test": "05",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  },
+  {
+    "test": "06",
+    "result": null,
+    "seat": null,
+    "description": "檢查畫面或辨識分數"
+  }
+]

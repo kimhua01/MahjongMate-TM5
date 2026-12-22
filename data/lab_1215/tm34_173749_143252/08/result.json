@@ -1,0 +1,85 @@
+{
+  "result": "E",
+  "description": "東",
+  "frames": [
+    {
+      "status": "E",
+      "regions": 1,
+      "lost_px": 171,
+      "tile": "E",
+      "score": 0.916,
+      "margin": 0.35,
+      "runner_up": "C",
+      "accepted": true,
+      "center": [
+        1241.5,
+        348.4
+      ],
+      "quad": [
+        [
+          1287.0,
+          280.0
+        ],
+        [
+          1294.0,
+          412.0
+        ],
+        [
+          1194.0,
+          416.0
+        ],
+        [
+          1189.0,
+          286.0
+        ]
+      ],
+      "zh": "東",
+      "runner_zh": "中",
+      "reason": "best E score 0.916 margin 0.350"
+    },
+    {
+      "status": "E",
+      "regions": 1,
+      "lost_px": 113,
+      "tile": "E",
+      "score": 0.927,
+      "margin": 0.343,
+      "runner_up": "C",
+      "accepted": true,
+      "center": [
+        1241.7,
+        348.5
+      ],
+      "quad": [
+        [
+          1288.0,
+          281.0
+        ],
+        [
+          1294.0,
+          414.0
+        ],
+        [
+          1195.0,
+          417.0
+        ],
+        [
+          1190.0,
+          285.0
+        ]
+      ],
+      "zh": "東",
+      "runner_zh": "中",
+      "reason": "best E score 0.927 margin 0.343"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_08a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_08b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tm34.1"
+}

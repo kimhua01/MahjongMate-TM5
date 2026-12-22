@@ -1,0 +1,14 @@
+{
+ "_comment": "Values measured at the robot (tools/pick_test.py set). Peter moves them into config/mahjongmate.json.",
+ "values": {
+  "robot.project_speed_pct": 100
+ },
+ "history": [
+  {
+   "time": "2026-12-08 13:58:40",
+   "key": "robot.project_speed_pct",
+   "old": null,
+   "new": 100
+  }
+ ]
+}

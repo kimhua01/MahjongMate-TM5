@@ -1,0 +1,3836 @@
+{
+ "test": "accuracy",
+ "dry_run": false,
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:30:17"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 3.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:30:21"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "sct_response": "/sct_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ],
+    "tool0_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 2.2,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 147,
+   "lines": 1,
+   "err_mm": 0.037,
+   "err_deg": 0.005,
+   "max_gap_s": 0.034
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -135.77,
+   "pitch_mm": 24.649,
+   "row_length_mm": 419.0,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.149,
+   "line_resid_mm": 0.31,
+   "max_line_dev_mm": 0.62,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 37.0,
+    "p95": 170.0,
+    "p99": 172.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     372.44,
+     619.02
+    ],
+    [
+     354.09,
+     602.43
+    ],
+    [
+     336.03,
+     585.57
+    ],
+    [
+     318.05,
+     568.77
+    ],
+    [
+     300.13,
+     551.77
+    ],
+    [
+     282.22,
+     534.76
+    ],
+    [
+     264.3,
+     517.76
+    ],
+    [
+     246.18,
+     500.83
+    ],
+    [
+     229.23,
+     482.82
+    ],
+    [
+     211.6,
+     465.52
+    ],
+    [
+     193.54,
+     448.66
+    ],
+    [
+     175.98,
+     431.44
+    ],
+    [
+     158.69,
+     413.93
+    ],
+    [
+     141.47,
+     396.49
+    ],
+    [
+     124.88,
+     378.54
+    ],
+    [
+     107.46,
+     361.45
+    ],
+    [
+     90.09,
+     344.14
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.649,
+   "scale_error_pct": -0.206,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/accuracy_top_103031.jpg",
+   "t": "10:30:31"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.0,
+   "err_deg": 0.001,
+   "max_gap_s": 0.035
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",229.23, 482.82, 210.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.55,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 104,
+   "lines": 1,
+   "err_mm": 0.142,
+   "err_deg": 0.013,
+   "max_gap_s": 0.034
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",229.23, 482.82, 145.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.09,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 73,
+   "lines": 1,
+   "err_mm": 0.025,
+   "err_deg": 0.001,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:30:34"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 84.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:31:58"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",228.89, 483.17, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 12,
+   "lines": 1,
+   "err_mm": 0.494,
+   "err_deg": 0.001,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 0.5,
+   "t": "10:31:58"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 3,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:31:58"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 3,
+   "seconds": 7.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:05"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",228.54, 483.53, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 21,
+   "lines": 1,
+   "err_mm": 0.316,
+   "err_deg": 0.002,
+   "max_gap_s": 0.034
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 1.0,
+   "t": "10:32:06"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 4,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:06"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 4,
+   "seconds": 8.6,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:14"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",228.19, 483.89, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 17,
+   "lines": 1,
+   "err_mm": 0.377,
+   "err_deg": 0.011,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 1.5,
+   "t": "10:32:14"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 5,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:14"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 5,
+   "seconds": 2.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:17"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",227.84, 484.25, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.17,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 13,
+   "lines": 1,
+   "err_mm": 0.361,
+   "err_deg": 0.01,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 2.0,
+   "t": "10:32:17"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 6,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:17"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 6,
+   "seconds": 20.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:38"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",227.49, 484.61, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.2,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 16,
+   "lines": 1,
+   "err_mm": 0.246,
+   "err_deg": 0.008,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 2.5,
+   "t": "10:32:38"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 7,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:38"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 7,
+   "seconds": 4.2,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:42"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",227.14, 484.97, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": 0.0,
+   "across": 3.0,
+   "t": "10:32:42"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 8,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:32:42"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 8,
+   "seconds": 22.5,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:33:05"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",227.50, 485.31, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.001,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 9,
+   "along": -0.5,
+   "across": 3.0,
+   "t": "10:33:05"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 9,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:33:05"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 9,
+   "seconds": 66.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:12"
+  },
+  {
+   "event": "accuracy_nudge_ok",
+   "tile": 9,
+   "along": -0.5,
+   "across": 3.0,
+   "t": "10:34:12"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",227.50, 485.31, 210.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.11,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 74,
+   "lines": 1,
+   "err_mm": 0.025,
+   "err_deg": 0.002,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 9,
+   "camera_xy": [
+    229.2342023550135,
+    482.8162921261812
+   ],
+   "jog_xyz": [
+    227.49974370022107,
+    485.3146222034159,
+    145.0
+   ],
+   "t": "10:34:13"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",372.44, 619.02, 210.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.88,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 58,
+   "lines": 1,
+   "err_mm": 0.139,
+   "err_deg": 0.012,
+   "max_gap_s": 0.034
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",372.44, 619.02, 145.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.09,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 73,
+   "lines": 1,
+   "err_mm": 0.033,
+   "err_deg": 0.004,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "attention_wait",
+   "seq": 10,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:15"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 10,
+   "seconds": 29.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:44"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",372.09, 619.38, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 15,
+   "lines": 1,
+   "err_mm": 0.298,
+   "err_deg": 0.012,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 0.5,
+   "t": "10:34:45"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 11,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:45"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 11,
+   "seconds": 2.4,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:47"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",371.74, 619.73, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.5,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 1.0,
+   "t": "10:34:47"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 12,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:47"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 12,
+   "seconds": 1.5,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:49"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",371.39, 620.09, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.17,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 19,
+   "lines": 1,
+   "err_mm": 0.254,
+   "err_deg": 0.015,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 1.5,
+   "t": "10:34:49"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 13,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:49"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 13,
+   "seconds": 1.4,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:50"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",371.04, 620.45, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 12,
+   "lines": 1,
+   "err_mm": 0.312,
+   "err_deg": 0.01,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 2.0,
+   "t": "10:34:51"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 14,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:51"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 14,
+   "seconds": 1.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:52"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.69, 620.81, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 19,
+   "lines": 1,
+   "err_mm": 0.359,
+   "err_deg": 0.008,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 2.5,
+   "t": "10:34:52"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 15,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:52"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 15,
+   "seconds": 1.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:54"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.34, 621.17, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 13,
+   "lines": 1,
+   "err_mm": 0.484,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 3.0,
+   "t": "10:34:54"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 16,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:54"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 16,
+   "seconds": 4.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:58"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",369.99, 621.53, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.489,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": 0.0,
+   "across": 3.5,
+   "t": "10:34:58"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 17,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:34:58"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 17,
+   "seconds": 21.6,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:20"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.35, 621.87, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.5,
+   "err_deg": 0.0,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": -0.5,
+   "across": 3.5,
+   "t": "10:35:20"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 18,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:20"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 18,
+   "seconds": 2.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:22"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.71, 622.22, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 12,
+   "lines": 1,
+   "err_mm": 0.497,
+   "err_deg": 0.001,
+   "max_gap_s": 0.034
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": -1.0,
+   "across": 3.5,
+   "t": "10:35:23"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 19,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:23"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 19,
+   "seconds": 11.6,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:34"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",371.07, 622.57, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.2,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 13,
+   "lines": 1,
+   "err_mm": 0.297,
+   "err_deg": 0.005,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": -1.5,
+   "across": 3.5,
+   "t": "10:35:34"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 20,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:35:34"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 20,
+   "seconds": 33.2,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:08"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.72, 622.93, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.21,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 13,
+   "lines": 1,
+   "err_mm": 0.27,
+   "err_deg": 0.014,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 1,
+   "along": -1.5,
+   "across": 4.0,
+   "t": "10:36:08"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 21,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:08"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 21,
+   "seconds": 8.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:17"
+  },
+  {
+   "event": "accuracy_nudge_ok",
+   "tile": 1,
+   "along": -1.5,
+   "across": 4.0,
+   "t": "10:36:17"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",370.72, 622.93, 210.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.13,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 75,
+   "lines": 1,
+   "err_mm": 0.01,
+   "err_deg": 0.001,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 1,
+   "camera_xy": [
+    372.4353535710509,
+    619.0178212681013
+   ],
+   "jog_xyz": [
+    370.7198376082923,
+    622.9302380380174,
+    145.0
+   ],
+   "t": "10:36:18"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",90.09, 344.14, 210.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.35,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 91,
+   "lines": 1,
+   "err_mm": 0.034,
+   "err_deg": 0.004,
+   "max_gap_s": 0.034
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",90.09, 344.14, 145.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.11,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 74,
+   "lines": 1,
+   "err_mm": 0.016,
+   "err_deg": 0.001,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "attention_wait",
+   "seq": 22,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:20"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 22,
+   "seconds": 13.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:34"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",89.39, 344.85, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.28,
+   "expected_s": 0.23,
+   "project_speed": 100,
+   "messages": 19,
+   "lines": 1,
+   "err_mm": 0.042,
+   "err_deg": 0.006,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 1.0,
+   "t": "10:36:34"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 23,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:34"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 23,
+   "seconds": 5.5,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:40"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",89.04, 345.21, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 12,
+   "lines": 1,
+   "err_mm": 0.326,
+   "err_deg": 0.008,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 1.5,
+   "t": "10:36:40"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 24,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:40"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 24,
+   "seconds": 1.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:42"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",88.70, 345.57, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.08,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.499,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 2.0,
+   "t": "10:36:42"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 25,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:42"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 25,
+   "seconds": 1.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:44"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",88.35, 345.93, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.16,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 10,
+   "lines": 1,
+   "err_mm": 0.412,
+   "err_deg": 0.01,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 2.5,
+   "t": "10:36:44"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 26,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:44"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 26,
+   "seconds": 1.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:46"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",88.00, 346.29, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.21,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 14,
+   "lines": 1,
+   "err_mm": 0.247,
+   "err_deg": 0.008,
+   "max_gap_s": 0.034
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 3.0,
+   "t": "10:36:46"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 27,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:46"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 27,
+   "seconds": 1.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:48"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",87.65, 346.65, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 14,
+   "lines": 1,
+   "err_mm": 0.499,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 3.5,
+   "t": "10:36:48"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 28,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:48"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 28,
+   "seconds": 2.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:50"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",87.30, 347.00, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 13,
+   "lines": 1,
+   "err_mm": 0.49,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.0,
+   "across": 4.0,
+   "t": "10:36:50"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 29,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:36:50"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 29,
+   "seconds": 25.2,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:16"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",86.94, 346.65, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 0.5,
+   "across": 4.0,
+   "t": "10:37:16"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 30,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:16"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 30,
+   "seconds": 2.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:18"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",86.58, 346.31, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.08,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 8,
+   "lines": 1,
+   "err_mm": 0.488,
+   "err_deg": 0.002,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 1.0,
+   "across": 4.0,
+   "t": "10:37:18"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 31,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:18"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 31,
+   "seconds": 4.4,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:22"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",86.23, 345.96, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 20,
+   "lines": 1,
+   "err_mm": 0.353,
+   "err_deg": 0.004,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 17,
+   "along": 1.5,
+   "across": 4.0,
+   "t": "10:37:22"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 32,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:22"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 32,
+   "seconds": 5.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:28"
+  },
+  {
+   "event": "accuracy_nudge_ok",
+   "tile": 17,
+   "along": 1.5,
+   "across": 4.0,
+   "t": "10:37:28"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",86.23, 345.96, 210.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.11,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 74,
+   "lines": 1,
+   "err_mm": 0.06,
+   "err_deg": 0.003,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 17,
+   "camera_xy": [
+    90.09042557332707,
+    344.1373222282639
+   ],
+   "jog_xyz": [
+    86.22536553349566,
+    345.95702299720875,
+    145.0
+   ],
+   "t": "10:37:29"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",300.13, 551.77, 210.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.02,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 68,
+   "lines": 1,
+   "err_mm": 0.148,
+   "err_deg": 0.005,
+   "max_gap_s": 0.034
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",300.13, 551.77, 145.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.11,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 74,
+   "lines": 1,
+   "err_mm": 0.033,
+   "err_deg": 0.003,
+   "max_gap_s": 0.035
+  },
+  {
+   "event": "attention_wait",
+   "seq": 33,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:31"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 33,
+   "seconds": 22.4,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:54"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",299.79, 552.13, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.497,
+   "err_deg": 0.001,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 0.5,
+   "t": "10:37:54"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 34,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:54"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 34,
+   "seconds": 2.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:56"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",299.44, 552.49, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 15,
+   "lines": 1,
+   "err_mm": 0.495,
+   "err_deg": 0.001,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 1.0,
+   "t": "10:37:56"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 35,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:56"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 35,
+   "seconds": 2.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:58"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",299.09, 552.84, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.08,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 5,
+   "lines": 1,
+   "err_mm": 0.5,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 1.5,
+   "t": "10:37:58"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 36,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:37:58"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 36,
+   "seconds": 1.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:00"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.74, 553.20, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.17,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 19,
+   "lines": 1,
+   "err_mm": 0.301,
+   "err_deg": 0.01,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 2.0,
+   "t": "10:38:00"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 37,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:00"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 37,
+   "seconds": 2.4,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:03"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.39, 553.56, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.16,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 11,
+   "lines": 1,
+   "err_mm": 0.326,
+   "err_deg": 0.012,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 2.5,
+   "t": "10:38:03"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 38,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:03"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 38,
+   "seconds": 2.6,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:06"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.04, 553.92, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.17,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 20,
+   "lines": 1,
+   "err_mm": 0.256,
+   "err_deg": 0.009,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 3.0,
+   "t": "10:38:06"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 39,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:06"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 39,
+   "seconds": 10.2,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:16"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",297.69, 554.28, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.491,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": 0.0,
+   "across": 3.5,
+   "t": "10:38:16"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 40,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:16"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 40,
+   "seconds": 15.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:31"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.05, 554.63, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.21,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 22,
+   "lines": 1,
+   "err_mm": 0.169,
+   "err_deg": 0.004,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": -0.5,
+   "across": 3.5,
+   "t": "10:38:31"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 41,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:31"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 41,
+   "seconds": 7.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:39"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.41, 554.97, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.002,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 5,
+   "along": -1.0,
+   "across": 3.5,
+   "t": "10:38:39"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 42,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:39"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 42,
+   "seconds": 4.6,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:44"
+  },
+  {
+   "event": "accuracy_nudge_ok",
+   "tile": 5,
+   "along": -1.0,
+   "across": 3.5,
+   "t": "10:38:44"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",298.41, 554.97, 210.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.11,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 74,
+   "lines": 1,
+   "err_mm": 0.005,
+   "err_deg": 0.003,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 5,
+   "camera_xy": [
+    300.13418899243857,
+    551.769623407659
+   ],
+   "jog_xyz": [
+    298.40920168366307,
+    554.9749968312343,
+    145.0
+   ],
+   "t": "10:38:45"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",158.69, 413.93, 210.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.84,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 56,
+   "lines": 1,
+   "err_mm": 0.079,
+   "err_deg": 0.006,
+   "max_gap_s": 0.033
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",158.69, 413.93, 145.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.09,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 73,
+   "lines": 1,
+   "err_mm": 0.073,
+   "err_deg": 0.008,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "attention_wait",
+   "seq": 43,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:38:47"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 43,
+   "seconds": 25.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:13"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",157.99, 414.64, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.3,
+   "expected_s": 0.23,
+   "project_speed": 100,
+   "messages": 20,
+   "lines": 1,
+   "err_mm": 0.052,
+   "err_deg": 0.006,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 1.0,
+   "t": "10:39:13"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 44,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:13"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 44,
+   "seconds": 2.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:16"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",157.64, 415.00, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.18,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 20,
+   "lines": 1,
+   "err_mm": 0.255,
+   "err_deg": 0.016,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 1.5,
+   "t": "10:39:16"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 45,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:16"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 45,
+   "seconds": 2.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:19"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",157.29, 415.36, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.5,
+   "err_deg": 0.0,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 2.0,
+   "t": "10:39:19"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 46,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:19"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 46,
+   "seconds": 3.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:22"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",156.95, 415.72, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.07,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 5,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 2.5,
+   "t": "10:39:22"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 47,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:22"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 47,
+   "seconds": 2.2,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:24"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",156.60, 416.08, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.17,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 11,
+   "lines": 1,
+   "err_mm": 0.411,
+   "err_deg": 0.011,
+   "max_gap_s": 0.033
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 3.0,
+   "t": "10:39:25"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 48,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:25"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 48,
+   "seconds": 3.1,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:28"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",156.25, 416.44, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.21,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 14,
+   "lines": 1,
+   "err_mm": 0.254,
+   "err_deg": 0.01,
+   "max_gap_s": 0.032
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 3.5,
+   "t": "10:39:28"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 49,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:28"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 49,
+   "seconds": 3.7,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:32"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",155.90, 416.79, 145.00, 180.00, 0.00, 133.43,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.07,
+   "expected_s": 0.22,
+   "project_speed": 100,
+   "messages": 5,
+   "lines": 1,
+   "err_mm": 0.498,
+   "err_deg": 0.001,
+   "max_gap_s": 0.03
+  },
+  {
+   "event": "accuracy_nudge",
+   "tile": 13,
+   "along": 0.0,
+   "across": 4.0,
+   "t": "10:39:32"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 50,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:39:32"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 50,
+   "seconds": 36.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "10:40:09"
+  },
+  {
+   "event": "accuracy_nudge_ok",
+   "tile": 13,
+   "along": 0.0,
+   "across": 4.0,
+   "t": "10:40:09"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",155.90, 416.79, 210.00, 180.00, 0.00, 133.43,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.06,
+   "expected_s": 1.01,
+   "project_speed": 100,
+   "messages": 71,
+   "lines": 1,
+   "err_mm": 0.012,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 13,
+   "camera_xy": [
+    158.68898216616392,
+    413.927309636185
+   ],
+   "jog_xyz": [
+    155.89869416486894,
+    416.79336840561547,
+    145.0
+   ],
+   "t": "10:40:10"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.75,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 117,
+   "lines": 1,
+   "err_mm": 0.09,
+   "err_deg": 0.009,
+   "max_gap_s": 0.033
+  }
+ ],
+ "method": "jog",
+ "calib_id": "1207_single_acc1210",
+ "look": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "row_deg": -135.77,
+  "pitch_mm": 24.649,
+  "row_length_mm": 419.0,
+  "n_seams": 16,
+  "n_seams_expected": 16,
+  "width_sd_mm": 0.149,
+  "line_resid_mm": 0.31,
+  "max_line_dev_mm": 0.62,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 37.0,
+   "p95": 170.0,
+   "p99": 172.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 1.0,
+  "centres_xy": [
+   [
+    372.44,
+    619.02
+   ],
+   [
+    354.09,
+    602.43
+   ],
+   [
+    336.03,
+    585.57
+   ],
+   [
+    318.05,
+    568.77
+   ],
+   [
+    300.13,
+    551.77
+   ],
+   [
+    282.22,
+    534.76
+   ],
+   [
+    264.3,
+    517.76
+   ],
+   [
+    246.18,
+    500.83
+   ],
+   [
+    229.23,
+    482.82
+   ],
+   [
+    211.6,
+    465.52
+   ],
+   [
+    193.54,
+    448.66
+   ],
+   [
+    175.98,
+    431.44
+   ],
+   [
+    158.69,
+    413.93
+   ],
+   [
+    141.47,
+    396.49
+   ],
+   [
+    124.88,
+    378.54
+   ],
+   [
+    107.46,
+    361.45
+   ],
+   [
+    90.09,
+    344.14
+   ]
+  ],
+  "problems": []
+ },
+ "scale": 1.0,
+ "along_row_error_mm": {
+  "1": -1.5,
+  "5": -1.0,
+  "9": -0.5,
+  "13": -0.0,
+  "17": 1.5
+ },
+ "stage1": {
+  "fit": [
+   1,
+   9,
+   17
+  ],
+  "test": [
+   5,
+   13
+  ],
+  "corr": {
+   "offset_only": {
+    "d_st": [
+     -0.17294940307296733,
+     3.666375693542451
+    ],
+    "f": 1.0,
+    "rms_mm": 1.333,
+    "resid_st": [
+     [
+      -1.33,
+      0.33
+     ],
+     [
+      -0.33,
+      -0.67
+     ],
+     [
+      1.67,
+      0.34
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     -0.2300035766696117,
+     2.7584989002368725
+    ],
+    "f": 1.0075905126624713,
+    "rms_mm": 0.535,
+    "resid_st": [
+     [
+      0.16,
+      0.34
+     ],
+     [
+      -0.34,
+      -0.68
+     ],
+     [
+      0.17,
+      0.34
+     ]
+    ]
+   },
+   "used": "with_scale"
+  },
+  "ok": true,
+  "errors": {
+   "1": [
+    0.16,
+    0.34
+   ],
+   "9": [
+    -0.34,
+    -0.68
+   ],
+   "17": [
+    0.17,
+    0.34
+   ],
+   "5": [
+    -0.09,
+    -0.18
+   ],
+   "13": [
+    -0.58,
+    0.32
+   ]
+  }
+ },
+ "new_calib": {
+  "calib_id": "1207_single_acc1215",
+  "_comment": "Guide-free calibration (D16 item 1): one image (data/lab_1207/camera/top_touch_45.png) at vision.top.pose over the old method-B guide. row = the reference frame in robot X, Y (old method-B tile 1 / tile 17), not a guide on the table. ESTIMATED: zc_mm (camera height above the table) and the nadir (table point below the camera, assumed at the image centre). The per-look scale self-correction (the touching row as a ruler) and the lab B accuracy test (offset) correct both; the refined calibration gets a new calib_id.",
+  "date": "2026-12-10",
+  "made_at": "16:08:25",
+  "source_image": "data/lab_1207/camera/top_touch_45.png",
+  "pose": [
+   252.83,
+   478.28,
+   682.27,
+   -179.99,
+   0.0,
+   45.0
+  ],
+  "k1": 0.01606475498667526,
+  "model": [
+   0.24062117013755013,
+   -0.00175486527451112,
+   -21.41494489504448,
+   -333.0185453862765
+  ],
+  "size": [
+   2592,
+   1944
+  ],
+  "row": [
+   [
+    457.65,
+    678.37
+   ],
+   [
+    48.02,
+    278.2
+   ]
+  ],
+  "nadir_xy": [
+   319.54442881327725,
+   401.68608452314504
+  ],
+  "nadir_guide": [
+   292.1358206500453,
+   -101.40907340834417
+  ],
+  "zc_mm": 700.0,
+  "estimated": [
+   "zc_mm",
+   "nadir_xy"
+  ],
+  "fit": {
+   "n": 40,
+   "by_kind": {
+    "cross": 7,
+    "bar": 33
+   },
+   "rms_mm": 0.2,
+   "max_mm": 0.47,
+   "k1": 0.01606,
+   "mm_per_px": 0.24258,
+   "rotation_deg": -0.418,
+   "missing": 7,
+   "group_offsets_mm": {
+    "bar@273": [
+     0.86,
+     2.44
+    ],
+    "bar@488": [
+     0.7,
+     0.74
+    ],
+    "bar@6": [
+     -0.43,
+     1.18
+    ]
+   }
+  },
+  "post": {
+   "d_st": [
+    -0.22786400811048135,
+    2.7584555780945816
+   ],
+   "f": 1.0075905126624713
+  },
+  "scale_from_look": 0.991968,
+  "note": "corrected by the accuracy test 2026-12-10 (from 1207_single, the look's scale x0.9920 included; scale fixed from now on)"
+ },
+ "result": {
+  "calib_id": "1207_single_acc1215",
+  "passed": true,
+  "why": "tiles [5, 13] within the limits",
+  "date": "2026-12-15",
+  "at": "10:40:12",
+  "along_max_mm": 0.58,
+  "across_max_mm": 0.32,
+  "tested_xy": [
+   [
+    370.72,
+    622.93
+   ],
+   [
+    298.41,
+    554.97
+   ],
+   [
+    227.5,
+    485.31
+   ],
+   [
+    155.9,
+    416.79
+   ],
+   [
+    86.23,
+    345.96
+   ]
+  ],
+  "from_calib_id": "1207_single_acc1210",
+  "correction": {
+   "offset_only": {
+    "d_st": [
+     -0.17294940307296733,
+     3.666375693542451
+    ],
+    "f": 1.0,
+    "rms_mm": 1.333,
+    "resid_st": [
+     [
+      -1.33,
+      0.33
+     ],
+     [
+      -0.33,
+      -0.67
+     ],
+     [
+      1.67,
+      0.34
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     -0.2300035766696117,
+     2.7584989002368725
+    ],
+    "f": 1.0075905126624713,
+    "rms_mm": 0.535,
+    "resid_st": [
+     [
+      0.16,
+      0.34
+     ],
+     [
+      -0.34,
+      -0.68
+     ],
+     [
+      0.17,
+      0.34
+     ]
+    ]
+   },
+   "used": "with_scale"
+  },
+  "dry_run": false
+ },
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "  5. The 17 tiles stand pushed together, no gaps (placement said OK); nobody touches them now.",
+  "  6. The arm will go down to 5 mm above one tile top at a time; then you jog it in TMflow.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 100 % (as robot.project_speed_pct).",
+  "",
+  "Tile 9: the arm is above where the camera sees its centre (229.23, 482.82).",
+  "Do NOT press Stop in TMflow (12/14: the next command was refused). Move the arm with keys (Z stays 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top:",
+  "  a 0.5 / a -0.5 / a 2 / a -2   along the row (+ = toward tile 17)",
+  "  c 0.5 / c -0.5 / c 2 / c -2   across (+ = toward the webcam / tile faces)",
+  "  ok = on the centre now. r = ruler method, q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +0.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -0.5 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 1: the arm is above where the camera sees its centre (372.44, 619.02).",
+  "Do NOT press Stop in TMflow (12/14: the next command was refused). Move the arm with keys (Z stays 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top:",
+  "  a 0.5 / a -0.5 / a 2 / a -2   along the row (+ = toward tile 17)",
+  "  c 0.5 / c -0.5 / c 2 / c -2   across (+ = toward the webcam / tile faces)",
+  "  ok = on the centre now. r = ruler method, q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +0.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -0.5 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -1.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -1.5 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -1.5 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 17: the arm is above where the camera sees its centre (90.09, 344.14).",
+  "Do NOT press Stop in TMflow (12/14: the next command was refused). Move the arm with keys (Z stays 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top:",
+  "  a 0.5 / a -0.5 / a 2 / a -2   along the row (+ = toward tile 17)",
+  "  c 0.5 / c -0.5 / c 2 / c -2   across (+ = toward the webcam / tile faces)",
+  "  ok = on the centre now. r = ruler method, q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.5 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +1.0 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +1.5 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 5: the arm is above where the camera sees its centre (300.13, 551.77).",
+  "Do NOT press Stop in TMflow (12/14: the next command was refused). Move the arm with keys (Z stays 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top:",
+  "  a 0.5 / a -0.5 / a 2 / a -2   along the row (+ = toward tile 17)",
+  "  c 0.5 / c -0.5 / c 2 / c -2   across (+ = toward the webcam / tile faces)",
+  "  ok = on the centre now. r = ruler method, q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +0.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -0.5 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along -1.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  a MM / c MM / ok (X Y Z, r = ruler, q = stop):   \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 13: the arm is above where the camera sees its centre (158.69, 413.93).",
+  "Do NOT press Stop in TMflow (12/14: the next command was refused). Move the arm with keys (Z stays 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top:",
+  "  a 0.5 / a -0.5 / a 2 / a -2   along the row (+ = toward tile 17)",
+  "  c 0.5 / c -0.5 / c 2 / c -2   across (+ = toward the webcam / tile faces)",
+  "  ok = on the centre now. r = ruler method, q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +1.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +2.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +3.5 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "  moved: along +0.0 mm, across +4.0 mm from the camera point",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  a MM / c MM / ok (X Y Z, r = ruler, q = stop):  \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "along-row error before the correction, real - camera [mm] (+ = the tile is really nearer tile 17):",
+  "  tile 1 -1.50   tile 5 -1.00   tile 9 -0.50   tile 13 -0.00   tile 17 +1.50",
+  "  tile 17 - tile 1 = +3.00 mm (about 0: a fixed offset; larger: a scale error)",
+  "",
+  "fit on tiles [1, 9, 17] (with_scale): rms 0.54 mm",
+  "  tile  1 fit   along  +0.2  across  +0.3 mm",
+  "  tile  9 fit   along  -0.3  across  -0.7 mm",
+  "  tile 17 fit   along  +0.2  across  +0.3 mm",
+  "  tile  5 test  along  -0.1  across  -0.2 mm  OK",
+  "  tile 13 test  along  -0.6  across  +0.3 mm  OK",
+  "limits: along +-3.4, across +-6.0 mm",
+  "new calibration 1207_single_acc1215 saved: config/top_calib_1207_single_acc1215.json",
+  "",
+  "ACCURACY TEST: PASS (tiles [5, 13] within the limits)"
+ ]
+}

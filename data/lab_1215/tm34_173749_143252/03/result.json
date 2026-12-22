@@ -1,0 +1,85 @@
+{
+  "result": "5s",
+  "description": "五條",
+  "frames": [
+    {
+      "status": "5s",
+      "regions": 1,
+      "lost_px": 148,
+      "tile": "5s",
+      "score": 0.897,
+      "margin": 0.12,
+      "runner_up": "4s",
+      "accepted": true,
+      "center": [
+        1056.4,
+        532.6
+      ],
+      "quad": [
+        [
+          991.0,
+          484.0
+        ],
+        [
+          1123.0,
+          485.0
+        ],
+        [
+          1123.0,
+          583.0
+        ],
+        [
+          989.0,
+          581.0
+        ]
+      ],
+      "zh": "五條",
+      "runner_zh": "四條",
+      "reason": "best 5s score 0.897 margin 0.120"
+    },
+    {
+      "status": "5s",
+      "regions": 1,
+      "lost_px": 187,
+      "tile": "5s",
+      "score": 0.931,
+      "margin": 0.135,
+      "runner_up": "4s",
+      "accepted": true,
+      "center": [
+        1056.5,
+        532.5
+      ],
+      "quad": [
+        [
+          991.0,
+          484.0
+        ],
+        [
+          1124.0,
+          486.0
+        ],
+        [
+          1123.0,
+          582.0
+        ],
+        [
+          990.0,
+          581.0
+        ]
+      ],
+      "zh": "五條",
+      "runner_zh": "四條",
+      "reason": "best 5s score 0.931 margin 0.135"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_03a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_03b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tm34.1"
+}

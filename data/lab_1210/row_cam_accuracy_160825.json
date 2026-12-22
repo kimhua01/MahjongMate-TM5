@@ -1,0 +1,962 @@
+{
+ "test": "accuracy",
+ "dry_run": false,
+ "config": "/dev/fd/63 + lab_values",
+ "events": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:02:54"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:02:54"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:02:54"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 4.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:02:59"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 60,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 60,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     0.0,
+     2.3562
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single",
+   "problems": [],
+   "scale_factor": 0.99197,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.02,
+   "pitch_mm": 24.699,
+   "row_length_mm": 419.9,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.147,
+   "line_resid_mm": 1.14,
+   "max_line_dev_mm": 2.38,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 13.0,
+    "p95": 169.0,
+    "p99": 172.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     399.09,
+     615.39
+    ],
+    [
+     379.96,
+     599.75
+    ],
+    [
+     361.82,
+     582.84
+    ],
+    [
+     343.2,
+     566.59
+    ],
+    [
+     325.07,
+     549.96
+    ],
+    [
+     306.46,
+     533.71
+    ],
+    [
+     288.45,
+     516.65
+    ],
+    [
+     269.35,
+     500.77
+    ],
+    [
+     252.3,
+     482.69
+    ],
+    [
+     234.29,
+     465.64
+    ],
+    [
+     216.09,
+     448.94
+    ],
+    [
+     198.43,
+     431.67
+    ],
+    [
+     180.08,
+     415.12
+    ],
+    [
+     162.16,
+     398.42
+    ],
+    [
+     145.13,
+     380.9
+    ],
+    [
+     127.34,
+     364.05
+    ],
+    [
+     110.09,
+     346.06
+    ]
+   ],
+   "scale_mode": "per_look",
+   "raw_pitch_mm": 24.9,
+   "scale_error_pct": 0.81,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/accuracy_top_160312.jpg",
+   "t": "16:03:12"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.30, 482.69, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",252.30, 482.69, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "accuracy_jog",
+   "boxes": [
+    9
+   ],
+   "question": "tile 9  X Y Z (r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:03:19"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "no clap",
+   "reason": "not at the photo pose or the top pose",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:03:19"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 83.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:04:43"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",252.30, 482.69, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 9,
+   "camera_xy": [
+    252.30002689719083,
+    482.6912656563884
+   ],
+   "jog_xyz": [
+    252.3,
+    482.69,
+    145.0
+   ],
+   "t": "16:04:45"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",399.09, 615.39, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",399.09, 615.39, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 3,
+   "kind": "accuracy_jog",
+   "boxes": [
+    1
+   ],
+   "question": "tile 1  X Y Z (r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:04:49"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "no clap",
+   "reason": "not at the photo pose or the top pose",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:04:49"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 3,
+   "seconds": 122.0,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:06:51"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",399.09, 615.39, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 1,
+   "camera_xy": [
+    399.0926719397293,
+    615.3883254115556
+   ],
+   "jog_xyz": [
+    399.09,
+    615.39,
+    145.0
+   ],
+   "t": "16:06:53"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",110.09, 346.06, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",110.09, 346.06, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 4,
+   "kind": "accuracy_jog",
+   "boxes": [
+    17
+   ],
+   "question": "tile 17  X Y Z (r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:06:57"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 4,
+   "result": "no clap",
+   "reason": "not at the photo pose or the top pose",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:06:57"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 4,
+   "seconds": 30.9,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:07:28"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",110.09, 346.06, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 17,
+   "camera_xy": [
+    110.09176785599277,
+    346.06495279271394
+   ],
+   "jog_xyz": [
+    110.09,
+    346.06,
+    145.0
+   ],
+   "t": "16:07:30"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",325.07, 549.96, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",325.07, 549.96, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 5,
+   "kind": "accuracy_jog",
+   "boxes": [
+    5
+   ],
+   "question": "tile 5  X Y Z (r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:07:34"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 5,
+   "result": "no clap",
+   "reason": "not at the photo pose or the top pose",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:07:34"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 5,
+   "seconds": 26.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:08:01"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",325.07, 549.96, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 5,
+   "camera_xy": [
+    325.0716929151784,
+    549.9612784776057
+   ],
+   "jog_xyz": [
+    325.07,
+    549.96,
+    145.0
+   ],
+   "t": "16:08:03"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",180.08, 415.12, 210.00, 180.00, 0.00, 132.18,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",180.08, 415.12, 145.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "attention_wait",
+   "seq": 6,
+   "kind": "accuracy_jog",
+   "boxes": [
+    13
+   ],
+   "question": "tile 13  X Y Z (r = ruler, q = stop):",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:08:07"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 6,
+   "result": "no clap",
+   "reason": "not at the photo pose or the top pose",
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:08:07"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 6,
+   "seconds": 12.8,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "16:08:20"
+  },
+  {
+   "kind": "send_script",
+   "script": "Line(\"CAR\",180.08, 415.12, 210.00, 180.00, 0.00, 132.18,80,200,0,false)",
+   "ok": true
+  },
+  {
+   "event": "accuracy_point",
+   "tile": 13,
+   "camera_xy": [
+    180.08373300452737,
+    415.11866102693267
+   ],
+   "jog_xyz": [
+    180.08,
+    415.12,
+    145.0
+   ],
+   "t": "16:08:22"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  }
+ ],
+ "method": "jog",
+ "calib_id": "1207_single",
+ "look": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "row_deg": -137.02,
+  "pitch_mm": 24.699,
+  "row_length_mm": 419.9,
+  "n_seams": 16,
+  "n_seams_expected": 16,
+  "width_sd_mm": 0.147,
+  "line_resid_mm": 1.14,
+  "max_line_dev_mm": 2.38,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 13.0,
+   "p95": 169.0,
+   "p99": 172.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 0.99197,
+  "centres_xy": [
+   [
+    399.09,
+    615.39
+   ],
+   [
+    379.96,
+    599.75
+   ],
+   [
+    361.82,
+    582.84
+   ],
+   [
+    343.2,
+    566.59
+   ],
+   [
+    325.07,
+    549.96
+   ],
+   [
+    306.46,
+    533.71
+   ],
+   [
+    288.45,
+    516.65
+   ],
+   [
+    269.35,
+    500.77
+   ],
+   [
+    252.3,
+    482.69
+   ],
+   [
+    234.29,
+    465.64
+   ],
+   [
+    216.09,
+    448.94
+   ],
+   [
+    198.43,
+    431.67
+   ],
+   [
+    180.08,
+    415.12
+   ],
+   [
+    162.16,
+    398.42
+   ],
+   [
+    145.13,
+    380.9
+   ],
+   [
+    127.34,
+    364.05
+   ],
+   [
+    110.09,
+    346.06
+   ]
+  ],
+  "problems": []
+ },
+ "scale": 0.9919678714859297,
+ "stage1": {
+  "fit": [
+   1,
+   9,
+   17
+  ],
+  "test": [
+   5,
+   13
+  ],
+  "corr": {
+   "offset_only": {
+    "d_st": [
+     0.0021234504813634203,
+     -4.2995782261190385e-05
+    ],
+    "f": 1.0,
+    "rms_mm": 0.003,
+    "resid_st": [
+     [
+      -0.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     0.0022079002845316587,
+     -0.0010440794777794027
+    ],
+    "f": 1.0000097258641574,
+    "rms_mm": 0.002,
+    "resid_st": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0
+     ]
+    ]
+   },
+   "used": "offset_only"
+  },
+  "ok": true,
+  "errors": {
+   "1": [
+    -0.0,
+    0.0
+   ],
+   "9": [
+    -0.0,
+    -0.0
+   ],
+   "17": [
+    0.0,
+    -0.0
+   ],
+   "5": [
+    -0.0,
+    0.0
+   ],
+   "13": [
+    -0.0,
+    0.0
+   ]
+  }
+ },
+ "new_calib": {
+  "calib_id": "1207_single_acc1210",
+  "_comment": "Guide-free calibration (D16 item 1): one image (data/lab_1207/camera/top_touch_45.png) at vision.top.pose over the old method-B guide. row = the reference frame in robot X, Y (old method-B tile 1 / tile 17), not a guide on the table. ESTIMATED: zc_mm (camera height above the table) and the nadir (table point below the camera, assumed at the image centre). The per-look scale self-correction (the touching row as a ruler) and the lab B accuracy test (offset) correct both; the refined calibration gets a new calib_id.",
+  "date": "2026-12-07",
+  "made_at": "20:25:50",
+  "source_image": "data/lab_1207/camera/top_touch_45.png",
+  "pose": [
+   252.83,
+   478.28,
+   682.27,
+   -179.99,
+   0.0,
+   45.0
+  ],
+  "k1": 0.01606475498667526,
+  "model": [
+   0.24062117013755013,
+   -0.00175486527451112,
+   -21.41494489504448,
+   -333.0185453862765
+  ],
+  "size": [
+   2592,
+   1944
+  ],
+  "row": [
+   [
+    457.65,
+    678.37
+   ],
+   [
+    48.02,
+    278.2
+   ]
+  ],
+  "nadir_xy": [
+   319.54442881327725,
+   401.68608452314504
+  ],
+  "nadir_guide": [
+   292.1358206500453,
+   -101.40907340834417
+  ],
+  "zc_mm": 700.0,
+  "estimated": [
+   "zc_mm",
+   "nadir_xy"
+  ],
+  "fit": {
+   "n": 40,
+   "by_kind": {
+    "cross": 7,
+    "bar": 33
+   },
+   "rms_mm": 0.2,
+   "max_mm": 0.47,
+   "k1": 0.01606,
+   "mm_per_px": 0.24258,
+   "rotation_deg": -0.418,
+   "missing": 7,
+   "group_offsets_mm": {
+    "bar@273": [
+     0.86,
+     2.44
+    ],
+    "bar@488": [
+     0.7,
+     0.74
+    ],
+    "bar@6": [
+     -0.43,
+     1.18
+    ]
+   }
+  },
+  "post": {
+   "d_st": [
+    0.0021234504813634203,
+    -4.2995782261190385e-05
+   ],
+   "f": 1.0
+  }
+ },
+ "result": {
+  "calib_id": "1207_single_acc1210",
+  "passed": true,
+  "why": "tiles [5, 13] within the limits",
+  "date": "2026-12-10",
+  "at": "16:08:25",
+  "along_max_mm": 0.0,
+  "across_max_mm": 0.0,
+  "tested_xy": [
+   [
+    399.09,
+    615.39
+   ],
+   [
+    325.07,
+    549.96
+   ],
+   [
+    252.3,
+    482.69
+   ],
+   [
+    180.08,
+    415.12
+   ],
+   [
+    110.09,
+    346.06
+   ]
+  ],
+  "from_calib_id": "1207_single",
+  "correction": {
+   "offset_only": {
+    "d_st": [
+     0.0021234504813634203,
+     -4.2995782261190385e-05
+    ],
+    "f": 1.0,
+    "rms_mm": 0.003,
+    "resid_st": [
+     [
+      -0.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0
+     ]
+    ]
+   },
+   "with_scale": {
+    "d_st": [
+     0.0022079002845316587,
+     -0.0010440794777794027
+    ],
+    "f": 1.0000097258641574,
+    "rms_mm": 0.002,
+    "resid_st": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      -0.0
+     ]
+    ]
+   },
+   "used": "offset_only"
+  },
+  "dry_run": false
+ },
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "  5. The 17 tiles stand pushed together, no gaps (placement said OK); nobody touches them now.",
+  "  6. The arm will go down to 5 mm above one tile top at a time; then you jog it in TMflow.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "",
+  "Tile 9: the arm is above where the camera sees its centre (252.30, 482.69).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 9  X Y Z (r = ruler, q = stop):                     \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 1: the arm is above where the camera sees its centre (399.09, 615.39).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 1  X Y Z (r = ruler, q = stop):                     \u001b[0m",
+  "\u001b[1;97;41m#  格子：1                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 17: the arm is above where the camera sees its centre (110.09, 346.06).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 17  X Y Z (r = ruler, q = stop):                    \u001b[0m",
+  "\u001b[1;97;41m#  格子：17                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 5: the arm is above where the camera sees its centre (325.07, 549.96).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 5  X Y Z (r = ruler, q = stop):                     \u001b[0m",
+  "\u001b[1;97;41m#  格子：5                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "Tile 13: the arm is above where the camera sees its centre (180.08, 415.12).",
+  "In TMflow, jog X and Y only (keep Z at 145, about 5 mm above the tile top) until the fingertip centre is over the centre of the tile top. Then type X Y Z exactly as TMflow shows them.",
+  "If TMflow does not let you jog: type r (ruler from now on). q = stop (the arm rises first).",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  tile 13  X Y Z (r = ruler, q = stop):                    \u001b[0m",
+  "\u001b[1;97;41m#  格子：13                                                    \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "fit on tiles [1, 9, 17] (offset_only): rms 0.00 mm",
+  "  tile  1 fit   along  -0.0  across  +0.0 mm",
+  "  tile  9 fit   along  -0.0  across  -0.0 mm",
+  "  tile 17 fit   along  +0.0  across  -0.0 mm",
+  "  tile  5 test  along  -0.0  across  +0.0 mm  OK",
+  "  tile 13 test  along  -0.0  across  +0.0 mm  OK",
+  "limits: along +-3.4, across +-6.0 mm",
+  "new calibration 1207_single_acc1210 saved: config/top_calib_1207_single_acc1210.json",
+  "",
+  "ACCURACY TEST: PASS (tiles [5, 13] within the limits)"
+ ]
+}

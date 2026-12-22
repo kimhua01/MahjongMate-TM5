@@ -1,0 +1,671 @@
+{
+ "test": "place",
+ "dry_run": false,
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/mahjongmate.json + lab_values",
+ "looks": [
+  {
+   "problems": [],
+   "summary": {
+    "standing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "row_deg": -135.67,
+    "pitch_mm": 24.644,
+    "row_length_mm": 419.0,
+    "n_seams": 15,
+    "n_seams_expected": 15,
+    "width_sd_mm": 0.133,
+    "line_resid_mm": 0.29,
+    "max_line_dev_mm": 0.6,
+    "exposure": {
+     "saturated": 0.0,
+     "p5": 38.0,
+     "p95": 170.0,
+     "p99": 173.0
+    },
+    "exposure_state": "ok",
+    "stretched": false,
+    "scale_factor": 1.0,
+    "centres_xy": [
+     [
+      372.48,
+      618.87
+     ],
+     [
+      354.16,
+      602.25
+     ],
+     [
+      336.0,
+      585.5
+     ],
+     [
+      318.05,
+      568.67
+     ],
+     [
+      300.24,
+      551.71
+     ],
+     [
+      282.22,
+      534.81
+     ],
+     [
+      264.26,
+      517.7
+     ],
+     [
+      246.38,
+      500.66
+     ],
+     [
+      229.33,
+      482.76
+     ],
+     [
+      211.72,
+      465.44
+     ],
+     [
+      193.77,
+      448.61
+     ],
+     [
+      176.24,
+      431.36
+     ],
+     [
+      158.92,
+      414.03
+     ],
+     [
+      141.73,
+      396.55
+     ],
+     [
+      125.11,
+      378.5
+     ],
+     [
+      107.63,
+      361.3
+     ],
+     [
+      90.29,
+      343.22
+     ]
+    ],
+    "problems": []
+   },
+   "advice": [
+    "位置還不行（TM 相機只找到 16 張牌）：",
+    "請確認 17 張牌都站好、互相貼緊"
+   ],
+   "detail": {
+    "reference": "tested tiles",
+    "slot9_along_mm": 17.1,
+    "slot9_across_mm": 18.7,
+    "tile1_end_across_mm": 2.0,
+    "tiles_found": 16,
+    "renumbered_by": 0,
+    "pitch_mm": 24.7,
+    "turn_deg": 1.35,
+    "far_mm": 20.2,
+    "reach": [],
+    "out_of_view": [],
+    "fails": [],
+    "moves": []
+   },
+   "ok": false
+  },
+  {
+   "problems": [],
+   "summary": {
+    "standing": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "row_deg": -135.75,
+    "pitch_mm": 24.641,
+    "row_length_mm": 418.9,
+    "n_seams": 16,
+    "n_seams_expected": 16,
+    "width_sd_mm": 0.141,
+    "line_resid_mm": 0.3,
+    "max_line_dev_mm": 0.61,
+    "exposure": {
+     "saturated": 0.0,
+     "p5": 39.0,
+     "p95": 175.0,
+     "p99": 178.0
+    },
+    "exposure_state": "ok",
+    "stretched": false,
+    "scale_factor": 1.0,
+    "centres_xy": [
+     [
+      372.4,
+      618.92
+     ],
+     [
+      354.21,
+      602.32
+     ],
+     [
+      336.17,
+      585.58
+     ],
+     [
+      318.2,
+      568.63
+     ],
+     [
+      300.22,
+      551.69
+     ],
+     [
+      282.25,
+      534.74
+     ],
+     [
+      264.28,
+      517.79
+     ],
+     [
+      246.31,
+      500.84
+     ],
+     [
+      229.24,
+      482.82
+     ],
+     [
+      211.69,
+      465.44
+     ],
+     [
+      193.79,
+      448.56
+     ],
+     [
+      176.16,
+      431.4
+     ],
+     [
+      158.82,
+      413.95
+     ],
+     [
+      141.69,
+      396.42
+     ],
+     [
+      125.05,
+      378.54
+     ],
+     [
+      107.57,
+      361.51
+     ],
+     [
+      90.28,
+      344.12
+     ]
+    ],
+    "problems": []
+   },
+   "advice": [],
+   "detail": {
+    "reference": "tested tiles",
+    "slot9_along_mm": 17.1,
+    "slot9_across_mm": 18.8,
+    "tile1_end_across_mm": 2.0,
+    "tiles_found": 17,
+    "renumbered_by": 0,
+    "pitch_mm": 24.7,
+    "turn_deg": 1.27,
+    "far_mm": 20.3,
+    "reach": [],
+    "out_of_view": [],
+    "fails": [],
+    "moves": []
+   },
+   "ok": true,
+   "webcam": "webcam: 17 faces found (15 of 16 seams, fit 0.62 px, row); saved in config/session_layout.json",
+   "top_ok": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/top_ok_102316.png"
+  }
+ ],
+ "events": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "10:22:36"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 2.2,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "10:22:38"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "sct_response": "/sct_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25767,
+     0.46772,
+     0.69805,
+     3.11025,
+     -0.04579,
+     0.79725
+    ],
+    "tool0_pose": [
+     0.25767,
+     0.46772,
+     0.69805,
+     3.11025,
+     -0.04579,
+     0.79725
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.36,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 24,
+   "lines": 1,
+   "err_mm": 0.199,
+   "err_deg": 0.015,
+   "max_gap_s": 0.031
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "row_deg": -135.67,
+   "pitch_mm": 24.644,
+   "row_length_mm": 419.0,
+   "n_seams": 15,
+   "n_seams_expected": 15,
+   "width_sd_mm": 0.133,
+   "line_resid_mm": 0.29,
+   "max_line_dev_mm": 0.6,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 38.0,
+    "p95": 170.0,
+    "p99": 173.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     372.48,
+     618.87
+    ],
+    [
+     354.16,
+     602.25
+    ],
+    [
+     336.0,
+     585.5
+    ],
+    [
+     318.05,
+     568.67
+    ],
+    [
+     300.24,
+     551.71
+    ],
+    [
+     282.22,
+     534.81
+    ],
+    [
+     264.26,
+     517.7
+    ],
+    [
+     246.38,
+     500.66
+    ],
+    [
+     229.33,
+     482.76
+    ],
+    [
+     211.72,
+     465.44
+    ],
+    [
+     193.77,
+     448.61
+    ],
+    [
+     176.24,
+     431.36
+    ],
+    [
+     158.92,
+     414.03
+    ],
+    [
+     141.73,
+     396.55
+    ],
+    [
+     125.11,
+     378.5
+    ],
+    [
+     107.63,
+     361.3
+    ],
+    [
+     90.29,
+     343.22
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.644,
+   "scale_error_pct": -0.226,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/place_102247.jpg",
+   "t": "10:22:47"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "question",
+   "boxes": [],
+   "question": "照上面移好、手離開後按 Enter（q = 停止）：",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "10:22:47"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 18.5,
+   "source": "attention",
+   "program": "row_cam place",
+   "t": "10:23:05"
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -135.75,
+   "pitch_mm": 24.641,
+   "row_length_mm": 418.9,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.141,
+   "line_resid_mm": 0.3,
+   "max_line_dev_mm": 0.61,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 39.0,
+    "p95": 175.0,
+    "p99": 178.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     372.4,
+     618.92
+    ],
+    [
+     354.21,
+     602.32
+    ],
+    [
+     336.17,
+     585.58
+    ],
+    [
+     318.2,
+     568.63
+    ],
+    [
+     300.22,
+     551.69
+    ],
+    [
+     282.25,
+     534.74
+    ],
+    [
+     264.28,
+     517.79
+    ],
+    [
+     246.31,
+     500.84
+    ],
+    [
+     229.24,
+     482.82
+    ],
+    [
+     211.69,
+     465.44
+    ],
+    [
+     193.79,
+     448.56
+    ],
+    [
+     176.16,
+     431.4
+    ],
+    [
+     158.82,
+     413.95
+    ],
+    [
+     141.69,
+     396.42
+    ],
+    [
+     125.05,
+     378.54
+    ],
+    [
+     107.57,
+     361.51
+    ],
+    [
+     90.28,
+     344.12
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.641,
+   "scale_error_pct": -0.239,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/place_102311.jpg",
+   "t": "10:23:11"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 2.22,
+   "expected_s": 3.0,
+   "project_speed": 100,
+   "messages": 148,
+   "lines": 1,
+   "err_mm": 0.044,
+   "err_deg": 0.005,
+   "max_gap_s": 0.035
+  }
+ ],
+ "placement_reference": "tested tiles",
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 100 % (as robot.project_speed_pct).",
+  "位置還不行（TM 相機只找到 16 張牌）：",
+  "請確認 17 張牌都站好、互相貼緊",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  照上面移好、手離開後按 Enter（q = 停止）：                               \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "webcam: 17 faces found (15 of 16 seams, fit 0.62 px, row); saved in config/session_layout.json",
+  "OK: the row is placed. Do not touch the tiles now.",
+  "dry runs can use this image: --top-image last  (data/lab_1215/camera/top_ok_102316.png)"
+ ]
+}

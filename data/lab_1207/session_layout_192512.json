@@ -1,0 +1,16 @@
+{
+ "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+ "date": "2026-12-07",
+ "tile1_xy": [
+  457.65,
+  678.37
+ ],
+ "tile17_xy": [
+  48.02,
+  278.2
+ ],
+ "taught_at": "19:25:12",
+ "checks": {},
+ "webcam": null,
+ "taught_by": "method B: fixed row from config layout.method_b_tile1_xy / layout.method_b_tile17_xy"
+}

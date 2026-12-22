@@ -1,0 +1,15 @@
+MahjongMate lab record sheet (short form, test fixture)
+Fill in every line: a value, "none" if not measured, "not done" if the step was skipped.
+Units: mm, deg, s.
+=============================================================
+
+date：
+people（operator / safety）：
+
+[Webcam]
+columns_pos1（left / right）：
+labels_saved（labels_A / labels_B, yes / no each）：
+
+[TM camera]
+row_top_pose（X Y Z RX RY RZ of the top view of the row）：
+row_top_all17（yes / no + missing positions）：

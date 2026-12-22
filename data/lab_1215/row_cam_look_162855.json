@@ -1,0 +1,351 @@
+{
+ "test": "look",
+ "dry_run": false,
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam look",
+   "t": "16:28:43"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 4.8,
+   "source": "attention",
+   "program": "row_cam look",
+   "t": "16:28:48"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "sct_response": "/sct_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     0.7854
+    ],
+    "tool0_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     0.7854
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 0.09,
+   "expected_s": 2.5,
+   "project_speed": 100,
+   "messages": 6,
+   "lines": 1,
+   "err_mm": 0.0,
+   "err_deg": 0.001,
+   "max_gap_s": 0.031
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1215",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    17
+   ],
+   "row_deg": -135.64,
+   "pitch_mm": 24.891,
+   "row_length_mm": 423.1,
+   "n_seams": 7,
+   "n_seams_expected": 7,
+   "width_sd_mm": 0.09,
+   "line_resid_mm": 0.4,
+   "max_line_dev_mm": 0.66,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 50.0,
+    "p95": 180.0,
+    "p99": 183.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     370.58,
+     623.63
+    ],
+    [
+     352.24,
+     606.72
+    ],
+    [
+     333.72,
+     589.92
+    ],
+    [
+     315.42,
+     573.04
+    ],
+    [
+     297.82,
+     555.44
+    ],
+    [
+     280.01,
+     537.92
+    ],
+    [
+     261.81,
+     520.86
+    ],
+    [
+     244.17,
+     503.54
+    ],
+    [
+     226.83,
+     485.87
+    ],
+    [
+     209.08,
+     468.42
+    ],
+    [
+     190.9,
+     451.21
+    ],
+    [
+     172.79,
+     434.12
+    ],
+    [
+     155.64,
+     416.06
+    ],
+    [
+     138.09,
+     398.4
+    ],
+    [
+     120.58,
+     380.69
+    ],
+    [
+     103.13,
+     362.94
+    ],
+    [
+     85.76,
+     345.1
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.891,
+   "scale_unchecked": true,
+   "t": "16:28:55"
+  },
+  {
+   "source": "camera",
+   "event": "warning",
+   "kind": "scale_unchecked",
+   "calib_id": "1207_single_acc1215",
+   "n_seams": 7,
+   "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept",
+   "t": "16:28:55"
+  }
+ ],
+ "summary": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   12,
+   17
+  ],
+  "row_deg": -135.64,
+  "pitch_mm": 24.891,
+  "row_length_mm": 423.1,
+  "n_seams": 7,
+  "n_seams_expected": 7,
+  "width_sd_mm": 0.09,
+  "line_resid_mm": 0.4,
+  "max_line_dev_mm": 0.66,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 50.0,
+   "p95": 180.0,
+   "p99": 183.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 1.0,
+  "centres_xy": [
+   [
+    370.58,
+    623.63
+   ],
+   [
+    352.24,
+    606.72
+   ],
+   [
+    333.72,
+    589.92
+   ],
+   [
+    315.42,
+    573.04
+   ],
+   [
+    297.82,
+    555.44
+   ],
+   [
+    280.01,
+    537.92
+   ],
+   [
+    261.81,
+    520.86
+   ],
+   [
+    244.17,
+    503.54
+   ],
+   [
+    226.83,
+    485.87
+   ],
+   [
+    209.08,
+    468.42
+   ],
+   [
+    190.9,
+    451.21
+   ],
+   [
+    172.79,
+    434.12
+   ],
+   [
+    155.64,
+    416.06
+   ],
+   [
+    138.09,
+    398.4
+   ],
+   [
+    120.58,
+    380.69
+   ],
+   [
+    103.13,
+    362.94
+   ],
+   [
+    85.76,
+    345.1
+   ]
+  ],
+  "problems": []
+ },
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 100 % (as robot.project_speed_pct).",
+  "OK: 11 tiles at 1-7, 9-10, 12, 17, scale x1.0000",
+  "   1   370.58   623.63",
+  "   2   352.24   606.72",
+  "   3   333.72   589.92",
+  "   4   315.42   573.04",
+  "   5   297.82   555.44",
+  "   6   280.01   537.92",
+  "   7   261.81   520.86",
+  "   8   244.17   503.54  empty",
+  "   9   226.83   485.87",
+  "  10   209.08   468.42",
+  "  11   190.90   451.21  empty",
+  "  12   172.79   434.12",
+  "  13   155.64   416.06  empty",
+  "  14   138.09   398.40  empty",
+  "  15   120.58   380.69  empty",
+  "  16   103.13   362.94  empty",
+  "  17    85.76   345.10"
+ ]
+}

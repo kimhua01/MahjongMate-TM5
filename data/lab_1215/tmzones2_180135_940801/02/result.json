@@ -1,0 +1,85 @@
+{
+  "result": null,
+  "description": "整張牌須在同一框內，請確認視角",
+  "frames": [
+    {
+      "status": "3p",
+      "regions": 1,
+      "lost_px": 103,
+      "tile": "3p",
+      "score": 0.807,
+      "margin": 0.337,
+      "runner_up": "C",
+      "accepted": true,
+      "center": [
+        490.8,
+        82.6
+      ],
+      "quad": [
+        [
+          469.0,
+          10.0
+        ],
+        [
+          568.0,
+          52.0
+        ],
+        [
+          504.0,
+          164.0
+        ],
+        [
+          415.0,
+          115.0
+        ]
+      ],
+      "zh": "三筒",
+      "runner_zh": "中",
+      "reason": "best 3p score 0.807 margin 0.337"
+    },
+    {
+      "status": "3p",
+      "regions": 1,
+      "lost_px": 71,
+      "tile": "3p",
+      "score": 0.812,
+      "margin": 0.33,
+      "runner_up": "C",
+      "accepted": true,
+      "center": [
+        490.9,
+        82.7
+      ],
+      "quad": [
+        [
+          469.0,
+          10.0
+        ],
+        [
+          566.0,
+          48.0
+        ],
+        [
+          504.0,
+          165.0
+        ],
+        [
+          416.0,
+          119.0
+        ]
+      ],
+      "zh": "三筒",
+      "runner_zh": "中",
+      "reason": "best 3p score 0.812 margin 0.330"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_01b.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_02a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tmzones2_180135_940801_02b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tmseat.1"
+}

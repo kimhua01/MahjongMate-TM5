@@ -1,0 +1,252 @@
+{
+ "test": "look",
+ "dry_run": true,
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab07/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1215",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12,
+    17
+   ],
+   "row_deg": -135.86,
+   "pitch_mm": 24.915,
+   "row_length_mm": 423.6,
+   "n_seams": 7,
+   "n_seams_expected": 7,
+   "width_sd_mm": 0.169,
+   "line_resid_mm": 0.38,
+   "max_line_dev_mm": 0.64,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 52.0,
+    "p95": 168.0,
+    "p99": 170.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     370.76,
+     623.74
+    ],
+    [
+     352.43,
+     606.79
+    ],
+    [
+     334.0,
+     590.04
+    ],
+    [
+     315.72,
+     573.15
+    ],
+    [
+     298.0,
+     555.67
+    ],
+    [
+     280.07,
+     538.27
+    ],
+    [
+     261.95,
+     520.97
+    ],
+    [
+     244.31,
+     503.58
+    ],
+    [
+     226.88,
+     485.82
+    ],
+    [
+     208.99,
+     468.47
+    ],
+    [
+     190.8,
+     451.39
+    ],
+    [
+     172.93,
+     434.04
+    ],
+    [
+     155.31,
+     416.42
+    ],
+    [
+     137.62,
+     398.87
+    ],
+    [
+     119.96,
+     381.29
+    ],
+    [
+     102.34,
+     363.68
+    ],
+    [
+     84.64,
+     346.13
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.915,
+   "scale_unchecked": true,
+   "t": "16:24:44"
+  },
+  {
+   "source": "camera",
+   "event": "warning",
+   "kind": "scale_unchecked",
+   "calib_id": "1207_single_acc1215",
+   "n_seams": 7,
+   "message": "only 7 seams (scale check needs 8): scale not checked, the fixed calibration is kept",
+   "t": "16:24:44"
+  }
+ ],
+ "summary": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   12,
+   17
+  ],
+  "row_deg": -135.86,
+  "pitch_mm": 24.915,
+  "row_length_mm": 423.6,
+  "n_seams": 7,
+  "n_seams_expected": 7,
+  "width_sd_mm": 0.169,
+  "line_resid_mm": 0.38,
+  "max_line_dev_mm": 0.64,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 52.0,
+   "p95": 168.0,
+   "p99": 170.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 1.0,
+  "centres_xy": [
+   [
+    370.76,
+    623.74
+   ],
+   [
+    352.43,
+    606.79
+   ],
+   [
+    334.0,
+    590.04
+   ],
+   [
+    315.72,
+    573.15
+   ],
+   [
+    298.0,
+    555.67
+   ],
+   [
+    280.07,
+    538.27
+   ],
+   [
+    261.95,
+    520.97
+   ],
+   [
+    244.31,
+    503.58
+   ],
+   [
+    226.88,
+    485.82
+   ],
+   [
+    208.99,
+    468.47
+   ],
+   [
+    190.8,
+    451.39
+   ],
+   [
+    172.93,
+    434.04
+   ],
+   [
+    155.31,
+    416.42
+   ],
+   [
+    137.62,
+    398.87
+   ],
+   [
+    119.96,
+    381.29
+   ],
+   [
+    102.34,
+    363.68
+   ],
+   [
+    84.64,
+    346.13
+   ]
+  ],
+  "problems": []
+ },
+ "screen": [
+  "[script] PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.5 s",
+  "[script] Vision_DoJob(job1)",
+  "OK: 11 tiles at 1-7, 9-10, 12, 17, scale x1.0000",
+  "   1   370.76   623.74",
+  "   2   352.43   606.79",
+  "   3   334.00   590.04",
+  "   4   315.72   573.15",
+  "   5   298.00   555.67",
+  "   6   280.07   538.27",
+  "   7   261.95   520.97",
+  "   8   244.31   503.58  empty",
+  "   9   226.88   485.82",
+  "  10   208.99   468.47",
+  "  11   190.80   451.39  empty",
+  "  12   172.93   434.04",
+  "  13   155.31   416.42  empty",
+  "  14   137.62   398.87  empty",
+  "  15   119.96   381.29  empty",
+  "  16   102.34   363.68  empty",
+  "  17    84.64   346.13"
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "test": "push",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "--lab-values",
+  "/dev/fd/62",
+  "push",
+  "--pos",
+  "9"
+ ],
+ "exit_code": 1,
+ "error": "stopped with Ctrl+C",
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [
+    "a tile is 3.2 mm off the row line (max 3.0): tile tilted or not touching?"
+   ],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "row_deg": -137.64,
+   "pitch_mm": 24.707,
+   "row_length_mm": 420.0,
+   "n_seams": 15,
+   "n_seams_expected": 15,
+   "width_sd_mm": 0.104,
+   "line_resid_mm": 1.38,
+   "max_line_dev_mm": 3.19,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 4.0,
+    "p95": 180.0,
+    "p99": 182.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     400.48,
+     613.9
+    ],
+    [
+     380.99,
+     598.55
+    ],
+    [
+     361.93,
+     582.77
+    ],
+    [
+     343.21,
+     566.78
+    ],
+    [
+     325.1,
+     549.98
+    ],
+    [
+     306.51,
+     533.55
+    ],
+    [
+     288.68,
+     516.46
+    ],
+    [
+     270.98,
+     499.22
+    ],
+    [
+     253.89,
+     481.18
+    ],
+    [
+     235.16,
+     464.9
+    ],
+    [
+     216.51,
+     448.69
+    ],
+    [
+     198.67,
+     431.59
+    ],
+    [
+     180.16,
+     415.24
+    ],
+    [
+     162.12,
+     398.51
+    ],
+    [
+     145.04,
+     380.75
+    ],
+    [
+     128.5,
+     362.4
+    ],
+    [
+     108.42,
+     347.63
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.707,
+   "scale_error_pct": 0.027,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/look_fail_165630.jpg",
+   "at": "16:56:30"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [
+    "a tile is 3.2 mm off the row line (max 3.0): tile tilted or not touching?"
+   ],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "row_deg": -137.63,
+   "pitch_mm": 24.708,
+   "row_length_mm": 420.0,
+   "n_seams": 15,
+   "n_seams_expected": 15,
+   "width_sd_mm": 0.104,
+   "line_resid_mm": 1.37,
+   "max_line_dev_mm": 3.18,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 3.0,
+    "p95": 168.0,
+    "p99": 171.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     400.51,
+     613.93
+    ],
+    [
+     381.01,
+     598.58
+    ],
+    [
+     361.95,
+     582.81
+    ],
+    [
+     343.36,
+     566.67
+    ],
+    [
+     325.12,
+     550.02
+    ],
+    [
+     306.52,
+     533.6
+    ],
+    [
+     288.69,
+     516.51
+    ],
+    [
+     271.12,
+     499.13
+    ],
+    [
+     253.89,
+     481.24
+    ],
+    [
+     235.16,
+     464.96
+    ],
+    [
+     216.56,
+     448.54
+    ],
+    [
+     198.59,
+     431.6
+    ],
+    [
+     180.28,
+     415.17
+    ],
+    [
+     162.24,
+     398.44
+    ],
+    [
+     145.02,
+     380.83
+    ],
+    [
+     128.61,
+     362.34
+    ],
+    [
+     108.48,
+     347.6
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.708,
+   "scale_error_pct": 0.033,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/look_fail_165635.jpg",
+   "at": "16:56:35"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [
+    "a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?"
+   ],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "row_deg": -137.66,
+   "pitch_mm": 24.716,
+   "row_length_mm": 420.2,
+   "n_seams": 15,
+   "n_seams_expected": 15,
+   "width_sd_mm": 0.129,
+   "line_resid_mm": 1.4,
+   "max_line_dev_mm": 3.29,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 4.0,
+    "p95": 179.0,
+    "p99": 182.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     400.64,
+     613.92
+    ],
+    [
+     381.05,
+     598.71
+    ],
+    [
+     362.0,
+     582.92
+    ],
+    [
+     343.37,
+     566.69
+    ],
+    [
+     325.07,
+     549.95
+    ],
+    [
+     306.57,
+     533.57
+    ],
+    [
+     288.62,
+     516.6
+    ],
+    [
+     271.0,
+     499.13
+    ],
+    [
+     253.79,
+     481.22
+    ],
+    [
+     235.08,
+     464.92
+    ],
+    [
+     216.45,
+     448.69
+    ],
+    [
+     198.63,
+     431.58
+    ],
+    [
+     180.13,
+     415.2
+    ],
+    [
+     162.18,
+     398.52
+    ],
+    [
+     145.12,
+     380.75
+    ],
+    [
+     128.53,
+     362.32
+    ],
+    [
+     108.39,
+     347.59
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.716,
+   "scale_error_pct": 0.067,
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_lab05b/data/lab_1210/camera/look_fail_165639.jpg",
+   "at": "16:56:39"
+  },
+  {
+   "source": "camera",
+   "event": "camera_stop",
+   "why": [
+    "a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?"
+   ],
+   "message": "the TM camera did not give usable tile positions in 3 looks: a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?.\nNothing moved toward the tiles. Look at the saved image (data/lab_MMDD/camera/look_*_fail.jpg).\nIf the cause cannot be removed (light, row not straight, something on the tiles), switch to the backup: lay guide A by the arm method (tile 1 (394.18, 616.37), tile 17 (111.49, 340.20), tiles touching, Tutorial 05b appendix), then run\n  python3 tools/row_cam.py mode guide",
+   "at": "16:56:39"
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:15"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:15"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:15"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 4.3,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:20"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "How many pushed tiles landed face-up? (number)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:39"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:39"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 4.8,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "16:56:44"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row once, then the push of [9] is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 30 %, Line 80 mm/s, push 30 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE push ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The tiles stand touching where row_cam.py place said OK, faces toward the webcam.",
+  "  4. Nothing lies on the table between the arm and the row.",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  0.000 s] checklist_confirmed {\"items\": [\"You ran the dry run first (camera mode: --dry-run --top-image FILE push ...).\", \"The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).\", \"The tiles stand touching where row_cam.py place said OK, faces toward the webcam.\", \"Nothing lies on the table between the arm and the row.\", \"One person has a hand on the emergency stop.\"]}",
+  "[  2.310 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.348 s] names {\"set_io\": \"/set_io\"}",
+  "[  2.456 s] project_speed {\"expected\": 60, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, -0.0, 0.7854]}}",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "[  2.520 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  5.531 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "TM camera look 1 of 3: a tile is 3.2 mm off the row line (max 3.0): tile tilted or not touching?",
+  "[ 10.254 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "TM camera look 2 of 3: a tile is 3.2 mm off the row line (max 3.0): tile tilted or not touching?",
+  "[ 15.006 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "TM camera look 3 of 3: a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?",
+  "[ 19.733 s] error {\"text\": \"PositionError: the TM camera did not give usable tile positions in 3 looks: a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?.\\nNothing moved toward the tiles. Look at the saved image (data/lab_MMDD/camera/look_*_fail.jpg).\\nIf the cause cannot be removed (light, row not straight, something on the tiles), switch to the backup: lay guide A by the arm method (tile 1 (394.18, 616.37), tile 17 (111.49, 340.20), tiles touching, Tutorial 05b appendix), then run\\n  python3 tools/row_cam.py mode guide\"}",
+  "",
+  "STOPPED: PositionError: the TM camera did not give usable tile positions in 3 looks: a tile is 3.3 mm off the row line (max 3.0): tile tilted or not touching?.",
+  "Nothing moved toward the tiles. Look at the saved image (data/lab_MMDD/camera/look_*_fail.jpg).",
+  "If the cause cannot be removed (light, row not straight, something on the tiles), switch to the backup: lay guide A by the arm method (tile 1 (394.18, 616.37), tile 17 (111.49, 340.20), tiles touching, Tutorial 05b appendix), then run",
+  "  python3 tools/row_cam.py mode guide",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  How many pushed tiles landed face-up? (number)           \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "stopped with Ctrl+C"
+ ]
+}

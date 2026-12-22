@@ -1,0 +1,92 @@
+{
+ "test": "accuracy",
+ "dry_run": false,
+ "config": "config/mahjongmate_file.json + lab_values",
+ "events": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "21:07:11"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 10.3,
+   "source": "attention",
+   "program": "row_cam accuracy",
+   "t": "21:07:21"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 5,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.21937,
+     0.5402,
+     0.20895,
+     -3.14159,
+     -1e-05,
+     0.75679
+    ],
+    "tool0_pose": [
+     0.21937,
+     0.5402,
+     0.20895,
+     -3.14159,
+     -1e-05,
+     0.75679
+    ]
+   }
+  },
+  {
+   "kind": "project_speed_warning",
+   "expected": 100,
+   "got": 5
+  }
+ ],
+ "method": "jog",
+ "exit_code": 1,
+ "error": "the arm is at Z 208.9, below safe_z 210: lift it with the robot stick, then start again (nothing was sent)",
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "  5. The 17 tiles stand pushed together, no gaps (placement said OK); nobody touches them now.",
+  "  6. The arm will go down to 5 mm above one tile top at a time; then you jog it in TMflow.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "WARNING: TMflow project speed 5 % (robot.project_speed_pct is 100 %). The program waits for the arm to arrive, so only the time changes.",
+  "STOP (nothing moved toward the tiles): the arm is at Z 208.9, below safe_z 210: lift it with the robot stick, then start again (nothing was sent)"
+ ]
+}

@@ -1,0 +1,923 @@
+{
+ "test": "pick_test",
+ "pos": 1,
+ "spot": 1,
+ "session": {
+  "_comment": "Hand row of ONE session (D12). Written by tools/session_setup.py; do not edit by hand.",
+  "date": "2026-12-14",
+  "tile1_xy": [
+   394.18,
+   616.37
+  ],
+  "tile17_xy": [
+   111.49,
+   340.2
+  ],
+  "pitch_mm": 24.7,
+  "taught_at": "19:26:25",
+  "checks": {},
+  "webcam": {
+   "image": "data/lab_1214/webcam/webcam_setup_raw_194546.jpg",
+   "date": "2026-12-14",
+   "size_px": [
+    1920,
+    1080
+   ],
+   "pos1_side": "left",
+   "method": "auto_faces",
+   "points_px": [
+    [
+     366.4,
+     767.3
+    ],
+    [
+     448.1,
+     764.9
+    ],
+    [
+     529.7,
+     762.4
+    ],
+    [
+     611.3,
+     760.0
+    ],
+    [
+     692.8,
+     757.6
+    ],
+    [
+     774.2,
+     755.1
+    ],
+    [
+     855.6,
+     752.7
+    ],
+    [
+     936.9,
+     750.3
+    ],
+    [
+     1018.2,
+     747.9
+    ],
+    [
+     1099.4,
+     745.4
+    ],
+    [
+     1180.5,
+     743.0
+    ],
+    [
+     1261.6,
+     740.6
+    ],
+    [
+     1342.6,
+     738.2
+    ],
+    [
+     1423.5,
+     735.8
+    ],
+    [
+     1504.4,
+     733.3
+    ],
+    [
+     1585.2,
+     730.9
+    ],
+    [
+     1666.0,
+     728.5
+    ]
+   ],
+   "face_geometry": {
+    "centres": [
+     [
+      366.4,
+      767.31
+     ],
+     [
+      448.09,
+      764.87
+     ],
+     [
+      529.72,
+      762.44
+     ],
+     [
+      611.29,
+      760.0
+     ],
+     [
+      692.79,
+      757.57
+     ],
+     [
+      774.23,
+      755.14
+     ],
+     [
+      855.61,
+      752.71
+     ],
+     [
+      936.93,
+      750.28
+     ],
+     [
+      1018.18,
+      747.85
+     ],
+     [
+      1099.38,
+      745.43
+     ],
+     [
+      1180.51,
+      743.01
+     ],
+     [
+      1261.57,
+      740.59
+     ],
+     [
+      1342.58,
+      738.17
+     ],
+     [
+      1423.52,
+      735.75
+     ],
+     [
+      1504.41,
+      733.34
+     ],
+     [
+      1585.23,
+      730.92
+     ],
+     [
+      1665.98,
+      728.51
+     ]
+    ],
+    "widths": [
+     81.73,
+     81.7,
+     81.63,
+     81.57,
+     81.51,
+     81.45,
+     81.38,
+     81.32,
+     81.26,
+     81.2,
+     81.14,
+     81.07,
+     81.01,
+     80.95,
+     80.89,
+     80.83,
+     80.79
+    ],
+    "top": [
+     724.898,
+     -0.027598
+    ],
+    "bottom": [
+     832.784,
+     -0.029389
+    ],
+    "size_px": [
+     1920,
+     1080
+    ],
+    "info": {
+     "n_images": 1,
+     "tol_px": 3.0,
+     "top_measured": [
+      714.0,
+      712.0,
+      710.0,
+      707.0,
+      706.0,
+      705.0,
+      702.0,
+      700.0,
+      698.0,
+      694.0,
+      692.0,
+      690.0,
+      688.0,
+      686.0,
+      683.0,
+      680.0,
+      668.0
+     ],
+     "bottom_measured": [
+      820.0,
+      819.0,
+      817.0,
+      816.0,
+      812.0,
+      812.0,
+      808.0,
+      806.0,
+      804.0,
+      802.0,
+      798.0,
+      794.0,
+      792.0,
+      791.0,
+      787.0,
+      786.0,
+      785.0
+     ],
+     "top_used": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "bottom_used": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "click_residual_px": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "find_report": {
+    "seams_found": 16,
+    "resid_px": 0.7,
+    "found_by": "row"
+   }
+  },
+  "taught_by": "method B: fixed row from config layout.method_b_tile1_xy / layout.method_b_tile17_xy"
+ },
+ "positions_source": "TM camera 20:21:00, calibration 1207_single_acc1210, scale x1.0000",
+ "positions_why": "TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+ "lab_values": {
+  "robot.speed_pct": 40,
+  "robot.line_speed_mm_s": 150.0,
+  "robot.push_speed_mm_s": 40.0,
+  "robot.t_ptp_s": 2.5,
+  "robot.t_settle_s": 0.3,
+  "robot.t_grip_s": 0.5,
+  "pick.t_tilt_s": 2.0,
+  "robot.near_speed_mm_s": 60.0,
+  "robot.blend_mm": 25.0,
+  "robot.ptp_blend_pct": 0,
+  "pick.release_z": 130.0
+ },
+ "config": "config/mahjongmate_file.json + lab_values + session 2026-12-14",
+ "values": {
+  "grip_axis": "faces",
+  "grip_rz": 133.02023360874034,
+  "grip_height_mm": 18.0,
+  "grip_z": 125.2,
+  "hover_z": 145.0,
+  "lift_z": 163.0,
+  "carry_z": 210.0,
+  "min_carry_z": 181.3,
+  "release_z": 130.0,
+  "min_release_z": 129.0,
+  "body_gap_mm": 17.2,
+  "body_clearance_mm": 5.0,
+  "tilt_deg": 36.0,
+  "tilt_limit_deg": 35.5,
+  "release_spots_xy": [
+   [
+    385.3,
+    298.4
+   ],
+   [
+    413.6,
+    326.7
+   ],
+   [
+    441.9,
+    355.0
+   ]
+  ],
+  "safe_z": 210.0,
+  "photo_pose": [
+   419.39,
+   179.79,
+   682.27,
+   -179.99,
+   0.0,
+   135.0
+  ],
+  "pitch_mm": 24.4,
+  "tilt": {
+   "tilt_flip": false,
+   "release_orientation": [
+    178.49,
+    35.97,
+    132.87
+   ],
+   "lean_deg": 135.4,
+   "side": "toward the hand row",
+   "turn_deg": 0.3
+  }
+ },
+ "plan": [
+  "set_io(0.0)",
+  "PTP(\"CPP\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,40,200,0,false)",
+  "Line(\"CAR\",361.40, 640.26, 140.20, 180.00, 0.00, 133.02,150,200,6,true)",
+  "Line(\"CAR\",361.40, 640.26, 125.20, 180.00, 0.00, 133.02,60,200,0,false)",
+  "set_io(1.0)",
+  "Line(\"CAR\",361.40, 640.26, 163.00, 180.00, 0.00, 133.02,60,200,17,true)",
+  "Line(\"CAR\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,150,200,21,true)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "Line(\"CAR\",385.30, 298.40, 130.00, 178.49, 35.97, 132.87,150,200,0,false)",
+  "set_io(0.0)",
+  "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)"
+ ],
+ "grip_shift_mm": 0.0,
+ "seconds": 16.7,
+ "error": null,
+ "events": [
+  {
+   "t": 0.0,
+   "event": "checklist_confirmed",
+   "items": [
+    "You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).",
+    "The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+    "The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.",
+    "Nothing else is in the arm's path (hands, cables, phone).",
+    "One person has a hand on the emergency stop."
+   ]
+  },
+  {
+   "t": 2.288,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.342,
+   "event": "names",
+   "set_io": "/set_io"
+  },
+  {
+   "t": 2.46,
+   "event": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ],
+    "tool0_pose": [
+     0.41939,
+     0.17979,
+     0.68227,
+     -3.14142,
+     -1e-05,
+     2.3562
+    ]
+   }
+  },
+  {
+   "t": 2.519,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 4.229,
+   "event": "arrived",
+   "seconds": 1.71,
+   "expected_s": 2.5,
+   "project_speed": 100,
+   "messages": 114,
+   "lines": 1,
+   "err_mm": 0.058,
+   "err_deg": 0.005
+  },
+  {
+   "t": 4.231,
+   "event": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 9.589,
+   "event": "camera_positions",
+   "why": "TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+   "xy": [
+    [
+     361.4037429893598,
+     640.2611060644751
+    ],
+    [
+     343.4717349725646,
+     623.5371931897316
+    ],
+    [
+     325.4800019580539,
+     606.755728917071
+    ],
+    [
+     306.9999308195216,
+     590.3369296091191
+    ],
+    [
+     289.8408563280663,
+     572.6913589865321
+    ],
+    [
+     271.9158908715709,
+     555.6964887786293
+    ],
+    [
+     254.4072546766033,
+     538.2695653957632
+    ],
+    [
+     237.8700534252003,
+     519.8345179379829
+    ],
+    [
+     220.6389700712511,
+     502.1195591051412
+    ],
+    [
+     202.57522819424648,
+     485.26870662222603
+    ],
+    [
+     184.23393347622346,
+     468.7058895892864
+    ],
+    [
+     165.68709477967582,
+     452.50049621657683
+    ],
+    [
+     147.83413818567425,
+     435.57501421892846
+    ],
+    [
+     130.95785783971593,
+     417.92420229186297
+    ],
+    [
+     113.110142550193,
+     401.2815144397117
+    ],
+    [
+     94.9796331151731,
+     384.64406789203895
+    ],
+    [
+     77.25316907690248,
+     367.5627313570654
+    ]
+   ]
+  },
+  {
+   "t": 9.59,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     0.0,
+     0.7854
+    ],
+    "tool0_pose": [
+     0.25283,
+     0.47828,
+     0.68227,
+     -3.14142,
+     0.0,
+     0.7854
+    ]
+   }
+  },
+  {
+   "t": 10.124,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 10.125,
+   "event": "send_script",
+   "script": "Line(\"CAR\",361.40, 640.26, 140.20, 180.00, 0.00, 133.02,150,200,6,true)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 10.125,
+   "event": "send_script",
+   "script": "Line(\"CAR\",361.40, 640.26, 125.20, 180.00, 0.00, 133.02,60,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 12.164,
+   "event": "arrived",
+   "seconds": 2.04,
+   "expected_s": 3.42,
+   "project_speed": 100,
+   "messages": 136,
+   "lines": 3,
+   "err_mm": 0.022,
+   "err_deg": 0.005
+  },
+  {
+   "t": 12.165,
+   "event": "set_io",
+   "state": 1.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.3614,
+     0.64027,
+     0.12522,
+     3.1415,
+     -1e-05,
+     2.32166
+    ],
+    "tool0_pose": [
+     0.3614,
+     0.64027,
+     0.12522,
+     3.1415,
+     -1e-05,
+     2.32166
+    ]
+   }
+  },
+  {
+   "t": 12.705,
+   "event": "send_script",
+   "script": "Line(\"CAR\",361.40, 640.26, 163.00, 180.00, 0.00, 133.02,60,200,17,true)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 12.706,
+   "event": "send_script",
+   "script": "Line(\"CAR\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,150,200,21,true)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 12.706,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 12.707,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 130.00, 178.49, 35.97, 132.87,150,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 16.664,
+   "event": "arrived",
+   "seconds": 3.96,
+   "expected_s": 3.96,
+   "project_speed": 100,
+   "messages": 264,
+   "lines": 4,
+   "err_mm": 0.071,
+   "err_deg": 0.006
+  },
+  {
+   "t": 16.664,
+   "event": "set_io",
+   "state": 0.0,
+   "reply": "tm_msgs.srv.SetIO_Response(ok=True)",
+   "ok": true,
+   "feedback": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.3853,
+     0.29841,
+     0.12993,
+     3.11536,
+     0.62778,
+     2.31912
+    ],
+    "tool0_pose": [
+     0.3853,
+     0.29841,
+     0.12993,
+     3.11536,
+     0.62778,
+     2.31912
+    ]
+   }
+  },
+  {
+   "t": 17.206,
+   "event": "send_script",
+   "script": "Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 17.208,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 19.184,
+   "event": "arrived",
+   "seconds": 1.98,
+   "expected_s": 3.03,
+   "project_speed": 100,
+   "messages": 132,
+   "lines": 2,
+   "err_mm": 0.325,
+   "err_deg": 0.036
+  },
+  {
+   "t": 19.185,
+   "event": "motion_done",
+   "seconds": 16.7
+  }
+ ],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -136.18,
+   "pitch_mm": 24.634,
+   "row_length_mm": 418.8,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.16,
+   "line_resid_mm": 0.86,
+   "max_line_dev_mm": 1.65,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 15.0,
+    "p95": 170.0,
+    "p99": 173.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     361.4,
+     640.26
+    ],
+    [
+     343.47,
+     623.54
+    ],
+    [
+     325.48,
+     606.76
+    ],
+    [
+     307.0,
+     590.34
+    ],
+    [
+     289.84,
+     572.69
+    ],
+    [
+     271.92,
+     555.7
+    ],
+    [
+     254.41,
+     538.27
+    ],
+    [
+     237.87,
+     519.83
+    ],
+    [
+     220.64,
+     502.12
+    ],
+    [
+     202.58,
+     485.27
+    ],
+    [
+     184.23,
+     468.71
+    ],
+    [
+     165.69,
+     452.5
+    ],
+    [
+     147.83,
+     435.58
+    ],
+    [
+     130.96,
+     417.92
+    ],
+    [
+     113.11,
+     401.28
+    ],
+    [
+     94.98,
+     384.64
+    ],
+    [
+     77.25,
+     367.56
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.634,
+   "scale_error_pct": -0.267,
+   "at": "20:21:00"
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "20:20:49"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 2.2,
+   "source": "attention",
+   "program": "pick_test pick",
+   "at": "20:20:51"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row, then the pick of position 1 is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 40 %, Line 150 mm/s, slow 40 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.",
+  "  4. Nothing else is in the arm's path (hands, cables, phone).",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  0.000 s] checklist_confirmed {\"items\": [\"You ran the dry run first (camera mode: --dry-run --top-image FILE pick ...).\", \"The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).\", \"The 17 tiles stand touching where row_cam.py place said OK; the release spot is empty.\", \"Nothing else is in the arm's path (hands, cables, phone).\", \"One person has a hand on the emergency stop.\"]}",
+  "[  2.288 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.342 s] names {\"set_io\": \"/set_io\"}",
+  "[  2.460 s] project_speed {\"expected\": 100, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 100, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562], \"tool0_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "TMflow project speed 100 % (as robot.project_speed_pct).",
+  "[  2.519 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  4.229 s] arrived {\"seconds\": 1.71, \"expected_s\": 2.5, \"project_speed\": 100, \"messages\": 114, \"lines\": 1, \"err_mm\": 0.058, \"err_deg\": 0.005}",
+  "[  4.231 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "hand-row positions: TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+  "--- pick position 1 -> release spot 1 (385.3, 298.4)",
+  "row measured -0.5 deg from the guide-A row: grip RZ 133.02 (pick.grip_rz + turn)",
+  "tilt 36.0 deg, pick.tilt_flip false: release RX RY RZ 178.49 35.97 132.87; the tile top leans toward 135.4 deg = toward the hand row; the tile turns 0.3 deg about the vertical between grip and release",
+  "12 commands, about 12.5 s",
+  "[  9.589 s] camera_positions {\"why\": \"TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)\", \"xy\": [[361.4037429893598, 640.2611060644751], [343.4717349725646, 623.5371931897316], [325.4800019580539, 606.755728917071], [306.9999308195216, 590.3369296091191], [289.8408563280663, 572.6913589865321], [271.9158908715709, 555.6964887786293], [254.4072546766033, 538.2695653957632], [237.8700534252003, 519.8345179379829], [220.6389700712511, 502.1195591051412], [202.57522819424648, 485.26870662222603], [184.23393347622346, 468.7058895892864], [165.68709477967582, 452.50049621657683], [147.83413818567425, 435.57501421892846], [130.95785783971593, 417.92420229186297], [113.110142550193, 401.2815144397117], [94.9796331151731, 384.64406789203895], [77.25316907690248, 367.5627313570654]]}",
+  "[  9.590 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 100, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.25283, 0.47828, 0.68227, -3.14142, 0.0, 0.7854], \"tool0_pose\": [0.25283, 0.47828, 0.68227, -3.14142, 0.0, 0.7854]}}",
+  "[ 10.124 s] send_script {\"script\": \"PTP(\\\"CPP\\\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,40,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 10.125 s] send_script {\"script\": \"Line(\\\"CAR\\\",361.40, 640.26, 140.20, 180.00, 0.00, 133.02,150,200,6,true)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 10.125 s] send_script {\"script\": \"Line(\\\"CAR\\\",361.40, 640.26, 125.20, 180.00, 0.00, 133.02,60,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 12.164 s] arrived {\"seconds\": 2.04, \"expected_s\": 3.42, \"project_speed\": 100, \"messages\": 136, \"lines\": 3, \"err_mm\": 0.022, \"err_deg\": 0.005}",
+  "[ 12.165 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 100, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.3614, 0.64027, 0.12522, 3.1415, -1e-05, 2.32166], \"tool0_pose\": [0.3614, 0.64027, 0.12522, 3.1415, -1e-05, 2.32166]}}",
+  "[ 12.705 s] send_script {\"script\": \"Line(\\\"CAR\\\",361.40, 640.26, 163.00, 180.00, 0.00, 133.02,60,200,17,true)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 12.706 s] send_script {\"script\": \"Line(\\\"CAR\\\",361.40, 640.26, 210.00, 180.00, 0.00, 133.02,150,200,21,true)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 12.706 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 12.707 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 130.00, 178.49, 35.97, 132.87,150,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 16.664 s] arrived {\"seconds\": 3.96, \"expected_s\": 3.96, \"project_speed\": 100, \"messages\": 264, \"lines\": 4, \"err_mm\": 0.071, \"err_deg\": 0.006}",
+  "[ 16.664 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 100, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.3853, 0.29841, 0.12993, 3.11536, 0.62778, 2.31912], \"tool0_pose\": [0.3853, 0.29841, 0.12993, 3.11536, 0.62778, 2.31912]}}",
+  "[ 17.206 s] send_script {\"script\": \"Line(\\\"CAR\\\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 17.208 s] send_script {\"script\": \"PTP(\\\"CPP\\\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 19.184 s] arrived {\"seconds\": 1.98, \"expected_s\": 3.03, \"project_speed\": 100, \"messages\": 132, \"lines\": 2, \"err_mm\": 0.325, \"err_deg\": 0.036}",
+  "[ 19.185 s] motion_done {\"seconds\": 16.7}"
+ ]
+}

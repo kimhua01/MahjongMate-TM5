@@ -1,0 +1,79 @@
+MahjongMate 實驗 02 紀錄表
+沒量到的寫 none，不要猜。沒做的步驟寫 not done。單位：mm、度、秒。
+=============================================================
+
+日期：11/26
+人員（操作員 / 安全員）：
+
+[Step 1–2] 準備
+send_script_lib（ls ~/workspace2/team14_ws/install/send_script/lib/ 的輸出，原樣抄）：python3.12  send_script
+lab_env_ok（yes / no）：yes
+driver_ok（yes / no）：yes
+camera_ok（yes / no）：yes
+dry_run_step1（ok / error）：ok
+
+[Step 3] 工作範圍角落（X, Y, yes / hard / no）、排尺
+corner1：-100.26 280 210, yes
+corner2：400.26, 780.00, 210.00, hard
+corner3：430.26, 0.00, 210.00, yes
+corner4：730.26, 300.00, 210.00, yes
+ruler（有 / 無，長 x 寬 x 高）：有/470x30x4.54
+
+[Step 4–5] 牌排位置（X, Y）
+layout_tile1：455.26, 665.00, 160.00
+layout_tile17：50.26, 260.00, 160.00
+layout_slot：no need
+seat_shang：no need
+seat_dui：no need
+seat_xia：no need
+tile_pitch（mm）：35.3125
+layout_photo（yes / no）：yes
+中心範圍
+中心：490.26, 250, 160.00
+corner1：510.26, 500.00, 160.00
+corner2：240.26, 230.00, 160.00
+corner3：470.26, 0.00, 160.00
+corner4：740.26, 270.00, 160.00
+
+[Step 6] 指尖推牌（每次：倒 / 滑、有沒有推歪）
+finger_push_z132：倒，沒有推歪
+finger_push_z128：每次都滑
+finger_push_neighbours（中間那張：倒 / 滑；左右兩張：沒動 / 被推動 / 倒）：should be no need
+
+[Step 7–8] 相機影像（saved yes / no）
+faceup_1：
+faceup_2：
+standing_1：
+camera_notes（燈光：開 / 關、有沒有陽光；哪裡看不清楚）：
+
+[Step 9] 拍照時間
+photo_times（5 個秒數）：
+
+[Step 10] 難一點的影像（saved yes / no）
+lights_off：
+edge_1：
+seats_1：
+camera_notes_extra（每張的燈光和擺法）：
+
+[Step 11] 清單裡有沒有（yes / no）
+send_script：
+ask_sta：
+sta_response：
+
+[Step 12] PASSED / NOT passed；往下、往上兩個動作都有做嗎
+run1：
+run2：
+run3：
+
+[Step 13] 沒通過才做
+ask1_output：
+
+[其他]
+今天做到哪一步：
+問題（哪一步、發生什麼事）：
+花了多少時間：
+教學哪裡看不懂：
+
+
+丟牌的位置：HW3_DRY_RUN=0 ros2 run send_script send_script goto 490 250 120 178.49 44.98 132.87
+但需要考慮路程中會不會打到別的牌

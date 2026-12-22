@@ -1,0 +1,4 @@
+# Default dependencies only.
+numpy
+opencv-python
+pytest

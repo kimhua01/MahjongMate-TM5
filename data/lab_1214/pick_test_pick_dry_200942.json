@@ -1,0 +1,160 @@
+{
+ "test": "pick",
+ "dry_run": true,
+ "argv": [
+  "--config",
+  "config/mahjongmate_file.json",
+  "--dry-run",
+  "--top-image",
+  "last",
+  "pick",
+  "--pos",
+  "1",
+  "--spot",
+  "1"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -136.13,
+   "pitch_mm": 24.629,
+   "row_length_mm": 418.7,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.131,
+   "line_resid_mm": 0.42,
+   "max_line_dev_mm": 0.88,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 42.0,
+    "p95": 172.0,
+    "p99": 175.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     360.84,
+     640.88
+    ],
+    [
+     343.01,
+     623.91
+    ],
+    [
+     325.46,
+     606.66
+    ],
+    [
+     306.95,
+     590.42
+    ],
+    [
+     289.82,
+     572.75
+    ],
+    [
+     271.79,
+     555.86
+    ],
+    [
+     254.17,
+     538.55
+    ],
+    [
+     236.42,
+     521.38
+    ],
+    [
+     218.45,
+     504.28
+    ],
+    [
+     200.97,
+     486.82
+    ],
+    [
+     183.57,
+     469.43
+    ],
+    [
+     165.47,
+     452.76
+    ],
+    [
+     147.79,
+     435.66
+    ],
+    [
+     130.87,
+     417.91
+    ],
+    [
+     113.05,
+     401.23
+    ],
+    [
+     95.1,
+     384.7
+    ],
+    [
+     77.06,
+     368.09
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.629,
+   "scale_error_pct": -0.286,
+   "at": "20:09:42"
+  }
+ ],
+ "screen": [
+  "dry run: TM image data/lab_1214/camera/top_ok_194533.png",
+  "hand-row positions: TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+  "--- pick position 1 -> release spot 1 (385.3, 298.4)",
+  "row measured -0.5 deg from the guide-A row: grip RZ 133.07 (pick.grip_rz + turn)",
+  "[gripper] OPEN",
+  "[script] PTP(\"CPP\",360.84, 640.88, 210.00, 180.00, 0.00, 133.07,40,200,0,false)",
+  "[script] Line(\"CAR\",360.84, 640.88, 140.20, 180.00, 0.00, 133.07,150,200,6,true)",
+  "[script] Line(\"CAR\",360.84, 640.88, 125.20, 180.00, 0.00, 133.07,60,200,0,false)",
+  "[wait] until the arm has arrived: expected 3.4 s",
+  "[gripper] CLOSE",
+  "[script] Line(\"CAR\",360.84, 640.88, 163.00, 180.00, 0.00, 133.07,60,200,17,true)",
+  "[script] Line(\"CAR\",360.84, 640.88, 210.00, 180.00, 0.00, 133.07,150,200,21,true)",
+  "[script] Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "[script] Line(\"CAR\",385.30, 298.40, 145.00, 178.49, 35.97, 132.87,150,200,0,false)",
+  "[wait] until the arm has arrived: expected 3.9 s",
+  "[gripper] OPEN",
+  "[script] Line(\"CAR\",385.30, 298.40, 210.00, 178.49, 35.97, 132.87,150,200,25,true)",
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.9 s",
+  "tilt 36.0 deg, pick.tilt_flip false: release RX RY RZ 178.49 35.97 132.87; the tile top leans toward 135.4 deg = toward the hand row; the tile turns 0.3 deg about the vertical between grip and release",
+  "12 commands, about 12.3 s"
+ ]
+}

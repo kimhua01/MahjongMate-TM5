@@ -1,0 +1,21 @@
+{
+ "test": "move",
+ "dry_run": true,
+ "argv": [
+  "--dry-run",
+  "move",
+  "419.39",
+  "179.79",
+  "682.27",
+  "-179.99",
+  "0.0",
+  "135.0"
+ ],
+ "exit_code": 0,
+ "error": null,
+ "events": [],
+ "screen": [
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+  "[wait] until the arm has arrived: expected 2.5 s"
+ ]
+}

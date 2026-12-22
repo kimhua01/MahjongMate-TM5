@@ -1,0 +1,29 @@
+{
+ "test": "snap",
+ "name": "first_test",
+ "out": "/home/robot/workspace2/team14_ws/MahjongMate_lab03/data/lab_1202/camera/first_test.png",
+ "events": [
+  {
+   "t": 2.279,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.35,
+   "event": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 17.364,
+   "event": "image",
+   "path": "/home/robot/workspace2/team14_ws/hw3_data/latest.png",
+   "after_s": null
+  }
+ ]
+}

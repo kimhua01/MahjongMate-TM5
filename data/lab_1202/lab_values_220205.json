@@ -1,0 +1,28 @@
+{
+ "_comment": "Values measured at the robot (tools/pick_test.py set). Peter moves them into config/mahjongmate.json.",
+ "values": {
+  "pick.grip_rz": 133.53,
+  "robot.finger_length_mm": 32.0,
+  "robot.finger_thickness_mm": 9.0
+ },
+ "history": [
+  {
+   "time": "2026-12-02 21:59:12",
+   "key": "pick.grip_rz",
+   "old": null,
+   "new": 133.53
+  },
+  {
+   "time": "2026-12-02 22:00:24",
+   "key": "robot.finger_length_mm",
+   "old": null,
+   "new": 32.0
+  },
+  {
+   "time": "2026-12-02 22:02:05",
+   "key": "robot.finger_thickness_mm",
+   "old": null,
+   "new": 9.0
+  }
+ ]
+}

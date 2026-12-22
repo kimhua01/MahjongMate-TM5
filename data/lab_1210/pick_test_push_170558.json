@@ -1,0 +1,311 @@
+{
+ "test": "push",
+ "dry_run": false,
+ "argv": [
+  "--config",
+  "/dev/fd/63",
+  "--lab-values",
+  "/dev/fd/62",
+  "push",
+  "--pos",
+  "9"
+ ],
+ "exit_code": 1,
+ "error": "stopped with Ctrl+C",
+ "events": [],
+ "camera_looks": [
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1210",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "row_deg": -137.18,
+   "pitch_mm": 24.69,
+   "row_length_mm": 419.7,
+   "n_seams": 16,
+   "n_seams_expected": 16,
+   "width_sd_mm": 0.141,
+   "line_resid_mm": 0.88,
+   "max_line_dev_mm": 1.92,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 22.0,
+    "p95": 167.0,
+    "p99": 170.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     399.13,
+     615.14
+    ],
+    [
+     380.54,
+     598.92
+    ],
+    [
+     361.93,
+     582.81
+    ],
+    [
+     343.31,
+     566.7
+    ],
+    [
+     325.1,
+     550.01
+    ],
+    [
+     306.55,
+     533.55
+    ],
+    [
+     288.54,
+     516.49
+    ],
+    [
+     270.53,
+     499.44
+    ],
+    [
+     252.86,
+     482.17
+    ],
+    [
+     235.06,
+     465.04
+    ],
+    [
+     216.37,
+     448.72
+    ],
+    [
+     198.43,
+     431.74
+    ],
+    [
+     180.16,
+     415.26
+    ],
+    [
+     162.16,
+     398.5
+    ],
+    [
+     144.92,
+     381.07
+    ],
+    [
+     127.06,
+     364.43
+    ],
+    [
+     109.59,
+     346.79
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.69,
+   "scale_error_pct": -0.04,
+   "at": "17:05:26"
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_sound",
+   "result": "test sound played",
+   "way": "spd-say",
+   "note": null,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:01"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:01"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 1,
+   "result": "no clap",
+   "reason": "no arm yet",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:01"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 15.2,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:16"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 2,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "How many pushed tiles landed face-up? (number)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:43"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 2,
+   "result": "no clap",
+   "reason": "the arm may still be moving (project speed 60 %)",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:43"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 2,
+   "seconds": 8.4,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:52"
+  },
+  {
+   "event": "attention_wait",
+   "seq": 3,
+   "kind": "observation",
+   "boxes": [
+    9
+   ],
+   "question": "Which pushed positions did NOT fall? (none / positions)",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:52"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "no clap",
+   "reason": "the arm may still be moving (project speed 60 %)",
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:52"
+  },
+  {
+   "event": "attention_clap",
+   "seq": 3,
+   "result": "clap",
+   "times": 2,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:56"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 3,
+   "seconds": 6.2,
+   "source": "attention",
+   "program": "pick_test push",
+   "at": "17:05:58"
+  }
+ ],
+ "screen": [
+  "camera mode: after YES the arm goes to the top pose (Z 682), the TM camera finds the row once, then the push of [9] is checked and runs.",
+  "",
+  "This MOVES THE LEFT ARM (speed 30 %, Line 80 mm/s, push 30 mm/s).",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first (camera mode: --dry-run --top-image FILE push ...).",
+  "  2. The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).",
+  "  3. The tiles stand touching where row_cam.py place said OK, faces toward the webcam.",
+  "  4. Nothing lies on the table between the arm and the row.",
+  "  5. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  0.000 s] checklist_confirmed {\"items\": [\"You ran the dry run first (camera mode: --dry-run --top-image FILE push ...).\", \"The arm is at the photo pose or higher than safe_z (the first move is a PTP to the top pose, Z 682).\", \"The tiles stand touching where row_cam.py place said OK, faces toward the webcam.\", \"Nothing lies on the table between the arm and the row.\", \"One person has a hand on the emergency stop.\"]}",
+  "[  2.319 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.396 s] names {\"set_io\": \"/set_io\"}",
+  "[  2.503 s] project_speed {\"expected\": 60, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, -1e-05, 2.3562]}}",
+  "TMflow project speed 60 % (as robot.project_speed_pct).",
+  "[  2.565 s] send_script {\"script\": \"PTP(\\\"CPP\\\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  5.579 s] send_script {\"script\": \"Vision_DoJob(job1)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "hand-row positions: TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)",
+  "row measured -1.5 deg from the guide-A row: push direction and push RZ turned with it",
+  "--- push positions [9]",
+  "push direction 312.8 deg (row -137.2 deg, angle 90.0 deg), push_rz 42.02, push Z 132.0, approach 50.0 mm, through 12.0 mm, low_path True",
+  "fingertips at push_rz 42.02 (90.0 deg from pick.grip_rz): 18.0 mm along the row, 18.0 mm along the push (tile 24.7 mm wide)",
+  "  position  9: centre (252.9, 482.2), fingertip down at (218.9, 518.8), push to (261.0, 473.4)",
+  "7 commands, about 14.3 s (from the photo pose back to it)",
+  "[ 10.379 s] camera_positions {\"why\": \"TM camera look (1207_single_acc1210): accuracy test passed 2026-12-10 with calibration 1207_single_acc1210 (along max 0.0, across max 0.0 mm)\", \"xy\": [[399.12775924624987, 615.1401139965986], [380.540348027886, 598.91850956148], [361.92684838161983, 582.8092690170452], [343.31334873535366, 566.7000284726104], [325.1038100928855, 550.0104298426709], [306.5484537295554, 533.5453531580683], [288.5383909841598, 516.4949091783084], [270.5283282387641, 499.4444651985484], [252.86408321423056, 482.16949927345166], [235.0635147852133, 465.04087517214424], [216.37183501739958, 448.722140311331], [198.43494318389864, 431.7398580338129], [180.16225204884154, 415.26476292990463], [162.16220772275162, 398.4969841784177], [144.91695133097468, 381.06565801022583], [127.06324882867409, 364.4342026632225], [109.59299188282094, 346.793279260637]]}",
+  "[ 10.380 s] send_script {\"script\": \"PTP(\\\"CPP\\\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 13.394 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41287, 0.21621, 0.68331, -3.14153, -0.0, 2.17522]}}",
+  "[ 14.099 s] send_script {\"script\": \"PTP(\\\"CPP\\\",218.88, 518.84, 210.00, 180.00, 0.00, 42.02,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 17.114 s] send_script {\"script\": \"Line(\\\"CAR\\\",218.88, 518.84, 132.00, 180.00, 0.00, 42.02,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 18.794 s] send_script {\"script\": \"Line(\\\"CAR\\\",261.02, 473.37, 132.00, 180.00, 0.00, 42.02,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 21.569 s] send_script {\"script\": \"Line(\\\"CAR\\\",218.88, 518.84, 132.00, 180.00, 0.00, 42.02,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 23.055 s] send_script {\"script\": \"Line(\\\"CAR\\\",218.88, 518.84, 210.00, 180.00, 0.00, 42.02,80,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 24.734 s] send_script {\"script\": \"PTP(\\\"CPP\\\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,30,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[ 27.749 s] motion_done {\"seconds\": 14.4}",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  How many pushed tiles landed face-up? (number)           \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Which pushed positions did NOT fall? (none / positions)  \u001b[0m",
+  "\u001b[1;97;41m#  格子：9                                                     \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[ 36.579 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14141, -0.0, 2.35619]}}",
+  "[ 37.393 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14143, -0.0, 2.35619]}}",
+  "[ 38.203 s] set_io {\"state\": 0.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14141, -0.0, 2.3562]}}",
+  "[ 39.015 s] set_io {\"state\": 1.0, \"reply\": \"tm_msgs.srv.SetIO_Response(ok=True)\", \"ok\": true, \"feedback\": {\"project_speed\": 60, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.41939, 0.17979, 0.68227, -3.14142, 0.0, 2.35619]}}",
+  "stopped with Ctrl+C"
+ ]
+}

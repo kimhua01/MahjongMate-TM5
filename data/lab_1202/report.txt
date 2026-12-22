@@ -1,0 +1,123 @@
+MahjongMate 實驗 03 紀錄表
+每一行都要填：寫數值，沒量到寫 none，沒做的步驟寫 not done。單位：mm、度、秒。
+次數寫 x/y（y = 真的做了幾次）。[其他] 的四行一定要填。
+=============================================================
+
+日期：2026/12/2
+人員（操作員 / 安全員）：
+
+[準備]
+lab_files_copied（yes / no + send_script.py 的路徑）：yes / /home/robot/workspace2/team14_ws/src/send_script/send_script/send_script.py
+lab_env_ok（yes / no）：yes
+
+[Session setup]
+guide_bar_mm（3 張紙各量的 100 mm 線段，3 個數值）：no need
+guide_reference（d1 = 機器人那一側的桌邊到導引紙中心線、d2 = 底座那一端的桌邊到 box 17 十字，各幾 mm；照片 yes / no）：450,535,yes
+tile1_xy：457.65,678.37
+tile17_xy：48.02,278.20
+teach_distance_mm（程式印出的）：
+session date 2026-12-02 (today: yes)
+tile 1 -> tile 17: 572.7 mm (guide 572.8), pitch 35.79 mm
+ pos       X        Y   from base
+   1   457.65   678.37    818.3
+   2   432.05   653.36    783.3
+   3   406.45   628.35    748.3
+   4   380.84   603.34    713.5
+   5   355.24   578.33    678.7
+   6   329.64   553.32    644.1
+   7   304.04   528.31    609.5
+   8   278.44   503.30    575.2
+   9   252.83   478.28    541.0
+  10   227.23   453.27    507.0
+  11   201.63   428.26    473.4
+  12   176.03   403.25    440.0
+  13   150.43   378.24    407.1
+  14   124.83   353.23    374.6
+  15    99.22   328.22    342.9
+  16    73.62   303.21    312.0
+  17    48.02   278.20    282.3
+webcam points: not set
+
+check_pos9_mm：13.07
+reuse_diff_mm（只有第二天用 reuse 時填，其他寫 not needed）：NOT NEED
+guide_left_on_table（yes / no）：
+setup_minutes：50
+
+[Webcam]
+webcam_model（攝影機標籤上的 M/N，每次都要填，助教的機型可能不同）：V-U0028
+webcam_device：
+webcam_distance_mm：475
+webcam_lens_height_mm（有墊高就寫盒子高度）：40
+webcam_rack_hides_faces（yes / no）：
+usb_cam_framerate_used：10.0
+ros_distro：jazzy
+usb_cam_installed：yes
+usb_cam_params_copied：no
+webcam_video_device：/dev/video0
+usb_cam_log_size_format：1920x1080 via mmap (mjpeg2rgb)
+webcam_topics：/camera_info, /image_raw, /image_raw/compressed, /image_raw/compressedDepth, /image_raw/theora, /image_raw/zstd
+webcam_source_used：ros
+webcam_size_format：1920 x 1080，encoding rgb8
+webcam_17_visible：yes，無缺牌
+columns_pos1：left
+columns_method：click
+columns_numbers_ok：yes
+labels_saved（labels_A / labels_B 各 yes / no）：yes/yes
+labels_order_ok（yes / no；擺錯的話寫哪幾格放了什麼）：yes
+
+[TM camera]
+driver_ok（yes / no）：
+camera_ok（yes / no）：
+first_snap_arm_moved（yes / no）：
+photo_pose（X Y Z RX RY RZ）：
+center_in_view（yes / no）：
+faceup_1（saved yes / no）：
+faceup_2（saved yes / no）：
+center_empty（saved yes / no）：
+zones_1（saved yes / no）：
+zones_2（saved yes / no）：
+photo_times_s（5 個 image after 的數字）：
+webcam_arm_blocks_at_photo_pose（no / 擋住哪幾號）：
+row_top_pose（從上面拍牌排的 X Y Z RX RY RZ；兩個姿態就寫兩組）：
+row_top_all17（yes / no + 缺哪幾號）：
+row_top_saved（row_top_17 / row_top_gaps / row_top_guide 各 yes / no）：
+seat_order（上家 / 對家 / 下家各是誰）：
+zones_photo（yes / no）：
+
+[Fingers + picks]
+finger_length_mm：
+finger_thickness_mm：
+gripper_open_mm：
+finger_photo（yes / no）：
+grip_rz：
+grip_height_used（15 或設的值）：
+release_z_used（127.0 或設的值）：
+check_ok（yes / no）：
+pick_dryrun_ok（yes / no）：
+first_release_facedown（yes / no）：
+picks_pos9（x/7）：
+pick_pos1（y / n / not reachable）：
+pick_pos2（y / n / not reachable）：
+pick_pos3（y / n / not reachable）：
+pick_neighbours_moved（none / 哪幾號）：
+pick_dropped（掉牌次數）：
+pick_notes：
+
+[Releases]
+release_faceup（x/10）：
+release_in_zone（x/10）：
+release_spread_mm（落點之間最大的距離）：
+release_landing（照片 yes / no，或 10 個點）：
+tilt_flip_used（0 / 1；換過的話寫第幾次開始換）：
+release_notes：
+
+[Fallback]
+fallback_used（yes / no；yes 的話寫哪裡失敗）：
+
+[其他]
+今天做到哪一步：已設定夾牌 Rz 133.53°、手指長 32 mm、厚 9 mm。第 21 頁乾跑因缺少 robot.photo_pose 停止，手臂未移動，尚未實際夾牌。
+問題（哪一步、發生什麼事）：
+每個 block 花了多少分鐘（準備 / Session setup / Webcam / TM camera / Fingers + picks / Releases / 結束）：
+教學哪裡看不懂：
+
+

@@ -1,0 +1,710 @@
+{
+ "row_17_retake": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "8p",
+    "read": "8p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.353,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 2,
+    "truth": "7p",
+    "read": "7p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.402,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 3,
+    "truth": "6p",
+    "read": "6p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.346,
+    "runner_up": "8p"
+   },
+   {
+    "pos": 4,
+    "truth": "5p",
+    "read": "5p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.301,
+    "runner_up": "4p"
+   },
+   {
+    "pos": 5,
+    "truth": "4p",
+    "read": "4p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.372,
+    "runner_up": "5p"
+   },
+   {
+    "pos": 6,
+    "truth": "3p",
+    "read": "3p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.584,
+    "runner_up": "C"
+   },
+   {
+    "pos": 7,
+    "truth": "2p",
+    "read": "2p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.451,
+    "runner_up": "C"
+   },
+   {
+    "pos": 8,
+    "truth": "1p",
+    "read": "1p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.453,
+    "runner_up": "W"
+   },
+   {
+    "pos": 9,
+    "truth": "9m",
+    "read": "9m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.19,
+    "runner_up": "6m"
+   },
+   {
+    "pos": 10,
+    "truth": "8m",
+    "read": "8m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.228,
+    "runner_up": "6m"
+   },
+   {
+    "pos": 11,
+    "truth": "7m",
+    "read": "7m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.243,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 12,
+    "truth": "6m",
+    "read": "6m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.2,
+    "runner_up": "9m"
+   },
+   {
+    "pos": 13,
+    "truth": "5m",
+    "read": "5m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.199,
+    "runner_up": "3m"
+   },
+   {
+    "pos": 14,
+    "truth": "4m",
+    "read": "4m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.21,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 15,
+    "truth": "3m",
+    "read": "3m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.08,
+    "runner_up": "2m"
+   },
+   {
+    "pos": 16,
+    "truth": "2m",
+    "read": "2m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.13,
+    "runner_up": "3m"
+   },
+   {
+    "pos": 17,
+    "truth": "1m",
+    "read": "1m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.283,
+    "runner_up": "7m"
+   }
+  ],
+  "seconds_17": 0.569
+ },
+ "labels_A_flip": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "8p",
+    "read": "8p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.333,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 2,
+    "truth": "7p",
+    "read": "7p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.429,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 3,
+    "truth": "6p",
+    "read": "6p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.289,
+    "runner_up": "8p"
+   },
+   {
+    "pos": 4,
+    "truth": "5p",
+    "read": "5p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.279,
+    "runner_up": "4p"
+   },
+   {
+    "pos": 5,
+    "truth": "4p",
+    "read": "4p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.351,
+    "runner_up": "5p"
+   },
+   {
+    "pos": 6,
+    "truth": "3p",
+    "read": "3p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.572,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 7,
+    "truth": "2p",
+    "read": "2p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.458,
+    "runner_up": "5m"
+   },
+   {
+    "pos": 8,
+    "truth": "1p",
+    "read": "1p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.463,
+    "runner_up": "W"
+   },
+   {
+    "pos": 9,
+    "truth": "9m",
+    "read": "9m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.183,
+    "runner_up": "6m"
+   },
+   {
+    "pos": 10,
+    "truth": "8m",
+    "read": "8m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.209,
+    "runner_up": "6m"
+   },
+   {
+    "pos": 11,
+    "truth": "7m",
+    "read": "7m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.22,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 12,
+    "truth": "6m",
+    "read": "6m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.191,
+    "runner_up": "9m"
+   },
+   {
+    "pos": 13,
+    "truth": "5m",
+    "read": "5m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.195,
+    "runner_up": "3m"
+   },
+   {
+    "pos": 14,
+    "truth": "4m",
+    "read": "4m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.177,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 15,
+    "truth": "3m",
+    "read": "3m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.056,
+    "runner_up": "2m"
+   },
+   {
+    "pos": 16,
+    "truth": "2m",
+    "read": "2m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.106,
+    "runner_up": "1m"
+   },
+   {
+    "pos": 17,
+    "truth": "1m",
+    "read": "1m",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.184,
+    "runner_up": "2m"
+   }
+  ],
+  "seconds_17": 0.587
+ },
+ "labels_B_flip": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "9p",
+    "read": "9p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.388,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 2,
+    "truth": "1s",
+    "read": "1s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.453,
+    "runner_up": "E"
+   },
+   {
+    "pos": 3,
+    "truth": "2s",
+    "read": "2s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.493,
+    "runner_up": "C"
+   },
+   {
+    "pos": 4,
+    "truth": "3s",
+    "read": "3s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.5,
+    "runner_up": "5s"
+   },
+   {
+    "pos": 5,
+    "truth": "4s",
+    "read": "4s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.171,
+    "runner_up": "5s"
+   },
+   {
+    "pos": 6,
+    "truth": "5s",
+    "read": "5s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.148,
+    "runner_up": "4s"
+   },
+   {
+    "pos": 7,
+    "truth": "6s",
+    "read": "6s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.32,
+    "runner_up": "9s"
+   },
+   {
+    "pos": 8,
+    "truth": "7s",
+    "read": "7s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.248,
+    "runner_up": "9s"
+   },
+   {
+    "pos": 9,
+    "truth": "8s",
+    "read": "8s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.503,
+    "runner_up": "4s"
+   },
+   {
+    "pos": 10,
+    "truth": "9s",
+    "read": "9s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.267,
+    "runner_up": "7s"
+   },
+   {
+    "pos": 11,
+    "truth": "E",
+    "read": "E",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.375,
+    "runner_up": "C"
+   },
+   {
+    "pos": 12,
+    "truth": "S",
+    "read": "S",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.337,
+    "runner_up": "W"
+   },
+   {
+    "pos": 13,
+    "truth": "W",
+    "read": "W",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.303,
+    "runner_up": "S"
+   },
+   {
+    "pos": 14,
+    "truth": "N",
+    "read": "N",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.421,
+    "runner_up": "S"
+   },
+   {
+    "pos": 15,
+    "truth": "C",
+    "read": "C",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.357,
+    "runner_up": "E"
+   },
+   {
+    "pos": 16,
+    "truth": "F",
+    "read": "F",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.392,
+    "runner_up": "W"
+   },
+   {
+    "pos": 17,
+    "truth": "P",
+    "read": "P",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.549,
+    "runner_up": "1m"
+   }
+  ],
+  "seconds_17": 0.623
+ },
+ "row_17_armpose": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "rows": [
+   {
+    "pos": 1,
+    "truth": "9p",
+    "read": "9p",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.395,
+    "runner_up": "6p"
+   },
+   {
+    "pos": 2,
+    "truth": "1s",
+    "read": "1s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.441,
+    "runner_up": "E"
+   },
+   {
+    "pos": 3,
+    "truth": "2s",
+    "read": "2s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.491,
+    "runner_up": "C"
+   },
+   {
+    "pos": 4,
+    "truth": "3s",
+    "read": "3s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.502,
+    "runner_up": "5s"
+   },
+   {
+    "pos": 5,
+    "truth": "4s",
+    "read": "4s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.156,
+    "runner_up": "5s"
+   },
+   {
+    "pos": 6,
+    "truth": "5s",
+    "read": "5s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.141,
+    "runner_up": "4s"
+   },
+   {
+    "pos": 7,
+    "truth": "6s",
+    "read": "6s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.329,
+    "runner_up": "9s"
+   },
+   {
+    "pos": 8,
+    "truth": "7s",
+    "read": "7s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.213,
+    "runner_up": "9s"
+   },
+   {
+    "pos": 9,
+    "truth": "8s",
+    "read": "8s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.512,
+    "runner_up": "4s"
+   },
+   {
+    "pos": 10,
+    "truth": "9s",
+    "read": "9s",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.269,
+    "runner_up": "7s"
+   },
+   {
+    "pos": 11,
+    "truth": "E",
+    "read": "E",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.372,
+    "runner_up": "C"
+   },
+   {
+    "pos": 12,
+    "truth": "S",
+    "read": "S",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.339,
+    "runner_up": "W"
+   },
+   {
+    "pos": 13,
+    "truth": "W",
+    "read": "W",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.22,
+    "runner_up": "S"
+   },
+   {
+    "pos": 14,
+    "truth": "N",
+    "read": "N",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.43,
+    "runner_up": "S"
+   },
+   {
+    "pos": 15,
+    "truth": "C",
+    "read": "C",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.368,
+    "runner_up": "E"
+   },
+   {
+    "pos": 16,
+    "truth": "F",
+    "read": "F",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.441,
+    "runner_up": "W"
+   },
+   {
+    "pos": 17,
+    "truth": "P",
+    "read": "P",
+    "ok": true,
+    "accepted": true,
+    "margin": 0.564,
+    "runner_up": "4s"
+   }
+  ],
+  "seconds_17": 0.612
+ }
+}

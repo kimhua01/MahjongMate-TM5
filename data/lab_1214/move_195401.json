@@ -1,0 +1,119 @@
+{
+ "test": "move",
+ "pose": [
+  419.39,
+  179.79,
+  682.27,
+  -179.99,
+  0.0,
+  135.0
+ ],
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab06/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "t": 2.283,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.471,
+   "event": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 30,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.38465,
+     0.30209,
+     0.68465,
+     -3.14151,
+     -9e-05,
+     1.74906
+    ],
+    "tool0_pose": [
+     0.38465,
+     0.30209,
+     0.68465,
+     -3.14151,
+     -9e-05,
+     1.74906
+    ]
+   }
+  },
+  {
+   "t": 2.471,
+   "event": "project_speed_warning",
+   "expected": 100,
+   "got": 30
+  },
+  {
+   "t": 2.502,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,20,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  },
+  {
+   "t": 6.582,
+   "event": "arrived",
+   "seconds": 4.08,
+   "expected_s": 4.0,
+   "project_speed": 30,
+   "messages": 272,
+   "lines": 1,
+   "err_mm": 0.017,
+   "err_deg": 0.003
+  }
+ ],
+ "attention": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "19:53:52"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 3.4,
+   "source": "attention",
+   "program": "pick_test move",
+   "at": "19:53:55"
+  }
+ ],
+ "screen": [
+  "[script] PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,20,200,0,false)",
+  "[wait] until the arm has arrived: expected 4.0 s",
+  "Before you type YES, all of these must be true:",
+  "  1. You ran the dry run first: python3 tools/pick_test.py --dry-run move ...",
+  "  2. The arm is higher than safe_z now and nothing is between it and the target.",
+  "  3. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "[  2.283 s] names {\"send_script\": \"/send_script\", \"ask_sta\": \"/ask_sta\", \"sta_response\": \"/sta_response\", \"AskSta_type\": true, \"StaResponse_type\": true}",
+  "[  2.471 s] project_speed {\"expected\": 100, \"topic\": \"/feedback_states\", \"state\": {\"project_speed\": 30, \"ma_mode\": 0, \"project_run\": true, \"robot_error\": false, \"tool_pose\": [0.38465, 0.30209, 0.68465, -3.14151, -9e-05, 1.74906], \"tool0_pose\": [0.38465, 0.30209, 0.68465, -3.14151, -9e-05, 1.74906]}}",
+  "[  2.471 s] project_speed_warning {\"expected\": 100, \"got\": 30}",
+  "WARNING: TMflow project speed 30 % (robot.project_speed_pct is 100 %). The program waits for the arm to arrive, so only the time changes.",
+  "[  2.502 s] send_script {\"script\": \"PTP(\\\"CPP\\\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,20,200,0,false)\", \"reply\": \"tm_msgs.srv.SendScript_Response(ok=True)\", \"ok\": true}",
+  "[  6.582 s] arrived {\"seconds\": 4.08, \"expected_s\": 4.0, \"project_speed\": 30, \"messages\": 272, \"lines\": 1, \"err_mm\": 0.017, \"err_deg\": 0.003}"
+ ]
+}

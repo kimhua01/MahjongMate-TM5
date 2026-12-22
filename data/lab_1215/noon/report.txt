@@ -1,0 +1,170 @@
+MahjongMate 實驗 07 紀錄表（12/15）
+日期：2026-12-15      人員：景翔、耘亞（待確認）
+
+==== 步驟 1a　解壓縮、資料夾、紀錄表 ====
+開始時間：10:11（約）
+source lab_env.sh 最後一行是 send_script OK（yes / no）：yes
+照片/影片檔名：none
+
+==== 步驟 1b　lab_values.json ====
+release_z（應該是 130.0）：130.0
+照片/影片檔名：none
+
+==== 步驟 1c　TMflow RosNode + TM driver ====
+project_run（yes / no）：yes
+project_speed_shown（應該是 100）：100
+照片/影片檔名：none
+
+==== 步驟 1d　usb_cam、終端機 4/5/6、latest.png ====
+N（/dev/videoN）：0
+終端機 4、5 在執行中（yes / no）：yes
+live_view 有畫面（yes / no）：yes
+latest.png 修改時間（1d-2）：2026-12-14 21:47:28
+照片/影片檔名：image(20261215-022032).webp
+
+==== 步驟 1e　位置檔、S1、check、status ====
+check_ok（yes / no）：yes
+release_z：130.0
+status_ok（yes / no）：yes
+照片/影片檔名：none
+
+==== 步驟 2　17 張牌、place、setup、兩張圖 ====
+touch_stand_ok（yes / no）：yes
+row_order_ok（yes / no）：yes
+place 幾輪、OK（yes / no）：2 輪（按 1 次 Enter）、yes
+SETUP CHECK PASS（yes / no）、setup 打了幾次：yes、1 次
+latest.png 時間有變（yes / no）：yes
+setup_top 圖框都對（yes / no）：yes
+webcam_setup 圖框都對（yes / no）：yes
+結束時間（10:30 前）：10:29（約）
+照片/影片檔名：image(20261215-022842).webp、image(20261215-022918).webp
+
+==== 步驟 3　準確度測試（S1）====
+開始時間：10:30（約）
+結束時間：10:40
+ACCURACY TEST 最後一行（PASS / FAIL）：PASS
+tile 17 - tile 1 那一行（原樣抄）：tile 17 - tile 1 = +3.00 mm (about 0: a fixed offset; larger: a scale error)
+按鍵有沒有用（yes / no / ruler）：yes
+status 的 camera picks / pushes 那一行：camera picks / pushes: allowed (accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm))
+FAIL 的話：程式印的備用方法抄在這裡：N/A
+照片/影片檔名：待確認
+
+==== 步驟 4　情境 1 和 2（S2），各兩次 ====
+開始時間：10:42
+結束時間：11:15
+
+情境 1 第 1 次：
+game_104209.jsonl / Y / Y / yes / 未將吃牌移至第 17 格旁
+備註：第 13 格保留南風，機械臂自行辨識並打出，
+隨後正常完成吃牌及打出北風。無 CHECK、STOP。
+
+情境 1 第 2 次：
+game_105028.jsonl / Y / yes / yes / N
+備註：完成吃牌及打出北風後，整理吃牌區，
+Webcam 疑似將平放麻將透過第 14 格露出的白色側面
+誤判為新摸入的一萬，觸發額外打牌決策。
+TM 相機連續三次檢查失敗，CameraStop。
+
+情境 2 第 1 次：
+game_110542.jsonl / Y / Y / yes / 未將吃牌移至第 17 格旁
+備註：正常完成不相鄰吃牌及打出北風，
+無 CHECK、STOP。
+
+情境 2 第 2 次：
+game_110815.jsonl / yes / Y / yes / 未將吃牌移至第 17 格旁
+備註：第 8、11 格完全倒平，北風成功夾走。
+吃牌後曾正確辨識 14 張。
+打出北風後 Webcam 將平放的麻將誤判為直立牌，
+依序辨識到 15、14、14 張，預期為 13 張。
+多辨識位置依序為 [8,11]、[11]、[11]。
+連續三次 CHECK 後輸入 q 結束。
+
+錯誤碼、照片檔名、做了哪幾步復原：
+CameraStop、CHECK standing tiles count mismatch。
+look_fail_105323.jpg
+image(20261215-030213).webp
+image(20261215-030223).webp
+image(20261215-031051).webp
+檢查 TM 相機及 Webcam 照片、分析 JSONL standing 欄位，
+未修改程式、未重新校正。
+
+影片檔名：待確認
+
+==== 步驟 5　12:00 打包 ====
+zip_ok（yes / no）：
+傳給 Peter 的時間：
+照片/影片檔名：
+
+==== 步驟 6　情境 3、4、5，亮牌 ×3 ====
+開始時間：
+結束時間：
+情境 3 每一次：log 檔名 / 牌倒平 / 丟牌在放牌區 / 人工修正次數和內容：
+情境 4 每一次：log 檔名 / 機器人有沒有不動 / x 有沒有來得及 / 人工修正：
+情境 5 每一次：log 檔名 / 10 張倒平幾張（倒不平的第幾格）/ 台數 / 人工修正：
+亮牌第 1 次：log 檔名 / 成功（yes / no）/ 倒平幾張：
+亮牌第 2 次：同上：
+亮牌第 3 次：同上：
+錯誤碼、照片檔名、做了哪幾步復原：
+影片檔名：
+
+==== 步驟 7　情境 6 完整牌局 ×2，錄影 ====
+開始時間：
+結束時間：
+第 1 局：log 檔名 / 影片檔名 / 整局幾分鐘：
+第 1 局人工修正（第幾輪、做了什麼；沒有寫 none）：
+第 2 局：log 檔名 / 影片檔名 / 整局幾分鐘：
+第 2 局人工修正（第幾輪、做了什麼；沒有寫 none）：
+有一局完全不用人修正（yes / no）：
+錯誤碼、照片檔名、做了哪幾步復原：
+
+==== 步驟 8　17:30 打包 ====
+zip_ok（yes / no）：
+傳給 Peter 的時間：
+
+==== 步驟 9　晚上 ====
+開始時間：
+結束時間：
+重做了哪些、結果（PASS / FAIL）、log 檔名：
+花牌（T4.6，Peter 在現場）：
+計時安裝 ≤ 7 分鐘（T4.5，Peter 在現場）開始 / 結束時間：
+照片/影片檔名：
+
+==== 錯誤復原紀錄（每發生一次寫一段，沒有寫 none）====
+時間：
+錯誤碼和訊息：
+照片檔名：
+做了第幾步（1–7）：
+
+==== 步驟 10　收拾、打包、複製 ====
+table_clean（yes / no）：
+tmflow_back_to_RosNode（yes / no）：
+zip_ok（lab_1215.zip、lab_1215_noon.zip、lab_1215_1730.zip 都在：yes / no）：
+folder_copied（MahjongMate_lab07_1215：yes / no）：
+照片/影片檔名：
+
+==== 其他 ====
+其他想讓 Peter 知道的事：
+
+步驟 1b：第一次 check 因缺少 session_layout.json 而 STOP。
+提前執行步驟 1e 的 session_setup.py auto 後重新檢查，成功通過。
+Log：pick_test_check_101418.json
+重新檢查：pick_test_check_101619.json
+
+步驟 1c：Driver 連線成功後出現 4 次 package length not valid 警告，後續 place 和 setup 均成功執行。
+
+步驟 1d：出現 white_balance_temperature_auto、exposure_auto、
+focus_auto 的 unknown control 警告，Live View 正常顯示。
+
+
+教學哪裡看不懂、哪一步最容易出錯（一兩句）：
+
+==== 帶回來 ====
+- lab_1215_noon.zip、lab_1215_1730.zip、lab_1215.zip
+- MahjongMate_lab07_1215/（整個資料夾）
+- 這份紀錄表（report.txt）
+- 手機照片和影片（錯誤畫面、情境、完整牌局 ×2、亮牌），檔名和上面一致
+用 USB、Google Drive 或 LINE 交給 Peter。
+
+
+
+

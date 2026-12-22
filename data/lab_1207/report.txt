@@ -1,0 +1,95 @@
+MahjongMate 實驗 04 v2 紀錄表（12/07，實驗 A）
+每一行都要填：寫數值，沒量到寫 none，沒做的步驟寫 not done。單位：mm、度、秒。
+每一行都要有字，不要留空行。沒做完的步驟寫 not done，週四接著做。
+=============================================================
+
+日期：
+人員（操作員 / 安全員）：
+time_booked（預約時段）：19:00-21:00
+time_real（實際開始–結束，例如 19:02-20:55；開始時先寫開始，步驟 9 打包前寫結束）：
+speed_used_today（S1 / S0；步驟 4 之後填）：
+
+[步驟 1 解壓縮、TMflow 另存、TM driver、usb_cam、lab values、check]
+setup_start（步驟 1 開始時間）：19:10
+save_as_button（TMflow 另存按鈕實際的名字）：未找到；File 選單只顯示 New、Save、Open
+copy_ok（RosNode_T14 能用：yes / no）：no（未建立副本，本次使用原本的 RosNode）
+tmflow_screen_place（TMflow 在哪個螢幕操作）：顯示 TMflow 的 Philips 螢幕
+cp_n_done（yes / no）：yes
+check_ok（yes / no；no 的話寫 STOP 那一行）：yes
+
+[步驟 2 方法 B：導引紙]
+align_box1（ok / moved）： moved
+align_box17（ok / moved）：ok；在 Z = 124.40 mm 時無法繼續下降
+box9_look（ok / 幾 mm 和方向）：ok
+guide_minutes（步驟 2 實際分鐘數）：10
+
+[步驟 3 Row A、網路攝影機、columns]
+row_A_order_ok（yes / no；no 的話寫哪個 box 放了哪張牌）：yes
+webcam_taped（yes / no）：待確認；底座和線都已貼牢就填 yes
+columns_ok（yes / no）：待確認；若已點完 17 張並按 Enter 儲存，填 yes
+positions_picture_ok（yes / no；17 個點都在 17 張牌上）：待確認；若已看過標記圖，且 1–17 都在對應牌面上，填 yes
+
+[步驟 4 S1 速度檢查]
+tmflow_speed_percent（TMflow 畫面上的專案速度 %）：40
+s1_pick_ok（yes / no）：yes
+s1_problem（none / 原因）：none（夾牌成功，未回報異常）
+video（手機影片檔名）：
+speed_used_today（S1 / S0）：S1
+
+[步驟 5 Minimum 打牌 x 1]
+run1 screen_discard（畫面打的牌和位置）：1p（一筒），position 8（box 8）
+run1 picked（yes / no）：yes
+run1 face_up（yes / no）：yes
+run1 in_spot1（yes / no）：yes
+run1 neighbours_moved（none / 哪幾號）：none
+run1 question_appeared（no / 問題和答案）：no
+run1 seconds（從 YES 到 end:）：26(速度60%)
+run1 log（log 檔名）：game_195954.jsonl
+備註：step 2 讀取 4 張影像，未取得連續兩張一致的辨識結果，因此未確認 box 8 已清空。
+
+[步驟 6 Minimum 自摸 x 1]
+run1 drawn_tile_put（1m 正著）：1m（一萬，正著放入 box 17）
+run1 win_shown（yes / no）：yes
+run1 question_appeared（no / 問題和答案）：no
+run1 seconds（從放牌到 WIN）：8 秒
+run1 log（log 檔名）：game_201634.jsonl
+
+[步驟 7 TM 相機曝光（限時 20 分鐘）]
+exp_before_saved（yes / no）：
+exp_before_too_white（yes / no）：
+job1_found（yes / no；在哪裡找到）：
+orig_values_photo（照片檔名）：
+orig_shutter（原本的 shutter 數值）：
+shutter_tries（每次試的 shutter 數值）：
+lighting_final（最後的 Lighting；沒改寫 unchanged）：
+exp_after_1（紅綠看得到：yes / no）：
+exp_after_2：
+exp_after_3：
+original_unchanged（原本 RosNode 的 job1 沒變：yes / no）：
+
+[步驟 8 牌靠在一起（17 張全部靠在一起，夾和推都只動中間 box 9 的九萬）]
+row_length_mm（17 張總長，mm）：420
+touch_stand_ok（貼在一起都站得穩：yes / no）：yes
+top_touch_135_all17（yes / no / 看得到幾張）：no（13 張完整，第 14 張部分入鏡）
+top_touch_45_all17（yes / no / 看得到幾張 / not done）：yes（17 張完整入鏡）
+touch_saved（touch_1、touch_2、touch_gap 都有存：yes / no）：yes
+touch_pick1（第 1 次夾）picked / face_up / in_spot1 / neighbours_moved：yes/yes/yes/none
+touch_pick2（第 2 次夾）picked / face_up / in_spot1 / neighbours_moved：yes/yes/yes/none
+touch_pick3（第 3 次夾）picked / face_up / in_spot1 / neighbours_moved：yes/yes/yes/none
+direction_deg_used（134.33 / 314.33）：
+fingertip_side_ok（yes / no）：
+X Y（dry-run 印出的 fingertip down at）：
+push1（第 1 次推）push_face_up / push_neighbours_moved / push_fingertip_touch / push_seconds：
+push2（第 2 次推）push_face_up / push_neighbours_moved / push_fingertip_touch / push_seconds：
+
+[步驟 9 收拾、打包]
+tmflow_back_to_RosNode（yes / no）：
+time_real 結束時間已填（yes / no）：
+
+[其他]
+今天做到哪一步：
+每個步驟實際花了幾分鐘（1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9）：
+教學哪裡看不懂：
+problems（哪一步、發生什麼事；沒有寫 none）：
+
+規則：每一行都要填；沒做的寫 not done。

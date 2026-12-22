@@ -1,0 +1,11 @@
+{
+ "test": "status",
+ "dry_run": false,
+ "exit_code": 0,
+ "error": null,
+ "screen": [
+  "mode (layout.source): camera",
+  "calibration: 1207_single_acc1215 (made 2026-12-15 10:40:12), estimated: zc_mm, nadir_xy",
+  "camera picks / pushes: allowed (accuracy test passed 2026-12-15 with calibration 1207_single_acc1215 (along max 0.6, across max 0.3 mm))"
+ ]
+}

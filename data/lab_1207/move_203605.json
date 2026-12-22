@@ -1,0 +1,30 @@
+{
+ "test": "move",
+ "pose": [
+  273.8,
+  456.83,
+  210.0,
+  180.0,
+  0.0,
+  133.53
+ ],
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_lab04/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "t": 2.29,
+   "event": "names",
+   "send_script": "/send_script",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "AskSta_type": true,
+   "StaResponse_type": true
+  },
+  {
+   "t": 2.329,
+   "event": "send_script",
+   "script": "PTP(\"CPP\",273.80, 456.83, 210.00, 180.00, 0.00, 133.53,30,200,0,false)",
+   "reply": "tm_msgs.srv.SendScript_Response(ok=True)",
+   "ok": true
+  }
+ ]
+}

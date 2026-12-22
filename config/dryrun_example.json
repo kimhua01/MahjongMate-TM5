@@ -1,0 +1,384 @@
+{
+  "_comment": "Dry run on a laptop ONLY. Measured values are copied from mahjongmate.json (workspace corners, hand row, table_z, push height, tiles, gripper, release orientation, zones, release spots); layout.tile1_xy / tile17_xy are the 11/26 values (on the robot they come from config/session_layout.json); every value that is still TBD there is FAKE here. The real arm refuses this file (dry_run_only = true).",
+  "robot": {
+    "dry_run_only": true,
+    "photo_pose": [
+      400.0,
+      300.0,
+      600.0,
+      -180.0,
+      0.0,
+      135.0
+    ],
+    "tool_rx_ry": [
+      180.0,
+      0.0
+    ],
+    "push_rz": 135.0,
+    "finger_width_mm": 18.0,
+    "finger_thickness_mm": 5.0,
+    "finger_length_mm": 25.0,
+    "gripper_max_open_mm": 31.26,
+    "speed_pct": 20,
+    "line_speed_mm_s": 40,
+    "push_speed_mm_s": 20,
+    "near_speed_mm_s": 20,
+    "blend_mm": 15,
+    "ptp_blend_pct": 0,
+    "arrive_pos_mm": 0.5,
+    "arrive_deg": 0.5,
+    "arrive_messages": 3,
+    "project_speed_pct": 60,
+    "feedback_wait_s": 2.0,
+    "acc_ms": 200,
+    "t_ptp_s": 4.0,
+    "t_settle_s": 1.0,
+    "t_grip_s": 1.0,
+    "t_photo_s": 2.0,
+    "grip_close": 1.0,
+    "grip_open": 0.0,
+    "wait_mode": "fixed",
+    "tag_timeout_factor": 2.0,
+    "tag_timeout_margin_s": 5.0,
+    "workspace_xy": [
+      [
+        -100.26,
+        280.0
+      ],
+      [
+        400.26,
+        780.0
+      ],
+      [
+        730.26,
+        300.0
+      ],
+      [
+        430.26,
+        0.0
+      ]
+    ],
+    "min_z": 110.0,
+    "max_z": 800.0,
+    "table_z": 107.2,
+    "safe_z": 250.0,
+    "row_reach_mm": [
+      250.0,
+      850.0
+    ],
+    "discard_mode": "pick",
+    "_comment_project_speed": "12/08 (teammates): the TMflow PROJECT SPEED (+ / - on the robot stick, 5 % per press; manual mode starts at 5 %) scales the commanded speeds; 12/07 ran at 40 % (step 4) and 60 % (from step 5b). project_speed_pct = the project speed our fixed waits are made for; app.main and tools/pick_test.py move / pick / push / reveal read tm_msgs FeedbackState.project_speed on feedback_topic (tmr_ros2: feedback_states) at start, log it, and STOP if it is a different 1..100 value; not reported within feedback_wait_s -> warning only (robot/feedback.py). 60 = the 12/08 default, decision pending.",
+    "project_speed_pct": 60,
+    "feedback_topic": "feedback_states",
+    "feedback_wait_s": 2.0,
+    "_comment_stall": "12/15 (after the 12/14 error 00000009): while the program waits for the arm, no new FeedbackState for feedback_stall_s, robot_error true or project_run false = the controller stopped or the driver lost it: the program stops at once (not after the timeout), does not touch the gripper and prints the recovery steps. 1.0 s: not measured (set 12/15; the driver publishes about 65 messages per second, 12/14 logs).",
+    "feedback_stall_s": 1.0
+  },
+  "layout": {
+    "meld_area": "touching",
+    "tile1_xy": [
+      455.26,
+      665.0
+    ],
+    "tile17_xy": [
+      50.26,
+      260.0
+    ],
+    "n_positions": 17,
+    "pitch_mm": 35.8,
+    "touching": false,
+    "source": "coordinates",
+    "method_b_tile1_xy": [
+      457.65,
+      678.37
+    ],
+    "method_b_tile17_xy": [
+      48.02,
+      278.2
+    ],
+    "center_xy": [
+      490.26,
+      250.0
+    ],
+    "center_corners_xy": [
+      [
+        510.26,
+        500.0
+      ],
+      [
+        240.26,
+        230.0
+      ],
+      [
+        470.26,
+        0.0
+      ],
+      [
+        740.26,
+        270.0
+      ]
+    ],
+    "center_zones": {
+      "_comment": "4 triangles of the center area, split along its diagonals (11/30; seats confirmed by the teammates 11/30, top-down photo data/lab_1126/photos/seats.jpg: robot = right side of the photo, 下家 = top, 對家 = left, 上家 = bottom, play counter-clockwise). Each zone is named by the direction (deg, robot frame) from the center (490.26, 250) to its outer edge; out_135 faces the hand row.",
+      "out_135": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          510.26,
+          500.0
+        ],
+        [
+          240.26,
+          230.0
+        ]
+      ],
+      "out_315": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          470.26,
+          0.0
+        ],
+        [
+          740.26,
+          270.0
+        ]
+      ],
+      "out_045": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          510.26,
+          500.0
+        ],
+        [
+          740.26,
+          270.0
+        ]
+      ],
+      "out_225": [
+        [
+          490.26,
+          250.0
+        ],
+        [
+          240.26,
+          230.0
+        ],
+        [
+          470.26,
+          0.0
+        ]
+      ]
+    },
+    "zone_seats": {
+      "_comment": "zone -> seat (left = 上家, across = 對家, right = 下家). Play goes counter-clockwise; 上家 is on the robot's left. Change one line here if the teammates answer differently.",
+      "out_135": "robot",
+      "out_315": "across",
+      "out_045": "left",
+      "out_225": "right"
+    }
+  },
+  "push": {
+    "direction_deg": 135.0,
+    "height_mm": 24.8,
+    "approach_mm": 30.0,
+    "through_mm": 12.0,
+    "hover_clearance_mm": 30.0,
+    "low_path": true,
+    "max_offset_mm": 5.0,
+    "_comment_reveal": "12/16, reveal only, not chow / pong: level 0 = the 12/15 motion of game_221002 (approach_mm 50, stop before the contact, robot.push_speed_mm_s); level 1 / 2 = one Line through the tile at 60 / 80 mm/s from 30 mm, back 30 mm. One arrival wait per motion, no blends. Change with tools/pick_test.py reveal-level 0 / 1 / 2 / fail. Offline only.",
+    "reveal_level": 0,
+    "reveal_failures": 0,
+    "reveal_levels": [
+      {"push_speed_mm_s": 60, "approach_mm": 30.0},
+      {"push_speed_mm_s": 80, "approach_mm": 30.0}
+    ]
+  },
+  "pick": {
+    "grip_axis": "faces",
+    "grip_rz": 135.0,
+    "grip_height_mm": 16.0,
+    "clearance_mm": 2.0,
+    "body_clearance_mm": 5.0,
+    "carry_z": 200.0,
+    "carry_margin_mm": 10.0,
+    "wall_layers": 2,
+    "release_orientation": [
+      178.49,
+      44.98,
+      132.87
+    ],
+    "min_tilt_margin_deg": 5.0,
+    "t_tilt_s": 2.0,
+    "free_side_shift_mm": 3.0,
+    "near_mm": 15.0,
+    "release_vertical_mm": 30.0,
+    "tilt_flip": false,
+    "release_spots_xy": [
+      [
+        385.3,
+        298.4
+      ],
+      [
+        413.6,
+        326.7
+      ],
+      [
+        441.9,
+        355.0
+      ]
+    ],
+    "release_z": 135.0,
+    "face_offset_mm": 0.0
+  },
+  "nod": {
+    "dz_mm": 30.0,
+    "count": 2
+  },
+  "tiles": {
+    "width_mm": 24.7,
+    "height_mm": 32.8,
+    "thickness_mm": 19.3
+  },
+  "vision": {
+    "_comment": "FAKE / stand-in values for dry runs and tests: phone-photo templates (vision/templates/proto_phone), a FAKE homography for 900 x 900 synthetic TM images (config/dryrun_calib_fake.json), cloth_v_max and min_margin chosen for the synthetic images.",
+    "calib_file": "config/dryrun_calib_fake.json",
+    "refresh_s": null,
+    "hand_camera": {
+      "source": "ros",
+      "ros_topic": "image_raw",
+      "ros_timeout_s": 5.0,
+      "device_index": 0,
+      "width": 1920,
+      "height": 1080,
+      "fourcc": "MJPG",
+      "templates_dir": "vision/templates/proto_phone",
+      "face_margin": 0.06,
+      "read_border_px": 10,
+      "min_margin": 0.02,
+      "ivory_s_max": 70,
+      "ivory_v_min": 140,
+      "min_size_frac": 0.6,
+      "occ_rel_v_min": 0.7,
+      "occ_rel_v_max": 1.25,
+      "occ_rel_s_min": 0.35,
+      "occ_rel_s_max": 2.8,
+      "occ_min_face_frac": 0.3,
+      "occ_min_group": 2,
+      "occ_min_top_frac": 0.1, "occ_new_min_rim": 0.12
+    },
+    "center_camera": {
+      "enabled": true,
+      "templates_dir": "vision/templates/proto_phone",
+      "source": "topic",
+      "ros_topic": "techman_image",
+      "image_file": "~/workspace2/team14_ws/hw3_data/latest.png",
+      "ros_timeout_s": 15.0,
+      "ivory_s_max": 70,
+      "ivory_v_min": 140,
+      "cloth_v_max": 60,
+      "min_tile_frac": 0.5,
+      "spot_radius_mm": 15.0,
+      "spot_taken_frac": 0.1
+    },
+    "match": {
+      "face_size_px": [
+        60,
+        80
+      ],
+      "face_margin": 0.06,
+      "border_px": 4,
+      "scales": [
+        0.9,
+        1.0,
+        1.1
+      ],
+      "min_margin": 0.02
+    },
+    "row_top": {
+      "green_h_range": [
+        35,
+        90
+      ],
+      "green_s_min": 60,
+      "green_v_min": 40,
+      "min_blob_frac": 0.2,
+      "clip_margin_mm": 1.0
+    }
+  },
+  "perception": {
+    "agree_offset_mm": 1.0,
+    "max_images": 4
+  },
+  "speed_steps": {
+    "_comment": "Speed steps for tools/pick_test.py speed 0 / 1 / 2 (12/04): the command writes all seven values of a step into config/lab_values.json at once. Line speeds in mm/s, PTP speed in % (Expression Editor 1.82 examples: Line 100 mm/s, PTP 10 %). S0 = the values used until 12/03, S1 = lab A (12/07), S2 = lab B, only after S1 is clean. The waits are computed from the commanded speed: if the arm is slower than commanded, the gripper acts too early -> back to S0.",
+    "S0": {"robot.speed_pct": 20, "robot.line_speed_mm_s": 40, "robot.push_speed_mm_s": 20, "robot.t_ptp_s": 4.0, "robot.t_settle_s": 1.0, "robot.t_grip_s": 1.0, "pick.t_tilt_s": 4.0, "robot.near_speed_mm_s": 20, "robot.blend_mm": 0, "robot.ptp_blend_pct": 0},
+    "S1": {"robot.speed_pct": 30, "robot.line_speed_mm_s": 80, "robot.push_speed_mm_s": 30, "robot.t_ptp_s": 3.0, "robot.t_settle_s": 0.5, "robot.t_grip_s": 0.7, "pick.t_tilt_s": 3.0, "robot.near_speed_mm_s": 40, "robot.blend_mm": 0, "robot.ptp_blend_pct": 0},
+    "S2": {"robot.speed_pct": 40, "robot.line_speed_mm_s": 150, "robot.push_speed_mm_s": 40, "robot.t_ptp_s": 2.5, "robot.t_settle_s": 0.3, "robot.t_grip_s": 0.5, "pick.t_tilt_s": 2.0, "robot.near_speed_mm_s": 60, "robot.blend_mm": 25, "robot.ptp_blend_pct": 0},
+    "S3": {"robot.speed_pct": 50, "robot.line_speed_mm_s": 200, "robot.push_speed_mm_s": 40, "robot.t_ptp_s": 2.0, "robot.t_settle_s": 0.3, "robot.t_grip_s": 0.5, "pick.t_tilt_s": 1.5, "robot.near_speed_mm_s": 60, "robot.blend_mm": 25, "robot.ptp_blend_pct": 20}
+  },
+  "ui": {
+    "_comment": "ask_after_checks (12/04): the same box gives a doubtful webcam read (margin below min_margin, or a read that would be a 5th copy) on this many steps in a row -> app.main asks the teammate once (app/questions.py). 3 = chosen value.",
+    "ask_after_checks": 3,
+    "_comment_check_images": "check_images_max (12/08: save the webcam images when app.main stops with CHECK): every CHECK step (no snapshot, or the discard refused before moving) saves its webcam images (up to perception.max_images) as data/lab_MMDD/webcam/check_<game log>_<step>_<k>.jpg, for at most this many CHECK steps per run (0 = never). 10 set 12/08 (about 1 MB per image).",
+    "check_images_max": 10,
+    "_comment_attention": "Attention signal while a program waits for a teammate (12/09 17:40, app/attention.py): gripper clap at the photo pose or the top pose when no tile is held and the arm stands still (open / close clap_times times, clap_pause_s per half; never a nod), repeated every clap_every_s (20) until the answer; clap_still_margin_s = extra time after the last motion (plus the time the arm runs behind at robot.project_speed_pct with fixed waits). sound \"auto\" = paplay + freedesktop bell / complete, spd-say, terminal bell (first that works; one test sound at the start of a real run), \"off\" = none. state_file: written atomically in data/lab_MMDD/ for tools/live_view.py (real runs only). live_view_*: the viewer reads the state file live_view_hz times a second, shows the asked box live_view_zoom times larger in a corner, and fits the image into live_view_max_px [width, height]. Not measured (set 12/09): clap_times 2 (twice), clap_pause_s 0.8, clap_still_margin_s 1.0, live_view_hz 5 (about 5), live_view_zoom 4, live_view_max_px [1280, 720].",
+    "clap_every_s": 20,
+    "clap_times": 2,
+    "clap_pause_s": 0.8,
+    "clap_still_margin_s": 1.0,
+    "sound": "auto",
+    "state_file": "ui_state.json",
+    "live_view_hz": 5,
+    "live_view_zoom": 4,
+    "live_view_max_px": [1280, 720]
+  },
+  "game": {
+    "claim_window_s": 3.0,
+    "_comment_chow_window": "chow_window_s 8.0 (12/16): a chow waits longer than a pong, so the TM camera can see that another seat ponged the tile. 3 s teammate reaction + one TM image period 4.5 s (12/15 games: median 4.0-4.5 s, 9 intervals) = 7.5 -> 8. When the last image does not show the tile clearly on its place, the claim waits longer (app/auto_center.py).",
+    "chow_window_s": 8.0,
+    "claims_enabled": false,
+    "center_input": "typed",
+    "flowers_enabled": false
+  },
+  "scoring": {
+    "_comment": "Tai shown when the ROBOT wins (extra goal, 12/11; mahjong/scoring.py). Values = common Taiwanese 16-tile rules; house rules vary (12/11: say so in the report). Confirmed by the teammates: a flower counts only as a seat flower = the robot's seat number printed on it (West = 3: 3f and 7f). from_dealer 0: no dealer tai is shown (12/11). flower_set 0 and eight_flowers 0: no extra tai for flowers (12/12). 0 = item not used. Seats: dealer = 對家 (East), robot = West, round wind East. concealed_self_drawn replaces concealed + self_drawn; big / small dragons and winds replace their single triplets; flower_set replaces own_flower in that set.",
+    "enabled": true,
+    "round_wind": "E",
+    "seat_wind": "W",
+    "dealer_seat": "across",
+    "values": {
+      "self_drawn": 1,
+      "concealed": 1,
+      "concealed_self_drawn": 3,
+      "single_wait": 1,
+      "all_claimed": 2,
+      "round_wind": 1,
+      "seat_wind": 1,
+      "dragon": 1,
+      "own_flower": 1,
+      "flower_set": 0,
+      "eight_flowers": 0,
+      "all_chows": 2,
+      "three_concealed": 2,
+      "four_concealed": 5,
+      "five_concealed": 8,
+      "all_triplets": 4,
+      "half_flush": 4,
+      "full_flush": 8,
+      "all_honors": 16,
+      "small_dragons": 4,
+      "big_dragons": 8,
+      "small_winds": 8,
+      "big_winds": 16,
+      "from_dealer": 0
+    }
+  }
+}

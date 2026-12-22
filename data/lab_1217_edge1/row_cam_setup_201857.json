@@ -1,0 +1,472 @@
+{
+ "test": "setup",
+ "dry_run": false,
+ "config": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/config/mahjongmate.json + lab_values",
+ "events": [
+  {
+   "event": "attention_wait",
+   "seq": 1,
+   "kind": "question",
+   "boxes": [],
+   "question": "Type YES to start:",
+   "stop": false,
+   "crops": {},
+   "quads": {},
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "20:18:36"
+  },
+  {
+   "event": "attention_answered",
+   "seq": 1,
+   "seconds": 3.6,
+   "source": "attention",
+   "program": "row_cam setup",
+   "t": "20:18:40"
+  },
+  {
+   "kind": "driver_names",
+   "send_script": "/send_script",
+   "set_io": "/set_io",
+   "ask_sta": "/ask_sta",
+   "sta_response": "/sta_response",
+   "sct_response": "/sct_response"
+  },
+  {
+   "kind": "feedback_topic",
+   "name": "/feedback_states"
+  },
+  {
+   "kind": "project_speed",
+   "expected": 100,
+   "topic": "/feedback_states",
+   "state": {
+    "project_speed": 100,
+    "ma_mode": 0,
+    "project_run": true,
+    "robot_error": false,
+    "tool_pose": [
+     0.42383,
+     0.18897,
+     0.67611,
+     -3.10472,
+     0.01492,
+     2.36274
+    ],
+    "tool0_pose": [
+     0.42383,
+     0.18897,
+     0.67611,
+     -3.10472,
+     0.01492,
+     2.36274
+    ]
+   }
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",252.83, 478.28, 682.27, -179.99, 0.00, 45.00,40,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.74,
+   "expected_s": 2.5,
+   "project_speed": 100,
+   "messages": 116,
+   "lines": 1,
+   "err_mm": 0.033,
+   "err_deg": 0.007,
+   "max_gap_s": 0.035
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  },
+  {
+   "source": "camera",
+   "event": "look",
+   "calib_id": "1207_single_acc1215",
+   "problems": [],
+   "scale_factor": 1.0,
+   "standing": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "row_deg": -135.64,
+   "pitch_mm": 24.877,
+   "row_length_mm": 422.9,
+   "n_seams": 15,
+   "n_seams_expected": 15,
+   "width_sd_mm": 0.187,
+   "line_resid_mm": 0.26,
+   "max_line_dev_mm": 0.47,
+   "exposure": {
+    "saturated": 0.0,
+    "p5": 61.0,
+    "p95": 181.0,
+    "p99": 184.0
+   },
+   "exposure_state": "ok",
+   "stretched": false,
+   "centres_xy": [
+    [
+     393.43,
+     606.83
+    ],
+    [
+     375.99,
+     589.0
+    ],
+    [
+     358.29,
+     571.5
+    ],
+    [
+     340.18,
+     554.43
+    ],
+    [
+     321.92,
+     537.5
+    ],
+    [
+     304.44,
+     519.64
+    ],
+    [
+     286.53,
+     502.21
+    ],
+    [
+     268.56,
+     484.99
+    ],
+    [
+     250.72,
+     467.64
+    ],
+    [
+     233.03,
+     450.13
+    ],
+    [
+     215.2,
+     432.77
+    ],
+    [
+     197.22,
+     415.56
+    ],
+    [
+     179.39,
+     398.2
+    ],
+    [
+     162.33,
+     380.47
+    ],
+    [
+     144.44,
+     363.61
+    ],
+    [
+     126.78,
+     346.15
+    ],
+    [
+     108.7,
+     328.43
+    ]
+   ],
+   "scale_mode": "fixed",
+   "raw_pitch_mm": 24.877,
+   "scale_error_pct": 0.718,
+   "edge_dev": {
+    "1": -0.29,
+    "16": -0.09
+   },
+   "image": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/camera/setup_top_201851.jpg",
+   "t": "20:18:51"
+  },
+  {
+   "kind": "send_script",
+   "script": "PTP(\"CPP\",419.39, 179.79, 682.27, -179.99, 0.00, 135.00,40,200,0,false)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK"
+  },
+  {
+   "kind": "arrived",
+   "seconds": 1.74,
+   "expected_s": 2.5,
+   "project_speed": 100,
+   "messages": 116,
+   "lines": 1,
+   "err_mm": 0.024,
+   "err_deg": 0.008,
+   "max_gap_s": 0.035
+  },
+  {
+   "kind": "send_script",
+   "script": "Vision_DoJob(job1)",
+   "ok": true
+  },
+  {
+   "kind": "sct_response",
+   "text": "mahjongmate OK;1"
+  }
+ ],
+ "calib_id": "1207_single_acc1215",
+ "top": {
+  "standing": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "row_deg": -135.64,
+  "pitch_mm": 24.877,
+  "row_length_mm": 422.9,
+  "n_seams": 15,
+  "n_seams_expected": 15,
+  "width_sd_mm": 0.187,
+  "line_resid_mm": 0.26,
+  "max_line_dev_mm": 0.47,
+  "exposure": {
+   "saturated": 0.0,
+   "p5": 61.0,
+   "p95": 181.0,
+   "p99": 184.0
+  },
+  "exposure_state": "ok",
+  "stretched": false,
+  "scale_factor": 1.0,
+  "centres_xy": [
+   [
+    393.43,
+    606.83
+   ],
+   [
+    375.99,
+    589.0
+   ],
+   [
+    358.29,
+    571.5
+   ],
+   [
+    340.18,
+    554.43
+   ],
+   [
+    321.92,
+    537.5
+   ],
+   [
+    304.44,
+    519.64
+   ],
+   [
+    286.53,
+    502.21
+   ],
+   [
+    268.56,
+    484.99
+   ],
+   [
+    250.72,
+    467.64
+   ],
+   [
+    233.03,
+    450.13
+   ],
+   [
+    215.2,
+    432.77
+   ],
+   [
+    197.22,
+    415.56
+   ],
+   [
+    179.39,
+    398.2
+   ],
+   [
+    162.33,
+    380.47
+   ],
+   [
+    144.44,
+    363.61
+   ],
+   [
+    126.78,
+    346.15
+   ],
+   [
+    108.7,
+    328.43
+   ]
+  ],
+  "problems": []
+ },
+ "top_ok": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/camera/top_ok_201851.png",
+ "top_image_raw": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/camera/setup_top_raw_201851.jpg",
+ "top_image": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/camera/setup_top_201851_2.jpg",
+ "center_image": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/camera/setup_center_201855.jpg",
+ "center_outline_px": [
+  [
+   581.9,
+   179.7
+  ],
+  [
+   588.8,
+   1784.0
+  ],
+  [
+   1955.0,
+   1777.4
+  ],
+  [
+   1947.9,
+   174.3
+  ]
+ ],
+ "webcam": {
+  "text": "webcam: 16 faces found (14 of 15 seams, fit 0.64 px, row); saved in config/.auto_setup_xnz35jem/session_layout.json",
+  "points": [
+   [
+    403.0,
+    720.2
+   ],
+   [
+    475.5,
+    719.6
+   ],
+   [
+    548.0,
+    719.1
+   ],
+   [
+    620.6,
+    718.5
+   ],
+   [
+    693.2,
+    717.9
+   ],
+   [
+    765.8,
+    717.4
+   ],
+   [
+    838.4,
+    716.8
+   ],
+   [
+    911.1,
+    716.2
+   ],
+   [
+    983.8,
+    715.7
+   ],
+   [
+    1056.5,
+    715.1
+   ],
+   [
+    1129.3,
+    714.5
+   ],
+   [
+    1202.0,
+    714.0
+   ],
+   [
+    1274.8,
+    713.4
+   ],
+   [
+    1347.7,
+    712.8
+   ],
+   [
+    1420.5,
+    712.3
+   ],
+   [
+    1493.4,
+    711.7
+   ],
+   [
+    1566.3,
+    711.1
+   ]
+  ],
+  "raw": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/webcam/webcam_setup_raw_201856.jpg"
+ },
+ "webcam_image": "/home/robot/workspace2/team14_ws/MahjongMate_TM_Edge1/data/lab_1217/webcam/webcam_setup_201857.jpg",
+ "fails": [],
+ "result": "PASS",
+ "screen": [
+  "This MOVES THE LEFT ARM. Before you type YES, all of these must be true:",
+  "  1. The arm is at the photo pose or higher than safe_z (the first move is a PTP at Z 682).",
+  "  2. Nothing stands higher than the tiles under the arm's path (hands, cables, phone).",
+  "  3. Nobody puts hands or objects on the table behind the row (the webcam looks through).",
+  "  4. One person has a hand on the emergency stop.",
+  "",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "\u001b[1;97;41m#  等你們回答（手臂停著）                                              \u001b[0m",
+  "\u001b[1;97;41m#                                                           \u001b[0m",
+  "\u001b[1;97;41m#  Type YES to start:                                       \u001b[0m",
+  "\u001b[1;97;41m#  請看 live_view 視窗；答案打在這個終端機                                \u001b[0m",
+  "\u001b[1;97;41m############################################################\u001b[0m",
+  "TMflow project speed 100 % (as robot.project_speed_pct).",
+  "TM camera: 16 tiles at slots 1-16, row -135.6 deg, scale x1.0000",
+  "webcam: 16 faces found (14 of 15 seams, fit 0.64 px, row); saved in config/.auto_setup_xnz35jem/session_layout.json",
+  "",
+  "SETUP CHECK: PASS"
+ ]
+}

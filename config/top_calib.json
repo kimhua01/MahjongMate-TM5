@@ -1,0 +1,85 @@
+{
+  "calib_id": "1207_single_acc1215",
+  "_comment": "Guide-free calibration: one image (data/lab_1207/camera/top_touch_45.png) at vision.top.pose over the old method-B guide. row = the reference frame in robot X, Y (old method-B tile 1 / tile 17), not a guide on the table. ESTIMATED: zc_mm (camera height above the table) and the nadir (table point below the camera, assumed at the image centre). The per-look scale self-correction (the touching row as a ruler) and the lab B accuracy test (offset) correct both; the refined calibration gets a new calib_id.",
+  "date": "2026-12-15",
+  "made_at": "10:40:12",
+  "source_image": "data/lab_1207/camera/top_touch_45.png",
+  "pose": [
+    252.83,
+    478.28,
+    682.27,
+    -179.99,
+    0.0,
+    45.0
+  ],
+  "k1": 0.01606475498667526,
+  "model": [
+    0.24062117013755013,
+    -0.00175486527451112,
+    -21.41494489504448,
+    -333.0185453862765
+  ],
+  "size": [
+    2592,
+    1944
+  ],
+  "row": [
+    [
+      457.65,
+      678.37
+    ],
+    [
+      48.02,
+      278.2
+    ]
+  ],
+  "nadir_xy": [
+    319.54442881327725,
+    401.68608452314504
+  ],
+  "nadir_guide": [
+    292.1358206500453,
+    -101.40907340834417
+  ],
+  "zc_mm": 700.0,
+  "estimated": [
+    "zc_mm",
+    "nadir_xy"
+  ],
+  "fit": {
+    "n": 40,
+    "by_kind": {
+      "cross": 7,
+      "bar": 33
+    },
+    "rms_mm": 0.2,
+    "max_mm": 0.47,
+    "k1": 0.01606,
+    "mm_per_px": 0.24258,
+    "rotation_deg": -0.418,
+    "missing": 7,
+    "group_offsets_mm": {
+      "bar@273": [
+        0.86,
+        2.44
+      ],
+      "bar@488": [
+        0.7,
+        0.74
+      ],
+      "bar@6": [
+        -0.43,
+        1.18
+      ]
+    }
+  },
+  "post": {
+    "d_st": [
+      -0.22786400811048135,
+      2.7584555780945816
+    ],
+    "f": 1.0075905126624713
+  },
+  "scale_from_look": 1.0,
+  "note": "corrected by the accuracy test 2026-12-15 (from 1207_single_acc1210, the look's scale x1.0000 included; scale fixed from now on)"
+}

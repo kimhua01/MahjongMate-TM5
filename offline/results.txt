@@ -1,0 +1,19 @@
+PASS 004 two real frames N A
+PASS 008 two real frames 4s L
+PASS 013 two real frames C R
+PASS 018 two real frames 3p R
+PASS 019 rejected: no new tile
+PASS 020 rejected: shape or size
+PASS 021 edge: best 4m score 0.907 margin 0.149
+PASS single image never queued
+PASS duplicated image logic only (not two real frames)
+PASS second change inside table refused
+PASS 004 synthetic edge [None, 'N A']
+PASS 008 synthetic edge [None, '4s L']
+PASS 013 synthetic edge [None, 'C R']
+PASS 018 synthetic edge [None, '3p R']
+PASS 026 rejected: scene moved
+PASS 028 rejected: multiple changes
+PASS simulation short_1221
+PASS simulation script
+OFFLINE PASS / No arm commands

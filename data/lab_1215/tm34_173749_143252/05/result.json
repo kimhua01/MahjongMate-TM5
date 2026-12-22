@@ -1,0 +1,85 @@
+{
+  "result": "P",
+  "description": "白",
+  "frames": [
+    {
+      "status": "P",
+      "regions": 1,
+      "lost_px": 98,
+      "tile": "P",
+      "score": 0.698,
+      "margin": 0.225,
+      "runner_up": "5m",
+      "accepted": true,
+      "center": [
+        1151.9,
+        472.8
+      ],
+      "quad": [
+        [
+          1099.0,
+          409.0
+        ],
+        [
+          1228.0,
+          442.0
+        ],
+        [
+          1204.0,
+          537.0
+        ],
+        [
+          1076.0,
+          505.0
+        ]
+      ],
+      "zh": "白",
+      "runner_zh": "五萬",
+      "reason": "best P score 0.698 margin 0.225"
+    },
+    {
+      "status": "P",
+      "regions": 1,
+      "lost_px": 165,
+      "tile": "P",
+      "score": 0.702,
+      "margin": 0.244,
+      "runner_up": "5m",
+      "accepted": true,
+      "center": [
+        1151.8,
+        473.0
+      ],
+      "quad": [
+        [
+          1099.0,
+          409.0
+        ],
+        [
+          1228.0,
+          442.0
+        ],
+        [
+          1205.0,
+          536.0
+        ],
+        [
+          1075.0,
+          504.0
+        ]
+      ],
+      "zh": "白",
+      "runner_zh": "五萬",
+      "reason": "best P score 0.702 margin 0.244"
+    }
+  ],
+  "inputs": [
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_base.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_05a.png",
+    "/home/robot/workspace2/team14_ws/MahjongMate_lab07/data/lab_1215/camera/tm34_173749_143252_05b.png"
+  ],
+  "seat": null,
+  "game_input": false,
+  "templates": "webcam",
+  "version": "tm34.1"
+}

@@ -1,0 +1,243 @@
+MahjongMate 實驗 05b 紀錄表（12/10，實驗 B，不用導引紙）
+程式印在畫面上的字和數字都會自動存進 data/lab_1210/ 的檔案（會一起打包），不用抄。
+這張表只填你們用眼睛看到的結果、時間、yes / no、次數、檔名。
+每一行都要填：寫 yes / no、時間、次數或量到的數字，沒量到寫 none，沒做的步驟寫 not done。單位：mm、度、秒。
+每一行都要有字，不要留空行。沒做完的步驟寫 not done，接著做下一步。
+=============================================================
+
+三條規則（今天每一步都適用）
+1. 計時區塊 A、1、2、3、4：每個區塊寫「開始時間」和「結束時間」（HH:MM）。
+   原因：12/21 demo 的 20 分鐘 slot 前可能沒有準備時間（Q18），要知道每個區塊要幾分鐘。
+2. 某一步失敗，或程式印出 CHECK / STOP / FAIL：用手機拍照或錄影，把檔名寫在那一步的「照片/影片檔名」。沒拍寫 none。
+3. 今天速度維持 S1（lab_values.json 裡的值），TMflow 專案速度 60 %（步驟 9b-2 例外），新的動作都慢慢跑。
+
+日期：2026-12-10
+人員（操作員 / 安全員）：待補
+time_booked（預約時段）：15:00-19:00
+time_real（實際開始–結束）：15:17–待補（步驟 10 打包前填結束時間）
+
+[步驟 1a 解壓縮、資料夾、紀錄表]（⏱ 區塊 A 開始）
+A 開始時間（HH:MM）：15:17
+send_script OK 有看到（yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1b-1 TMflow]
+project 名稱：RosNode
+project_speed_shown：60
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1b-2 TM driver]
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1c usb_cam]
+N（/dev/videoN 的編號）：0
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1c-2 終端機 4、5（image_talker、image_sub）]
+兩個都在執行中、沒有錯誤（yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1c-3 終端機 6 live_view]
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1d 數值檔、push_rz]
+cp_n_done（yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 1e 位置檔、check、status]
+check_ok（yes / no）：yes
+A 結束時間（HH:MM）：15:25
+照片/影片檔名：none
+done / not done：done
+
+[步驟 2a 擺 17 張牌，不用紙]（⏱ 區塊 1 開始）
+區塊 1 開始時間（HH:MM）：15:25
+touch_stand_ok（貼在一起都站得穩：yes / no）：yes
+row_order_ok（順序和表一樣：yes / no；no 的話寫哪個位置放了哪張牌）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 2b row_cam.py setup]
+SETUP CHECK 最後是 PASS 嗎：no
+打了幾次 setup：3
+done / not done：not done
+補充：TM 相機找到 17 張。webcam 自動辨識失敗，已手動點選並儲存 17 個位置。
+
+[步驟 2c 看三張圖]（⏱ 區塊 1 結束）
+setup_top_*.jpg 17 個框都在牌頂上、左上角 PASS（yes / no）：yes
+setup_center_*.jpg 真的丟牌區在橘色輪廓裡面（yes / no）：yes
+丟牌區輪廓大概差幾 cm、往哪個方向（沒差寫 0）：0
+webcam_setup_*.jpg 17 個框都在牌面上（yes / no）：no（自動辨識失敗，已另外手動點選並儲存 17 個位置）
+區塊 1 結束時間（HH:MM）：15:47
+照片/影片檔名： none
+done / not done：not done
+
+[步驟 3 row_cam.py place]
+區塊 2 開始時間（HH:MM）：15:50
+幾輪（按幾次 Enter 才 OK）：共 2 次執行；第一次移牌後按 Enter 1 次，調整 webcam 後重跑，0 次即 OK
+有沒有出現 OK: the row is placed（yes / no）：yes
+區塊 2 結束時間（HH:MM）：16:00
+照片/影片檔名：none
+done / not done：done
+
+[步驟 4a-1 開始準確度測試]（⏱ 區塊 3 開始）
+區塊 3 開始時間（HH:MM）：16:01
+清單 6 項都做到（yes / no；有問題寫是哪一項）：yes
+17 張牌推緊、沒有縫（yes / no）：yes
+jog_blocked_message：none
+照片/影片檔名：none
+done / not done：done
+
+[步驟 4a-2 每張牌：點動讀 X Y Z，或用尺量 ALONG ACROSS]
+照片/影片檔名：none
+done / not done：done（位置 9、1、17、5、13 均已現場核對並讀取 TMflow TCP 座標）
+
+[步驟 4a-3 結果]
+ACCURACY TEST 最後是 PASS 嗎（yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 4b row_cam.py status]（⏱ 區塊 3 結束）
+區塊 3 結束時間（HH:MM）：16:10
+照片/影片檔名：none
+done / not done：待確認（若當時 status 顯示 allowed，填 done）
+
+[步驟 5a 相機夾位置 9]（⏱ 區塊 4 開始）
+區塊 4 開始時間（HH:MM）：約 16:10（依乾跑紀錄）
+reached_grip_height（沒有停在半途：yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 5b 相機夾位置 1]
+reached_grip_height（沒有停在半途：yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+
+[步驟 5c 相機夾位置 17]（⏱ 區塊 4 結束）
+reached_grip_height（沒有停在半途：yes / no）：yes
+照片/影片檔名：none
+done / not done：done
+區塊 4 結束時間（HH:MM）：16：47
+
+[步驟 6a 推牌乾跑、指尖在哪一側]
+fingertip_side_ok（yes / no）：yes
+照片/影片檔名：
+done / not done：done
+
+[步驟 6b 真的推位置 9 x 2]
+照片/影片檔名：
+done / not done：done
+
+[步驟 7 把牌放進一個空位 x 3]
+gap1 seconds / fit_without_moving_neighbours / stands_straight：4
+gap2 seconds / fit_without_moving_neighbours / stands_straight：5
+gap3 seconds / fit_without_moving_neighbours / stands_straight：4
+gap_fill_saved（yes / no）：yes
+照片/影片檔名：
+done / not done：
+
+[步驟 8 5 張牌轉 180°]
+rot_saved（row_rot_1、row_rot_2 都有存：yes / no；重拍的檔名也寫）：yes
+rot_turned_back（5 張都轉回來：yes / no）：yes
+照片/影片檔名：row_rot_1.png、row_rot_2.png
+done / not done：done
+
+[步驟 9a Minimum 乾跑]
+照片/影片檔名：minimum_9a_172247_1.png 至 minimum_9a_172247_6.png
+done / not done：done（重標 webcam 點位後，乾跑選出位置 8 的一筒；game_172730.jsonl）
+
+[步驟 9b-1 Minimum 真的跑 x 1（60 %）]
+picked（yes / no）：yes
+face_up（yes / no）：no
+in_spot1（yes / no）：yes
+neighbours_moved（none / 哪幾號）：none
+照片/影片檔名：待補
+done / not done：done（實跑已結束，現場觀察值待補）
+
+[步驟 9b-2 Minimum 再跑 x 1（100 %）]
+開始時間（HH:MM）：17:30（依首次啟動紀錄）
+結束時間（HH:MM）：待補（以最後一次重試的結束時間為準）
+picked（yes / no）：yes
+face_up（yes / no）：no
+in_spot1（yes / no）：yes
+neighbours_moved（none / 哪幾號）：none
+set_back_to_60（yes / no）：yes
+照片/影片檔名：
+done / not done：done
+備註：第一次因 TMflow 仍為 60% 而停止。第二次通過 100% 速度檢查，但相機量到最小相鄰牌中心距 23.40 mm，幾何檢查停止（game_173040.jsonl）。之後重試。
+
+[步驟 10a-1 準備時間總表]
+區塊 | 開始 | 結束 | 分鐘
+A（1a–1e）：15:17 | 15:25 | 8
+1（2a–2c）：15:30 | 15:50 | 20
+2（3）：15:50 | 16:00 | 10
+3（4a–4b）：16:01 | 16:10 | 10
+4（5a–5c）：約 16:10 | 17:40 | 90
+總共（A + 1 + 2 + 3 + 4）：138
+哪個區塊最久、原因：待時間補齊後確認。區塊 1 曾排查 TM 相機取像、調整 webcam 並手動標註 17 張牌。區塊 4 曾調整放牌角度與高度，並重跑幾何檢查和乾跑。
+
+[步驟 10a-2 收拾]
+table_clean（每張牌和我們的東西都拿走、桌上沒有我們的東西：yes / no）：
+tmflow_back_to_RosNode（yes / no）：
+time_real 結束時間已填（yes / no）：
+照片/影片檔名：
+done / not done：
+
+[步驟 10b 打包]
+zip_ok（lab_1210.zip 做好：yes / no）：
+照片/影片檔名：
+done / not done：
+
+----- 附錄：備用，改用導引紙（沒有用就每個 done / not done 寫 not done，其他行寫 not done）-----
+
+[步驟 A1 row_cam.py mode guide]
+照片/影片檔名：
+done / not done：
+
+[步驟 A2 導引紙 A：貼紙、對準牌 1 的十字]
+bar_100mm（量到的 100 mm 長條，mm）：
+start_end_mm（START 到 END，應該 419.9）：
+align_tile1（ok / 紙移了大約幾 mm）：
+照片/影片檔名：
+done / not done：
+
+[步驟 A3 導引紙 A：對準牌 17、看牌 9]
+align_tile17（ok / 紙移了大約幾 mm）：
+tile1_still_ok（yes / no）：
+tile9_off_along（mm 和方向；正好寫 0）：
+tile9_off_across（mm 和方向；正好寫 0）：
+照片/影片檔名：
+done / not done：
+
+[步驟 A4 牌站在導引紙上、網路攝影機的點]
+17 個點都在牌上（yes / no / not needed）：
+照片/影片檔名：
+done / not done：
+
+[步驟 A5 導引紙模式下夾牌、推牌、Minimum]
+Minimum 的結果（picked / face_up / in_spot1 / neighbours_moved）；夾牌、推牌的結果程式會問、會存，不用寫：
+mode camera 有打（yes / no）：
+照片/影片檔名：
+done / not done：
+
+[等待訊號（整天）]
+clap_seen（今天有看到夾爪開合兩下：yes / no）：
+sound_heard（有聽到提示聲：yes / no）：
+（sound_heard 是 no 的話：沒有聲音也沒關係，夾爪開合和紅色畫面就夠了）
+
+[要回答的問題]
+1 [Peter 會在實驗前補上今天的問題]：
+2 教學哪裡看不懂、哪一步最容易出錯？：
+
+[其他]
+今天做到哪一步：
+problems（哪一步、發生什麼事；沒有寫 none）：今天webcame 好像沒有辦法自動辨識出所有的牌，以及我們發現丟牌的時候夾爪的傾角可能要改成36度,也就是跟桌面夾54度。
+
+規則：每一行都要填；沒做的寫 not done。計時區塊的開始、結束時間要填。失敗或 CHECK / STOP / FAIL 要拍照或錄影，檔名寫進那一步。
