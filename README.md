@@ -4,7 +4,7 @@ A TM5-900 robot arm that plays one seat of Taiwanese 16-tile Mahjong against thr
 
 Final project of Robotics (CSIE5047), National Taiwan University, Fall 2026, Team 14.
 
-- Demo video: https://youtu.be/BAPUYlrA4bo
+- Demo video: https://youtu.be/W84iG8p6ED0
 - Final report (IEEE format): [docs/reports/Team14_MahjongMate_Final_Report.pdf](docs/reports/Team14_MahjongMate_Final_Report.pdf)
 
 ![The table: TM5-900 arm, webcam, the robot's hand row and the discard area](docs/images/setup.png)
