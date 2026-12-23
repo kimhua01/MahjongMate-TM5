@@ -16,14 +16,14 @@ other players, as a person would. In every turn it reads its own hand, watches t
 other players' discards, decides, and moves its own tiles:
 
 - **discard**: picks a tile out of its row, carries it to the discard area and tilts it so that
-  it lands face up;
+  it lands face up.
 - **claim**: chows (from the left seat only) or pongs a discard when the hand after the claim
-  is better than passing, and pushes the two matching tiles of its row face up;
-- **win**: recognizes a winning hand and pushes the whole row face up;
-- **flowers**: pushes a flower in its row face up;
-- **pass**: nods twice when it does not claim;
-- **ask for help**: claps the gripper, plays a sound and shows one short question on the
-  laptop when it cannot verify what it sees.
+  is better than passing, and pushes the two matching tiles of its row face up.
+- **win**: recognizes a winning hand and pushes the whole row face up.
+- **flowers**: pushes a flower in its row face up.
+- **pass**: nods twice when it does not claim.
+- **ask for help**: claps the gripper and shows one short question on the laptop when it
+  cannot verify what it sees.
 
 People still draw tiles for the robot (they stand the drawn tile in the free slot of its
 row) and arrange its exposed melds.
@@ -59,15 +59,15 @@ that would lower σ:
 ```
 
 D runs over the ways of splitting the concealed tiles into g melds, t partial melds and
-a ∈ {0, 1} pairs; n is the number of melds still needed; r(x) counts the copies of x that are
-neither in the hand nor among the tiles already seen. On its own turn the robot discards
+a ∈ {0, 1} pairs, and n is the number of melds still needed. r(x) counts the copies of x that
+are neither in the hand nor among the tiles already seen. On its own turn the robot discards
 
 ```math
 d^{\ast} = \arg\min_{d \in H} \left( \sigma(H-d),\; -\varepsilon(H-d),\; v(d) \right)
 ```
 
-in lexicographic order, where the keep value v(d) makes honors go first, then terminals;
-the tile order breaks any remaining tie. It claims a discard with a chow or a pong only if
+in lexicographic order, where the keep value v(d) makes honors go first, then terminals.
+The tile order breaks any remaining tie. It claims a discard with a chow or a pong only if
 the hand H′ after the claim and its best discard is strictly better than passing:
 
 ```math
@@ -76,14 +76,15 @@ the hand H′ after the claim and its best discard is strictly better than passi
 
 A win is declared at once. Before a pong or a chow the robot waits for a claim window, so
 that a player with a higher-priority claim (a win outranks a pong, a pong outranks a chow)
-can take the tile first; during the chow window the eye-in-hand camera watches the claimed
-tile and the chow is cancelled if another player takes it. The report lists the events of the
+can take the tile first. During the chow window the eye-in-hand camera watches the claimed
+tile, and the chow is cancelled if another player takes it. The report lists the events of the
 test game (Table I) and the ranking behind one of the robot's discards (Table IV).
 
-**Motion.** Four motion primitives built from TM `PTP` and `Line` commands sent through the
-TM ROS 2 driver: pick-and-tilt discard, push (the push height is chosen so that a tile tips
-over instead of sliding), nod, and clap. After each motion the program waits until the
-reported tool pose is within 0.5 mm and 0.5° of the target.
+**Motion.** Four motion primitives carry out the decisions. They are a pick-and-tilt discard,
+a push (the push height is chosen so that a tile tips over instead of sliding), a nod, and a
+clap, all built from TM `PTP` and `Line` commands sent through the TM ROS 2 driver. After
+each motion the program waits until the reported tool pose is within 0.5 mm and 0.5° of the
+target.
 
 ## Results
 
@@ -91,8 +92,8 @@ From the logs of 14 recorded games (see the report for details):
 
 - We designed a test game to validate vision, decision and motion. It fixes only the
   robot's starting hand and replacement tiles and the other players' discards and their
-  order, so that the robot meets a pass, a chow, a pong and a win, and correct play wins. The results therefore
-  measure each part rather than the win rate.
+  order, so that the robot meets a pass, a chow, a pong and a win, and correct play wins.
+  The results therefore measure each part rather than the win rate.
 - In all ten test games that reached the win, the robot made exactly the expected decisions,
   and an offline recomputation from the logged game state reproduced all 94 logged decisions.
 - The webcam read all 96 starting tiles of the free starts correctly and accepted all 463
@@ -129,9 +130,9 @@ python tools/demo_script.py                        # play the demo game on a sim
 python -m mahjong.simulate --games 1000 --seed 1 --out /tmp/sim   # policy simulation
 ```
 
-At the robot (this moves the arm): the lab PC needs ROS 2 with the TM driver (`tm_msgs`),
-the image node of the eye-in-hand camera and `usb_cam` running, plus the course's `send_script` package
-(not included here). `lab_env.sh` sets up a terminal. Then
+At the robot the program moves the arm. The lab PC needs ROS 2 with the TM driver
+(`tm_msgs`), the image node of the eye-in-hand camera and `usb_cam` running, plus the
+course's `send_script` package (not included here). `lab_env.sh` sets up a terminal. Then
 
 ```bash
 python3 tools/session_setup.py columns --image data/lab_MMDD/webcam/row_17.png --pos1 left --click
