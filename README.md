@@ -30,9 +30,9 @@ row) and arrange its exposed melds.
 
 ## How it works
 
-![See, decide, act](docs/images/system.png)
+![System architecture: vision, decision, motion](docs/images/system.png)
 
-**See.** Three vision modules:
+**Vision.** Three modules:
 
 1. A fixed webcam faces the robot's hand row and reads every standing tile by normalized
    cross-correlation template matching (34 tile faces plus flowers, three scales, also
@@ -46,7 +46,7 @@ row) and arrange its exposed melds.
    shape, labels it by template matching, assigns it to a seat by its angle, and accepts
    it only when two consecutive images agree.
 
-**Decide.** The policy uses the shanten number σ(H), the number of tile changes that the
+**Decision.** The policy uses the shanten number σ(H), the number of tile changes that the
 hand H needs to become ready, and the effective tiles ε(H), the unseen copies of every tile
 that would lower σ:
 
@@ -74,10 +74,13 @@ the hand H′ after the claim and its best discard is strictly better than passi
 \left( \sigma(H'),\, -\varepsilon(H') \right) \prec \left( \sigma(H),\, -\varepsilon(H) \right)
 ```
 
-A win is declared at once. The report gives the decision trace of the scripted game
-(Table I) and the ranking behind one of its discards (Table II).
+A win is declared at once. Before a pong or a chow the robot waits for a claim window, so
+that a player with a higher-priority claim (a win outranks a pong, a pong outranks a chow)
+can take the tile first; during the chow window the eye-in-hand camera watches the claimed
+tile and the chow is cancelled if another player takes it. The report lists the events of the
+test game (Table I) and the ranking behind one of the robot's discards (Table IV).
 
-**Act.** Four motion primitives built from TM `PTP` and `Line` commands sent through the
+**Motion.** Four motion primitives built from TM `PTP` and `Line` commands sent through the
 TM ROS 2 driver: pick-and-tilt discard, push (the push height is chosen so that a tile tips
 over instead of sliding), nod, and clap. After each motion the program waits until the
 reported tool pose is within 0.5 mm and 0.5° of the target.
@@ -86,15 +89,15 @@ reported tool pose is within 0.5 mm and 0.5° of the target.
 
 From the logs of 14 recorded games (see the report for details):
 
-- The test game follows a script for the three human players in which each type of claim
-  happens once and correct play wins, so the results measure perception, decisions and
-  motion rather than the win rate.
-- The robot won 11 of the 14 games; the team stopped the other three. In the ten scripted
-  wins it made exactly the scripted decisions, and every decision matched an offline
-  recomputation from the logged game state.
+- We designed a test game to validate vision, decision and motion. It fixes only the
+  robot's starting hand and replacement tiles and the other players' discards and their
+  order, so that the robot meets a pass, a chow, a pong and a win, and correct play wins. The results therefore
+  measure each part rather than the win rate.
+- In all ten test games that reached the win, the robot made exactly the expected decisions,
+  and an offline recomputation from the logged game state reproduced all 94 logged decisions.
 - The webcam read all 96 starting tiles of the free starts correctly and accepted all 463
   reads. All 65 tiles that the discard detector accepted had the correct label.
-- All 23 tiles discarded by the robot in the won games landed face up in its own area.
+- All 23 tiles discarded by the robot in the games it won landed face up in its own area.
 - A won game took 313 s (median), of which about 85 s was arm motion.
 - In 1000 simulated one-player games, our policy was ready within 16 draws in 53.5% of the
   games, against 33.1% for shanten alone and 0% for random discards.
@@ -103,15 +106,15 @@ From the logs of 14 recorded games (see the report for details):
 
 | Folder | Contents |
 |---|---|
-| `app/` | main program and game loop (perceive, decide, act), questions to the players |
+| `app/` | main program and game loop (vision, decision, motion), questions to the players |
 | `mahjong/` | tiles, rules, shanten, discard and claim policy, scoring, policy simulation |
 | `vision/` | webcam hand reader, top-view row locator and calibration, discard detector |
 | `robot/` | TM5 driver node, motion primitives, arrival check, dry-run arm |
 | `common/` | configuration, per-session layout, screen log |
 | `config/` | all tunable values (`mahjongmate.json`) and the camera calibrations |
-| `tools/` | lab tools: session setup, calibration, pick test, live view, demo script |
+| `tools/` | lab tools: session setup, calibration, pick test, live view, demo game |
 | `tests/` | unit and integration tests (simulated table, recorded images) |
-| `data/` | lab logs and results by date, demo game scripts |
+| `data/` | lab logs and results by date, test game files |
 | `docs/` | reports, printed placement guides, figures |
 
 ## Running it
