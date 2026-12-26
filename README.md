@@ -94,12 +94,15 @@ From the logs of 14 recorded games (see the report for details):
   robot's starting hand and replacement tiles and the other players' discards and their
   order, so that the robot meets a pass, a chow, a pong and a win, and correct play wins.
   The results therefore measure each part rather than the win rate.
+- The robot declared a win in 11 games and completed the reveal and the score in 10 of them.
+  In the other one (G3) the program stopped right after the win.
 - In all ten test games that reached the win, the robot made exactly the expected decisions,
   and an offline recomputation from the logged game state reproduced all 94 logged decisions.
 - The webcam read all 96 starting tiles of the free starts correctly and accepted all 463
-  reads. All 65 tiles that the discard detector accepted had the correct label.
+  reads. All 65 tiles that the discard detector accepted had the correct label, 53 of them at
+  the first try and 12 after a help request. One of the 65 was a moved tile, not a new discard.
 - All 23 tiles discarded by the robot in the games it won landed face up in its own area.
-- A won game took 313 s (median), of which about 85 s was arm motion.
+- A game ending in a win took 313 s (median), of which about 85 s was arm motion.
 - In 1000 simulated one-player games, our policy was ready within 16 draws in 53.5% of the
   games, against 33.1% for shanten alone and 0% for random discards.
 
@@ -148,8 +151,8 @@ prepared start state, typed discards as a backup).
 | Member | Work |
 |---|---|
 | Kim Hua Pham | program development; on-site testing and debugging; after each lab session, revised the code from the results and planned the next session; final presentation, report and video edit |
-| Yun-Ya Shih | ran the program on the arm, calibration, collected images and data, debugging at the robot, video recording; progress presentation |
-| Jing-Siang Kang | ran the program on the arm, calibration, collected images and data, debugging at the robot, video recording; proposal presentation |
+| Yun-Ya Shih | on-site robot integration and experimental validation, hand-row and eye-in-hand camera calibration, motion parameter tuning, pick-and-place and tile-reveal testing, hardware and software troubleshooting, experimental data collection, video recording, and progress presentation |
+| Jing-Siang Kang | on-site robot integration and experimental validation, hand-row and eye-in-hand camera calibration, motion parameter tuning, pick-and-place and tile-reveal testing, hardware and software troubleshooting, experimental data collection, video recording, and proposal presentation |
 
 We thank Prof. Li-Chen Fu and the teaching assistants of the course.
 
